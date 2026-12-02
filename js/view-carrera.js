@@ -24,7 +24,8 @@
   };
 
   function careerStats(scoped, today) {
-    const due = scoped.cards.filter(c => !c.paused && !Srs.isNew(c) && c.due <= today).length;
+    // Same count as Hoy and the Repasar button: due cards plus today's new ones.
+    const due = Srs.dueQueue(scoped.cards, today, scoped.settings.newPerDay, (scoped.activity[today] || { newCards: 0 }).newCards).length;
     const passed = scoped.exams.filter(e => e.attempts.some(a => a.passed)).length;
     const learned = scoped.cards.filter(Srs.isLearned).length;
     return [

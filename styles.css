@@ -308,6 +308,8 @@ details[open] > summary::after { transform: rotate(-135deg); }
 .solve-step > .muted { margin: 6px 2px 0; }
 .reel-hint { display: none; }
 @keyframes reel-in { from { opacity: 0; transform: translateY(48px) scale(.98); } }
+@keyframes reel-in-right { from { opacity: 0; transform: translateX(56px); } }
+@keyframes reel-in-left { from { opacity: 0; transform: translateX(-56px); } }
 .grades { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(130px, 100%), 1fr)); gap: 10px; }
 .btn.grade { flex-direction: column; gap: 3px; min-height: 68px; border-radius: 4px; background: var(--surface); border: 1px solid var(--line); }
 .btn.grade small { font: 500 .78rem var(--num); color: var(--ink-3); }
@@ -666,6 +668,9 @@ body[data-theme="artes"] {
   .reel { min-height: calc(100svh - 300px); justify-content: center; padding: 22px 20px; border-radius: 18px; cursor: pointer; animation: reel-in .32s var(--ease) both; }
   .reel .front { font-size: 1.45rem; }
   .reel-hint { display: block; margin-top: auto; }
+  /* A swipe brings the next card from the side it went to, the previous one from the other. */
+  .reel.from-right { animation-name: reel-in-right; }
+  .reel.from-left { animation-name: reel-in-left; }
   .reel:has(~ .answer-stack:not([hidden])) .reel-hint { display: none; }
   .review .grades { grid-template-columns: repeat(4, 1fr); gap: 6px; }
   .review .grades .wide { grid-column: 1 / -1; }

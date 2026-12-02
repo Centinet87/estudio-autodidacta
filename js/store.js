@@ -170,6 +170,8 @@
   /** Validates untrusted data (a backup file or localStorage) and returns a clean state. Throws with a Spanish message. */
   function validate(raw) {
     if (!raw || typeof raw !== 'object' || Array.isArray(raw)) fail('no tiene el formato esperado');
+    // Every save has its subject and card lists; any other JSON would replace everything with nothing.
+    if (!Array.isArray(raw.subjects) || !Array.isArray(raw.cards)) fail('no tiene el formato esperado');
     const careers = list(raw, 'careers').map(cleanCareer).filter(Boolean);
     const careerIds = new Set(careers.map(c => c.id));
     const semesters = list(raw, 'semesters').map(s => cleanSemester(s, careerIds)).filter(Boolean);

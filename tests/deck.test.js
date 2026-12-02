@@ -23,3 +23,11 @@ test('syncDeck drops cards no longer due and adds new due ones at the end, keepi
   assert.deepEqual(Srs.syncDeck(['c', 'a', 'b'], ['a', 'b', 'd']), ['a', 'b', 'd']);
   assert.deepEqual(Srs.syncDeck([], ['x', 'y']), ['x', 'y']);
 });
+
+test('rotate passes the first card to the back, and back again with -1', () => {
+  const deck = ['a', 'b', 'c'];
+  assert.deepEqual(Srs.rotate(deck, 1), ['b', 'c', 'a']);
+  assert.deepEqual(Srs.rotate(Srs.rotate(deck, 1), -1), deck);
+  assert.deepEqual(Srs.rotate(['a'], 1), ['a']);
+  assert.deepEqual(Srs.rotate([], -1), []);
+});

@@ -71,7 +71,8 @@
             h('button', { class: 'icon-btn', 'aria-label': `Quitar ${t.text}`, onclick: () => setDay(day, tasks.filter(x => x.id !== t.id)) }, '×')))),
           h('form', { class: 'stack tight', onsubmit: add },
             h('input', { class: 'input', placeholder: 'Tema o tarea', maxlength: 500, value: draft.text, 'aria-label': `Tarea para el ${Ui.dayName(day)}`, oninput: e => keep({ text: e.target.value }) }),
-            Ui.subjectSelect(state.subjects, draft.subjectId, v => keep({ subjectId: v }), 'Sin materia')));
+            Ui.subjectSelect(state.subjects, draft.subjectId, v => keep({ subjectId: v }), 'Sin materia'),
+            h('div', { class: 'row end' }, h('button', { class: 'btn small ghost', type: 'submit' }, 'Agregar'))));
       })));
   }
 
@@ -101,7 +102,7 @@
         App.onKey = e => { if (e.key === '1') next(false); if (e.key === '2') next(true); };
       };
       App.onKey = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); reveal(); } };
-      box.replaceChildren(h('p', { class: 'muted small' }, `${index + 1} de ${items.length} · ${right} correctas`),
+      box.replaceChildren(h('p', { class: 'muted small' }, `${index + 1} de ${items.length} · ${plural(right, 'correcta', 'correctas')}`),
         h('article', { class: 'flash' }, Ui.subjectChip(App.subject(item.subjectId)), h('p', { class: 'front' }, item.prompt), attempt), after);
       // On a phone the keyboard would cover the question; there you tap the box to write.
       if (!window.matchMedia('(pointer: coarse)').matches) attempt.focus();
