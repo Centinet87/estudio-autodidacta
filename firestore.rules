@@ -1,0 +1,14 @@
+rules_version = '2';
+// Each signed-in user reads and writes only their own study state; nothing else is reachable.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow write: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['state', 'updatedAt'])
+        && request.resource.data.state is string
+        && request.resource.data.state.size() < 1000000
+        && request.resource.data.updatedAt is int;
+    }
+  }
+}

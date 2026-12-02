@@ -1,0 +1,127 @@
+// "Semana": last 7 days chart, minutes per subject, planner for the next 7 days and the Sunday mixed quiz.
+(function () {
+  const { h, toast, plural } = Ui;
+  const QUIZ_SIZE = 15;
+
+  function chart(state, today) {
+    const days = Store.lastDays(today, 7);
+    const values = days.map(d => (state.activity[d] && state.activity[d].minutes) || 0);
+    const max = Math.max(60, ...values);
+    return h('section', { class: 'panel' },
+      h('h2', null, 'Últimos 7 días'),
+      h('div', { class: 'chart', role: 'img', 'aria-label': days.map((d, i) => `${Ui.dayName(d)}: ${values[i]} min`).join(', ') },
+        days.map((d, i) => h('div', { class: `col ${d === today ? 'today' : ''}` },
+          h('span', { class: 'col-value mono' }, values[i] || ''),
+          h('span', { class: 'col-bar', style: { '--p': String(values[i] / max) } }),
+          h('span', { class: 'col-label' }, Ui.dayName(d).slice(0, 2))))),
+      // An all-zero chart looks broken; say why it is empty and where the minutes come from.
+      values.some(Boolean) ? null : h('p', { class: 'muted small' }, 'Aún no hay minutos esta semana. Se suman solos cuando estudias con el ',
+        h('a', { href: '#crono', class: 'link' }, 'cronómetro'), '.'));
+  }
+
+  const HEAT_WEEKS = 18;
+
+  /** Months of study at a glance, one square per day, darker the more you studied. */
+  function heatmap(state, today) {
+    const grid = Store.activityGrid(state.activity, today, HEAT_WEEKS);
+    const active = grid.filter(d => d.level).length;
+    const label = d => `${Ui.dayName(d.day)} ${Ui.shortDate(d.day)}: ${d.minutes} min, ${plural(d.reviews, 'repaso', 'repasos')}`;
+    return h('section', { class: 'panel' },
+      h('div', { class: 'row between wrap' }, h('h2', null, 'Tus últimos meses'), h('p', { class: 'muted small' }, `${plural(active, 'día', 'días')} con estudio`)),
+      h('div', { class: 'heatmap', role: 'img', 'aria-label': `${plural(active, 'día', 'días')} con estudio en las últimas ${HEAT_WEEKS} semanas` },
+        grid.map(d => h('span', { class: `heat heat-${d.level} ${d.day === today ? 'today' : ''}`, title: label(d) }))),
+      h('p', { class: 'heat-legend muted small', 'aria-hidden': 'true' }, 'Menos', [0, 1, 2, 3, 4].map(n => h('span', { class: `heat heat-${n}` })), 'Más'));
+  }
+
+  function bySubject(state, today) {
+    const totals = new Map();
+    for (const d of Store.lastDays(today, 7)) {
+      for (const [id, m] of Object.entries((state.activity[d] || {}).bySubject || {})) totals.set(id, (totals.get(id) || 0) + m);
+    }
+    const rows = [...totals].map(([id, m]) => [App.subject(id), m]).filter(([s]) => s).sort((a, b) => b[1] - a[1]);
+    const max = Math.max(1, ...rows.map(r => r[1]));
+    return h('section', { class: 'panel' }, h('h2', null, 'Minutos por materia'),
+      rows.length ? h('ul', { class: 'hbars' }, rows.map(([s, m]) => h('li', { style: { '--c': s.color, '--p': String(m / max) } },
+        h('span', null, s.name), h('span', { class: 'hbar' }), h('span', { class: 'mono' }, `${m}`))))
+        : h('p', { class: 'muted' }, 'Los minutos del cronómetro con materia elegida aparecen aquí.'));
+  }
+
+  // What you typed for a day and did not add yet; ticking another day's task re-renders the planner.
+  const drafts = new Map();
+
+  function planner(state, today) {
+    const days = Array.from({ length: 7 }, (_, i) => Srs.addDays(today, i));
+    const setDay = (day, tasks) => App.commit({ ...App.state, plan: { ...App.state.plan, [day]: tasks } });
+    return h('section', { class: 'stack' }, h('h2', null, 'Plan de los próximos 7 días'),
+      h('div', { class: 'planner' }, days.map(day => {
+        const tasks = App.state.plan[day] || [];
+        const draft = drafts.get(day) || { text: '', subjectId: null };
+        const keep = change => drafts.set(day, { ...(drafts.get(day) || draft), ...change });
+        const add = e => {
+          e.preventDefault();
+          const { text, subjectId } = drafts.get(day) || draft;
+          if (!text.trim()) return;
+          drafts.delete(day);
+          setDay(day, [...tasks, { id: Store.uid(), text: text.trim().slice(0, 500), subjectId, done: false }]);
+        };
+        return h('div', { class: `day ${day === today ? 'today' : ''}` },
+          h('h3', null, Ui.dayName(day), h('span', { class: 'muted small' }, ` ${Ui.shortDate(day)}`)),
+          h('ul', { class: 'checks' }, tasks.map(t => h('li', null,
+            h('label', { class: t.done ? 'done' : '' }, h('input', { type: 'checkbox', checked: t.done, onchange: () => setDay(day, tasks.map(x => (x.id === t.id ? { ...x, done: !x.done } : x))) }), ' ', t.text),
+            h('button', { class: 'icon-btn', 'aria-label': `Quitar ${t.text}`, onclick: () => setDay(day, tasks.filter(x => x.id !== t.id)) }, '×')))),
+          h('form', { class: 'stack tight', onsubmit: add },
+            h('input', { class: 'input', placeholder: 'Tema o tarea', maxlength: 500, value: draft.text, 'aria-label': `Tarea para el ${Ui.dayName(day)}`, oninput: e => keep({ text: e.target.value }) }),
+            Ui.subjectSelect(state.subjects, draft.subjectId, v => keep({ subjectId: v }), 'Sin materia')));
+      })));
+  }
+
+  function quiz(main) {
+    const items = Pool.weeklyQuiz(App.scope(), App.today(), QUIZ_SIZE);
+    const box = h('div', { class: 'review' });
+    Ui.put(main, h('header', { class: 'page-head' }, h('a', { href: '#semana', class: 'link small back-link' }, '← Semana'), h('h1', null, 'Quiz mixto'),
+      h('p', { class: 'lede' }, 'Mezcla materias a propósito: alternar temas cuesta más, y por eso se recuerda mejor.')), box);
+    if (items.length < 3) { Ui.put(box, h('p', { class: 'muted' }, 'Necesitas al menos 3 tarjetas o preguntas de examen para armar el quiz.')); return; }
+    let index = 0;
+    let right = 0;
+    const step = () => {
+      if (index === items.length) {
+        box.replaceChildren(h('div', { class: 'empty' }, h('p', { class: 'score-n' }, right, h('small', null, ` / ${items.length}`)),
+          h('p', null, 'Lo que fallaste vale la pena convertirlo en tarjeta o repasarlo hoy.'), h('a', { href: '#semana', class: 'btn primary' }, 'Volver a la semana')));
+        App.onKey = null;
+        return;
+      }
+      const item = items[index];
+      const attempt = h('textarea', { class: 'input', rows: 2, placeholder: 'Tu respuesta', 'aria-label': 'Tu respuesta' });
+      const after = h('div', { class: 'grades' }, h('button', { class: 'btn primary wide', onclick: () => reveal() }, 'Mostrar'));
+      const next = ok => { if (ok) right++; index++; step(); };
+      const reveal = () => {
+        after.replaceChildren(Ui.answerCard(item.answer),
+          h('button', { class: 'btn grade grade-again', onclick: () => next(false) }, h('span', { class: 'kbd' }, '1'), 'No la sabía'),
+          h('button', { class: 'btn grade grade-good', onclick: () => next(true) }, h('span', { class: 'kbd' }, '2'), 'La sabía'));
+        App.onKey = e => { if (e.key === '1') next(false); if (e.key === '2') next(true); };
+      };
+      App.onKey = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); reveal(); } };
+      box.replaceChildren(h('p', { class: 'muted small' }, `${index + 1} de ${items.length} · ${right} correctas`),
+        h('article', { class: 'flash' }, Ui.subjectChip(App.subject(item.subjectId)), h('p', { class: 'front' }, item.prompt), attempt), after);
+      // On a phone the keyboard would cover the question; there you tap the box to write.
+      if (!window.matchMedia('(pointer: coarse)').matches) attempt.focus();
+    };
+    step();
+  }
+
+  App.views.semana = (main, [sub]) => {
+    if (sub === 'quiz') { quiz(main); return; }
+    const state = App.scope();
+    const today = App.today();
+    const minutes = Store.weekMinutes(state.activity, today);
+    Ui.put(main, 
+      h('header', { class: 'page-head row between wrap' },
+        h('div', null, h('h1', null, 'Semana'), h('p', { class: 'lede' }, `${minutes} de ${state.settings.weeklyGoal} minutos de tu meta.`)),
+        h('a', { href: '#semana/quiz', class: 'btn primary' }, 'Hacer el quiz mixto')),
+      h('div', { class: 'grid-2' }, chart(state, today), bySubject(state, today)),
+      heatmap(state, today),
+      App.lifeWeek(App.state, today),
+      planner(state, today));
+    if (!state.subjects.length) toast('Crea una materia para planificar por tema.');
+  };
+})();

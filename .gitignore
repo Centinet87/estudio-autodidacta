@@ -1,0 +1,14 @@
+node_modules/
+www/
+*.apk
+.firebase/
+.ruff_cache/
+.claude/
+.codegraph/
+graphify-out/
+# Personal Canvas data (courses and assignments); tools/sync-canvas.js writes it locally.
+js/canvas-datos.js
+# Firebase web config of the deployed app; see js/firebase-config.example.js.
+js/firebase-config.js
+# Firebase Android config; each clone adds its own from the Firebase console.
+android/app/google-services.json
