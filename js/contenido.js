@@ -8455,6 +8455,1121 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Derecho Ambiental",
+   "cards": [
+    {
+     "front": "¿Qué garantiza el artículo 19 N°8 de la Constitución?",
+     "back": "El derecho a vivir en un medio ambiente libre de contaminación; el Estado debe velar por que no sea afectado y tutelar la preservación de la naturaleza."
+    },
+    {
+     "front": "¿Cómo se protege judicialmente el artículo 19 N°8 con el recurso de protección?",
+     "back": "Procede cuando el derecho es afectado por un acto u omisión ilegal imputable a una autoridad o persona determinada."
+    },
+    {
+     "front": "¿Qué ley es la base del derecho ambiental chileno?",
+     "back": "La Ley 19.300 sobre Bases Generales del Medio Ambiente, de 1994."
+    },
+    {
+     "front": "¿Qué instituciones creó la Ley 20.417 de 2010?",
+     "back": "El Ministerio del Medio Ambiente, el Servicio de Evaluación Ambiental (SEA) y la Superintendencia del Medio Ambiente (SMA)."
+    },
+    {
+     "front": "¿Qué creó la Ley 20.600 de 2012?",
+     "back": "Los Tribunales Ambientales, con sede en Antofagasta, Santiago y Valdivia."
+    },
+    {
+     "front": "¿Qué es el SEIA?",
+     "back": "El Sistema de Evaluación de Impacto Ambiental: los proyectos listados en la ley deben someterse a él antes de ejecutarse."
+    },
+    {
+     "front": "¿Cuándo un proyecto debe presentar un Estudio y no una Declaración de Impacto Ambiental?",
+     "back": "Cuando genera alguno de los efectos del artículo 11 de la Ley 19.300, como riesgo para la salud, efectos adversos significativos sobre recursos naturales o reasentamiento de comunidades."
+    },
+    {
+     "front": "¿Qué es la RCA?",
+     "back": "La Resolución de Calificación Ambiental, que aprueba o rechaza el proyecto evaluado y fija las condiciones que debe cumplir."
+    },
+    {
+     "front": "¿Qué diferencia hay entre normas de calidad primarias y secundarias?",
+     "back": "Las primarias protegen la vida o la salud de las personas; las secundarias protegen el medio ambiente o la naturaleza."
+    },
+    {
+     "front": "¿En qué plazo prescribe la acción por daño ambiental?",
+     "back": "En cinco años desde la manifestación evidente del daño."
+    },
+    {
+     "front": "¿Qué presume el artículo 52 de la Ley 19.300?",
+     "back": "La responsabilidad del autor del daño ambiental si infringió normas de calidad, de emisión, planes de descontaminación u otras normas de protección ambiental."
+    },
+    {
+     "front": "¿Qué principios orientan el derecho ambiental?",
+     "back": "Entre otros, el preventivo, el precautorio, el de quien contamina paga y el participativo."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Ambiental",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La Superintendencia del Medio Ambiente fue creada por la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 19.300"
+        },
+        {
+         "key": "b",
+         "text": "Ley 20.417"
+        },
+        {
+         "key": "c",
+         "text": "Ley 20.600"
+        },
+        {
+         "key": "d",
+         "text": "Ley 21.455"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley 20.417, de 2010.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un proyecto minero obligará a reasentar a una comunidad. Debe ingresar al SEIA mediante:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una Declaración de Impacto Ambiental"
+        },
+        {
+         "key": "b",
+         "text": "Un Estudio de Impacto Ambiental"
+        },
+        {
+         "key": "c",
+         "text": "Un aviso municipal"
+        },
+        {
+         "key": "d",
+         "text": "No necesita ingresar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El reasentamiento de comunidades es un efecto del artículo 11 y exige Estudio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El acto que aprueba o rechaza un proyecto evaluado ambientalmente es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "RCA"
+        },
+        {
+         "key": "b",
+         "text": "DIA"
+        },
+        {
+         "key": "c",
+         "text": "EIA"
+        },
+        {
+         "key": "d",
+         "text": "SMA"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Resolución de Calificación Ambiental.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una norma que fija la concentración máxima de un contaminante para proteger la salud de las personas es una norma:",
+       "options": [
+        {
+         "key": "a",
+         "text": "De emisión"
+        },
+        {
+         "key": "b",
+         "text": "De calidad primaria"
+        },
+        {
+         "key": "c",
+         "text": "De calidad secundaria"
+        },
+        {
+         "key": "d",
+         "text": "Técnica voluntaria"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Norma de calidad primaria.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La acción por daño ambiental prescribe en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un año desde el hecho"
+        },
+        {
+         "key": "b",
+         "text": "Cinco años desde la manifestación evidente del daño"
+        },
+        {
+         "key": "c",
+         "text": "Diez años"
+        },
+        {
+         "key": "d",
+         "text": "Nunca"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Cinco años desde la manifestación evidente (artículo 63 de la Ley 19.300).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre el principio preventivo y el principio precautorio.",
+       "options": null,
+       "answer": null,
+       "explanation": "El preventivo actúa frente a riesgos conocidos: si se sabe que una actividad causa daño, se exigen medidas antes de que ocurra. El precautorio actúa ante la incertidumbre científica: la falta de certeza sobre un daño grave o irreversible no justifica postergar medidas de protección."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Colectivo del Trabajo",
+   "cards": [
+    {
+     "front": "¿Qué estudia el derecho colectivo del trabajo?",
+     "back": "Las relaciones entre empleadores y organizaciones de trabajadores: sindicatos, negociación colectiva, huelga y prácticas antisindicales."
+    },
+    {
+     "front": "¿Qué tipos de sindicato reconoce el Código del Trabajo?",
+     "back": "Sindicato de empresa, interempresa, de trabajadores independientes y de trabajadores eventuales o transitorios."
+    },
+    {
+     "front": "¿Cuántos trabajadores se necesitan para formar un sindicato de empresa?",
+     "back": "En empresas de más de 50 trabajadores, 25 que representen al menos el 10% del total; en empresas de 50 o menos, 8 trabajadores."
+    },
+    {
+     "front": "¿Qué convenios de la OIT sobre libertad sindical ratificó Chile?",
+     "back": "El Convenio 87 (libertad sindical y protección del derecho de sindicación) y el 98 (derecho de sindicación y negociación colectiva), en 1999."
+    },
+    {
+     "front": "¿Qué es el fuero sindical de los directores?",
+     "back": "La protección que impide despedirlos sin autorización judicial desde su elección y hasta seis meses después de cesar en el cargo."
+    },
+    {
+     "front": "¿Qué cambió la Ley 20.940 de 2016?",
+     "back": "Modernizó el sistema de relaciones laborales: prohibió el reemplazo de trabajadores en huelga, creó los servicios mínimos, fijó un piso de negociación y reforzó la titularidad sindical."
+    },
+    {
+     "front": "¿Qué son los servicios mínimos?",
+     "back": "Las funciones que deben seguir prestándose durante una huelga para proteger los bienes de la empresa, prevenir accidentes y garantizar servicios de utilidad pública."
+    },
+    {
+     "front": "¿Qué es el piso de la negociación?",
+     "back": "El punto de partida que impide al empleador ofrecer menos que lo que contiene el instrumento colectivo vigente, con algunas excepciones legales."
+    },
+    {
+     "front": "¿Cuánto dura un contrato colectivo?",
+     "back": "No menos de dos años ni más de tres."
+    },
+    {
+     "front": "¿Qué es una práctica antisindical?",
+     "back": "Toda conducta que atenta contra la libertad sindical, como despedir a un trabajador por afiliarse, obstaculizar la formación de un sindicato o discriminar a sus socios."
+    },
+    {
+     "front": "¿Qué procedimiento se usa para reclamar prácticas antisindicales?",
+     "back": "El procedimiento de tutela laboral ante el juzgado del trabajo; la Inspección del Trabajo puede denunciarlas."
+    },
+    {
+     "front": "¿Qué es el reemplazo en huelga y qué consecuencia tiene?",
+     "back": "Contratar o destinar a otros trabajadores para cumplir las funciones de los huelguistas; desde la Ley 20.940 está prohibido y constituye práctica desleal grave."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Colectivo del Trabajo",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En una empresa de 30 trabajadores, un sindicato de empresa puede formarse con:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3 trabajadores"
+        },
+        {
+         "key": "b",
+         "text": "8 trabajadores"
+        },
+        {
+         "key": "c",
+         "text": "25 trabajadores"
+        },
+        {
+         "key": "d",
+         "text": "La mitad más uno"
+        }
+       ],
+       "answer": "b",
+       "explanation": "En empresas de 50 o menos trabajadores bastan 8.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Los directores sindicales tienen fuero desde su elección y hasta:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un mes después de cesar"
+        },
+        {
+         "key": "b",
+         "text": "Seis meses después de cesar"
+        },
+        {
+         "key": "c",
+         "text": "Un año después de cesar"
+        },
+        {
+         "key": "d",
+         "text": "El fin del contrato colectivo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Seis meses después de cesar en el cargo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Desde la Ley 20.940, reemplazar a los trabajadores en huelga:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Está permitido pagando un bono"
+        },
+        {
+         "key": "b",
+         "text": "Está prohibido"
+        },
+        {
+         "key": "c",
+         "text": "Solo requiere aviso a la Inspección"
+        },
+        {
+         "key": "d",
+         "text": "Es obligatorio en empresas públicas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Prohibido; es práctica desleal grave.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un contrato colectivo dura:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Entre uno y dos años"
+        },
+        {
+         "key": "b",
+         "text": "Entre dos y tres años"
+        },
+        {
+         "key": "c",
+         "text": "Cuatro años"
+        },
+        {
+         "key": "d",
+         "text": "Indefinidamente"
+        }
+       ],
+       "answer": "b",
+       "explanation": "No menos de dos ni más de tres años.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El convenio de la OIT sobre libertad sindical y protección del derecho de sindicación es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "87"
+        },
+        {
+         "key": "b",
+         "text": "100"
+        },
+        {
+         "key": "c",
+         "text": "111"
+        },
+        {
+         "key": "d",
+         "text": "169"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Convenio 87 (el 98 trata la negociación colectiva).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué son los servicios mínimos y por qué existen.",
+       "options": null,
+       "answer": null,
+       "explanation": "Son las funciones que deben mantenerse durante la huelga para proteger los bienes e instalaciones de la empresa, prevenir accidentes y asegurar servicios de utilidad pública o necesidades básicas de la población. Equilibran el derecho a huelga con otros bienes protegidos, y se definen por acuerdo o, a falta de él, por la Dirección del Trabajo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Concursal",
+   "cards": [
+    {
+     "front": "¿Qué regula el derecho concursal?",
+     "back": "El tratamiento colectivo de la insolvencia de un deudor: cómo se reorganizan sus deudas o se liquidan sus bienes para pagar ordenadamente a todos sus acreedores."
+    },
+    {
+     "front": "¿Qué ley rige los procedimientos concursales en Chile?",
+     "back": "La Ley 20.720 de Reorganización y Liquidación de Empresas y Personas, de 2014, que reemplazó a la antigua Ley de Quiebras."
+    },
+    {
+     "front": "¿Qué organismo fiscaliza los procedimientos concursales?",
+     "back": "La Superintendencia de Insolvencia y Reemprendimiento."
+    },
+    {
+     "front": "¿Cuáles son los procedimientos para empresas deudoras?",
+     "back": "La reorganización judicial, la reorganización simplificada y la liquidación, que puede ser voluntaria o forzosa."
+    },
+    {
+     "front": "¿Cuáles son los procedimientos para personas deudoras?",
+     "back": "La renegociación, que se tramita ante la Superintendencia, y la liquidación de bienes, que es judicial."
+    },
+    {
+     "front": "¿Qué es el principio \"par condicio creditorum\"?",
+     "back": "La igualdad de trato entre acreedores de la misma clase: ninguno puede obtener ventaja individual sobre los demás dentro del concurso."
+    },
+    {
+     "front": "¿Qué es la protección financiera concursal?",
+     "back": "El período, en la reorganización, durante el cual no pueden iniciarse juicios ejecutivos ni solicitarse la liquidación contra el deudor mientras negocia con sus acreedores."
+    },
+    {
+     "front": "¿Qué hace el veedor?",
+     "back": "Propone y supervisa la reorganización: asesora al deudor, informa a los acreedores y vigila la administración durante el procedimiento."
+    },
+    {
+     "front": "¿Qué hace el liquidador?",
+     "back": "Se incauta de los bienes del deudor, los realiza (vende) y reparte su producto entre los acreedores según la prelación de créditos."
+    },
+    {
+     "front": "¿Qué es el desasimiento?",
+     "back": "El efecto de la resolución de liquidación por el que el deudor queda inhibido de administrar y disponer de sus bienes, que pasan a manos del liquidador."
+    },
+    {
+     "front": "¿Cómo se ordenan los créditos según el Código Civil?",
+     "back": "En cinco clases: primera clase (costas, remuneraciones y cotizaciones, impuestos, entre otros), segunda (prendarios), tercera (hipotecarios), cuarta (ciertos créditos contra administradores) y quinta (valistas, sin preferencia)."
+    },
+    {
+     "front": "¿Qué efecto tiene para la persona deudora el término de su liquidación?",
+     "back": "Se extinguen los saldos insolutos de sus deudas anteriores, lo que le permite empezar de nuevo (reemprendimiento)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Concursal",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La ley que reemplazó a la antigua Ley de Quiebras es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 19.496"
+        },
+        {
+         "key": "b",
+         "text": "Ley 20.720"
+        },
+        {
+         "key": "c",
+         "text": "Ley 18.046"
+        },
+        {
+         "key": "d",
+         "text": "Ley 20.940"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley 20.720, de 2014.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La renegociación de la persona deudora se tramita ante:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El juzgado civil"
+        },
+        {
+         "key": "b",
+         "text": "La Superintendencia de Insolvencia y Reemprendimiento"
+        },
+        {
+         "key": "c",
+         "text": "El Banco Central"
+        },
+        {
+         "key": "d",
+         "text": "La Corte Suprema"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Superintendencia de Insolvencia y Reemprendimiento.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un acreedor con hipoteca sobre un inmueble del deudor tiene un crédito de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Primera clase"
+        },
+        {
+         "key": "b",
+         "text": "Segunda clase"
+        },
+        {
+         "key": "c",
+         "text": "Tercera clase"
+        },
+        {
+         "key": "d",
+         "text": "Quinta clase"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Los hipotecarios son de tercera clase.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El efecto por el cual el deudor liquidado deja de administrar sus bienes se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Desasimiento"
+        },
+        {
+         "key": "b",
+         "text": "Novación"
+        },
+        {
+         "key": "c",
+         "text": "Compensación"
+        },
+        {
+         "key": "d",
+         "text": "Prescripción"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Desasimiento.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El funcionario que propone y supervisa una reorganización judicial es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Liquidador"
+        },
+        {
+         "key": "b",
+         "text": "Veedor"
+        },
+        {
+         "key": "c",
+         "text": "Receptor"
+        },
+        {
+         "key": "d",
+         "text": "Martillero"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El veedor; el liquidador actúa en la liquidación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es el principio \"par condicio creditorum\" y por qué el derecho concursal lo necesita.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es la igualdad de trato entre los acreedores de una misma clase. Cuando los bienes del deudor no alcanzan para todos, sin un procedimiento colectivo ganaría el acreedor que ejecuta primero. El concurso suspende las ejecuciones individuales y reparte lo disponible a prorrata dentro de cada clase, respetando solo las preferencias legales."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Económico",
+   "cards": [
+    {
+     "front": "¿Qué es el orden público económico?",
+     "back": "El conjunto de principios y normas, en especial constitucionales, que organizan la economía y fijan las relaciones entre el Estado y los particulares en ella."
+    },
+    {
+     "front": "¿Qué garantiza el artículo 19 N°21 de la Constitución?",
+     "back": "El derecho a desarrollar cualquier actividad económica que no sea contraria a la moral, al orden público o a la seguridad nacional, respetando las normas legales que la regulen."
+    },
+    {
+     "front": "¿Qué exige la Constitución para que el Estado desarrolle actividades empresariales?",
+     "back": "Una ley de quórum calificado que lo autorice; esas actividades quedan sometidas, por regla general, a la legislación común de los particulares."
+    },
+    {
+     "front": "¿Qué garantiza el artículo 19 N°22?",
+     "back": "La no discriminación arbitraria en el trato que el Estado y sus organismos deben dar en materia económica."
+    },
+    {
+     "front": "¿Qué garantiza el artículo 19 N°23?",
+     "back": "La libertad para adquirir el dominio de toda clase de bienes, salvo los que la naturaleza ha hecho comunes a todos o deben pertenecer a la Nación."
+    },
+    {
+     "front": "¿Qué es el recurso de amparo económico?",
+     "back": "La acción de la Ley 18.971 para denunciar infracciones al artículo 19 N°21 ante la Corte de Apelaciones; puede interponerla cualquier persona."
+    },
+    {
+     "front": "¿Qué ley protege la libre competencia en Chile?",
+     "back": "El Decreto Ley 211, que sanciona la colusión, el abuso de posición dominante y las prácticas predatorias, y regula el control de operaciones de concentración."
+    },
+    {
+     "front": "¿Qué hacen la FNE y el TDLC?",
+     "back": "La Fiscalía Nacional Económica investiga y acusa; el Tribunal de Defensa de la Libre Competencia juzga y sanciona."
+    },
+    {
+     "front": "¿Qué es la delación compensada?",
+     "back": "El beneficio de exención o reducción de sanciones para quien, habiendo participado en un cartel, lo denuncia y aporta antecedentes a la FNE."
+    },
+    {
+     "front": "¿Es delito la colusión en Chile?",
+     "back": "Sí. Desde la Ley 20.945 de 2016 la colusión en carteles duros tiene pena de cárcel, además de las sanciones del TDLC."
+    },
+    {
+     "front": "¿Qué rasgo tiene el Banco Central?",
+     "back": "Es un organismo autónomo, de rango constitucional, a cargo de la estabilidad de la moneda y del normal funcionamiento de los pagos internos y externos."
+    },
+    {
+     "front": "¿Qué ley protege a los consumidores?",
+     "back": "La Ley 19.496, que fija derechos como la información veraz, la garantía legal y el retracto en ciertos casos, con el SERNAC como servicio fiscalizador."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Económico",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Para que el Estado desarrolle una actividad empresarial se requiere:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un decreto supremo"
+        },
+        {
+         "key": "b",
+         "text": "Una ley de quórum calificado"
+        },
+        {
+         "key": "c",
+         "text": "Un acuerdo del Banco Central"
+        },
+        {
+         "key": "d",
+         "text": "Un plebiscito"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley de quórum calificado (artículo 19 N°21, inciso segundo).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La acción para denunciar infracciones a la libertad económica del artículo 19 N°21 es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El recurso de amparo económico"
+        },
+        {
+         "key": "b",
+         "text": "El recurso de nulidad"
+        },
+        {
+         "key": "c",
+         "text": "La acción de tutela"
+        },
+        {
+         "key": "d",
+         "text": "La querella de capítulos"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ley 18.971.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "En materia de libre competencia, la Fiscalía Nacional Económica:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dicta sentencias"
+        },
+        {
+         "key": "b",
+         "text": "Investiga y acusa ante el TDLC"
+        },
+        {
+         "key": "c",
+         "text": "Fija precios"
+        },
+        {
+         "key": "d",
+         "text": "Otorga patentes"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La FNE investiga y requiere; el TDLC juzga.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El beneficio que recibe quien denuncia un cartel del que formó parte se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Delación compensada"
+        },
+        {
+         "key": "b",
+         "text": "Salida alternativa"
+        },
+        {
+         "key": "c",
+         "text": "Indulto"
+        },
+        {
+         "key": "d",
+         "text": "Amnistía"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Delación compensada.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La ley de protección de los derechos de los consumidores es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 18.971"
+        },
+        {
+         "key": "b",
+         "text": "Ley 19.496"
+        },
+        {
+         "key": "c",
+         "text": "Ley 20.720"
+        },
+        {
+         "key": "d",
+         "text": "Ley 19.300"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley 19.496.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es el orden público económico y nombra dos garantías constitucionales que lo integran.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es el conjunto de principios y normas que ordenan la economía y la relación entre el Estado y los particulares en ella. Lo integran, entre otras, la libertad para desarrollar actividades económicas (19 N°21), la no discriminación arbitraria del Estado en materia económica (19 N°22), la libre adquisición de bienes (19 N°23) y el derecho de propiedad (19 N°24)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Internacional Privado",
+   "cards": [
+    {
+     "front": "¿Qué estudia el derecho internacional privado?",
+     "back": "Las relaciones privadas con elementos extranjeros: qué ley se aplica (conflicto de leyes), qué tribunal es competente, cómo se cumplen sentencias extranjeras y la nacionalidad."
+    },
+    {
+     "front": "¿Qué dice el artículo 14 del Código Civil?",
+     "back": "Que la ley es obligatoria para todos los habitantes de la República, incluso los extranjeros: es la regla de territorialidad."
+    },
+    {
+     "front": "¿Qué dice el artículo 15 del Código Civil?",
+     "back": "Que los chilenos en el extranjero siguen sujetos a la ley chilena en su estado, su capacidad para actos con efectos en Chile y sus obligaciones de familia con cónyuge y parientes chilenos."
+    },
+    {
+     "front": "¿Qué dice el artículo 16 del Código Civil?",
+     "back": "Que los bienes situados en Chile se rigen por la ley chilena aunque sus dueños sean extranjeros y no residan en Chile (lex rei sitae)."
+    },
+    {
+     "front": "¿Qué principio recoge el artículo 17 del Código Civil?",
+     "back": "\"Locus regit actum\": la forma de los instrumentos públicos se rige por la ley del país donde se otorgan."
+    },
+    {
+     "front": "¿Qué ley rige la sucesión según el artículo 955 del Código Civil?",
+     "back": "La ley del último domicilio del causante, con las excepciones legales que protegen a herederos chilenos."
+    },
+    {
+     "front": "¿Qué es el Código de Bustamante?",
+     "back": "El Código de Derecho Internacional Privado aprobado en La Habana en 1928; Chile lo ratificó con la reserva de que prima la ley chilena en caso de conflicto."
+    },
+    {
+     "front": "¿Qué es el exequátur?",
+     "back": "La autorización que da la Corte Suprema para que una sentencia extranjera pueda cumplirse en Chile (artículos 242 a 251 del Código de Procedimiento Civil)."
+    },
+    {
+     "front": "¿Qué sistemas usa el CPC para el exequátur?",
+     "back": "En orden: tratados, reciprocidad y, a falta de ambos, la regularidad internacional del artículo 245 (que no contraríe leyes chilenas, que el demandado fuera notificado y que esté ejecutoriada)."
+    },
+    {
+     "front": "¿Qué es el orden público internacional?",
+     "back": "El límite que permite no aplicar una ley extranjera competente cuando su aplicación contradice principios fundamentales del ordenamiento chileno."
+    },
+    {
+     "front": "¿Qué es el reenvío?",
+     "back": "La situación en que la norma de conflicto chilena remite a una ley extranjera cuyas normas de conflicto remiten a su vez a la ley chilena o a una tercera."
+    },
+    {
+     "front": "¿Qué criterios de nacionalidad recoge el artículo 10 de la Constitución?",
+     "back": "El ius soli (nacidos en territorio chileno, con excepciones) y el ius sanguinis (hijos de padre o madre chilenos nacidos en el extranjero)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Internacional Privado",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un francés que nunca ha vivido en Chile es dueño de un departamento en Viña del Mar. Ese inmueble se rige por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La ley francesa"
+        },
+        {
+         "key": "b",
+         "text": "La ley chilena, por el artículo 16 del Código Civil"
+        },
+        {
+         "key": "c",
+         "text": "El Código de Bustamante sin reservas"
+        },
+        {
+         "key": "d",
+         "text": "La ley que elija el dueño"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Lex rei sitae: los bienes situados en Chile se rigen por la ley chilena.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una escritura otorgada en Argentina cumple las formas argentinas. Según el artículo 17 del Código Civil, su forma:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se rige por la ley argentina"
+        },
+        {
+         "key": "b",
+         "text": "Debe repetirse en Chile"
+        },
+        {
+         "key": "c",
+         "text": "Es nula en Chile"
+        },
+        {
+         "key": "d",
+         "text": "Requiere exequátur"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Locus regit actum.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para cumplir en Chile una sentencia extranjera se necesita:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Exequátur otorgado por la Corte Suprema"
+        },
+        {
+         "key": "b",
+         "text": "Una nueva demanda en primera instancia"
+        },
+        {
+         "key": "c",
+         "text": "Una visa del cónsul"
+        },
+        {
+         "key": "d",
+         "text": "Nada"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Exequátur ante la Corte Suprema.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La sucesión de una persona se rige, por regla general, por la ley:",
+       "options": [
+        {
+         "key": "a",
+         "text": "De su nacionalidad"
+        },
+        {
+         "key": "b",
+         "text": "De su último domicilio"
+        },
+        {
+         "key": "c",
+         "text": "Del lugar donde están los bienes"
+        },
+        {
+         "key": "d",
+         "text": "Que elijan los herederos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Último domicilio del causante (artículo 955).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El límite que permite no aplicar una ley extranjera contraria a principios fundamentales chilenos es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El reenvío"
+        },
+        {
+         "key": "b",
+         "text": "La calificación"
+        },
+        {
+         "key": "c",
+         "text": "El orden público internacional"
+        },
+        {
+         "key": "d",
+         "text": "La cuestión previa"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Orden público internacional.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué protege el artículo 15 del Código Civil y a quién se aplica.",
+       "options": null,
+       "answer": null,
+       "explanation": "Se aplica a los chilenos que están en el extranjero. Siguen sujetos a la ley chilena en lo relativo a su estado de las personas y su capacidad para ejecutar actos que deban tener efectos en Chile, y en las obligaciones y derechos de familia respecto de su cónyuge y parientes chilenos. Es una excepción personal a la territorialidad del artículo 14."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Derecho Internacional Público",
    "cards": [
     {
@@ -10518,6 +11633,229 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Derecho de la Seguridad Social",
+   "cards": [
+    {
+     "front": "¿Qué es la seguridad social?",
+     "back": "El sistema que protege a las personas frente a contingencias sociales como la vejez, la invalidez, la muerte, la enfermedad, los accidentes del trabajo y la cesantía."
+    },
+    {
+     "front": "¿Qué garantiza el artículo 19 N°18 de la Constitución?",
+     "back": "El derecho a la seguridad social; el Estado garantiza el acceso a prestaciones básicas uniformes y supervigila su funcionamiento."
+    },
+    {
+     "front": "¿Qué modelos históricos inspiran la seguridad social?",
+     "back": "El de Bismarck (seguros sociales financiados por cotizaciones de trabajadores y empleadores) y el de Beveridge (protección universal financiada por el Estado)."
+    },
+    {
+     "front": "¿Qué sistema de pensiones creó el DL 3.500 de 1980?",
+     "back": "Un sistema de capitalización individual administrado por las AFP, en que cada trabajador ahorra en una cuenta propia."
+    },
+    {
+     "front": "¿Cuánto cotiza el trabajador para su pensión en una AFP?",
+     "back": "El 10% de su remuneración imponible, más la comisión de la AFP."
+    },
+    {
+     "front": "¿Cuál es la edad legal de pensión de vejez?",
+     "back": "65 años para los hombres y 60 para las mujeres."
+    },
+    {
+     "front": "¿Qué es la Pensión Garantizada Universal?",
+     "back": "Un beneficio no contributivo creado por la Ley 21.419 de 2022 para personas de 65 años o más que no integran el 10% más rico y cumplen requisitos de residencia."
+    },
+    {
+     "front": "¿Qué es el Seguro de Invalidez y Sobrevivencia (SIS)?",
+     "back": "El seguro que financia las pensiones de invalidez y de sobrevivencia de los afiliados a una AFP; lo paga el empleador."
+    },
+    {
+     "front": "¿Qué regula la Ley 16.744?",
+     "back": "El seguro social obligatorio contra accidentes del trabajo y enfermedades profesionales, administrado por mutualidades, el ISL y empresas con administración delegada."
+    },
+    {
+     "front": "¿El accidente de trayecto está cubierto por la Ley 16.744?",
+     "back": "Sí. Cubre el ocurrido en el trayecto directo entre la habitación y el lugar de trabajo, o entre dos lugares de trabajo."
+    },
+    {
+     "front": "¿Qué es el seguro de cesantía?",
+     "back": "El seguro de la Ley 19.728 que protege al trabajador que pierde su empleo, con una cuenta individual y un fondo solidario, administrado por la AFC."
+    },
+    {
+     "front": "¿Cuánto se cotiza para salud?",
+     "back": "El 7% de la remuneración imponible, que se entera en FONASA o en una ISAPRE."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho de la Seguridad Social",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El sistema de capitalización individual de las AFP fue creado por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La Ley 16.744"
+        },
+        {
+         "key": "b",
+         "text": "El DL 3.500"
+        },
+        {
+         "key": "c",
+         "text": "La Ley 19.728"
+        },
+        {
+         "key": "d",
+         "text": "La Ley 21.419"
+        }
+       ],
+       "answer": "b",
+       "explanation": "DL 3.500 de 1980.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El trabajador cotiza para su pensión en la AFP:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El 7% de su remuneración imponible"
+        },
+        {
+         "key": "b",
+         "text": "El 10% de su remuneración imponible"
+        },
+        {
+         "key": "c",
+         "text": "El 13%"
+        },
+        {
+         "key": "d",
+         "text": "Nada, lo paga el Estado"
+        }
+       ],
+       "answer": "b",
+       "explanation": "10%, más la comisión de la AFP.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un trabajador sufre un choque mientras va directo de su casa al trabajo. Ese accidente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "No está cubierto"
+        },
+        {
+         "key": "b",
+         "text": "Es un accidente de trayecto cubierto por la Ley 16.744"
+        },
+        {
+         "key": "c",
+         "text": "Solo lo cubre su ISAPRE"
+        },
+        {
+         "key": "d",
+         "text": "Lo cubre el seguro de cesantía"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Accidente de trayecto, cubierto por la Ley 16.744.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El Seguro de Invalidez y Sobrevivencia lo financia:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El trabajador"
+        },
+        {
+         "key": "b",
+         "text": "El empleador"
+        },
+        {
+         "key": "c",
+         "text": "El Estado"
+        },
+        {
+         "key": "d",
+         "text": "La AFC"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El empleador paga el SIS.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El modelo de seguridad social universal financiado por el Estado se asocia a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Bismarck"
+        },
+        {
+         "key": "b",
+         "text": "Beveridge"
+        },
+        {
+         "key": "c",
+         "text": "Keynes"
+        },
+        {
+         "key": "d",
+         "text": "Smith"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El Informe Beveridge (1942).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre una pensión contributiva y una no contributiva, con un ejemplo chileno de cada una.",
+       "options": null,
+       "answer": null,
+       "explanation": "La contributiva depende de las cotizaciones hechas por el afiliado, como la pensión de vejez financiada con el ahorro de la cuenta individual de la AFP. La no contributiva se paga sin cotizaciones previas y se financia con impuestos generales, como la Pensión Garantizada Universal."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Derecho de los Bienes",
    "cards": [
     {
@@ -12563,6 +13901,229 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Por vía oral, gran parte de la morfina se metaboliza en el hígado antes de llegar a la circulación (efecto de primer paso), así que su biodisponibilidad es baja. Por vía intravenosa llega completa, entonces basta una dosis menor para el mismo efecto."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Filosofía del Derecho",
+   "cards": [
+    {
+     "front": "¿Qué sostiene el iusnaturalismo?",
+     "back": "Que existen principios de justicia anteriores al derecho positivo y que una norma que los contradice gravemente no es verdadero derecho o pierde fuerza obligatoria."
+    },
+    {
+     "front": "¿Qué sostiene el positivismo jurídico?",
+     "back": "Que el derecho es un hecho social identificable por su fuente (quién lo dictó y cómo), separado conceptualmente de la moral: una norma puede ser válida aunque sea injusta."
+    },
+    {
+     "front": "¿Qué es la \"tesis de la separación\"?",
+     "back": "La afirmación positivista de que no hay conexión necesaria entre el derecho que es y el derecho que debe ser."
+    },
+    {
+     "front": "¿Qué es la norma fundamental (Grundnorm) en Kelsen?",
+     "back": "Una norma presupuesta, no dictada, que ordena obedecer a la primera constitución y da unidad y validez a todo el ordenamiento."
+    },
+    {
+     "front": "¿Qué es la pirámide normativa de Kelsen?",
+     "back": "La estructura escalonada del ordenamiento: cada norma es válida porque fue creada conforme a una norma superior (constitución, leyes, reglamentos, sentencias y contratos)."
+    },
+    {
+     "front": "¿Cómo definía Austin el derecho?",
+     "back": "Como mandatos del soberano respaldados por la amenaza de una sanción, dirigidos a quienes tienen el hábito de obedecerle."
+    },
+    {
+     "front": "¿Qué distingue Hart entre reglas primarias y secundarias?",
+     "back": "Las primarias imponen deberes de conducta; las secundarias versan sobre las primarias: reconocimiento, cambio y adjudicación."
+    },
+    {
+     "front": "¿Qué es la regla de reconocimiento en Hart?",
+     "back": "La regla social, practicada por los jueces y funcionarios, que fija los criterios para identificar qué normas pertenecen al sistema."
+    },
+    {
+     "front": "¿Qué crítica hizo Dworkin a Hart?",
+     "back": "Que el derecho no se compone solo de reglas sino también de principios, que los jueces aplican aunque no tengan una fuente formal, y que en los casos difíciles hay una respuesta correcta."
+    },
+    {
+     "front": "¿En qué se diferencian reglas y principios según Alexy?",
+     "back": "Las reglas se cumplen o no (todo o nada); los principios son mandatos de optimización que se cumplen en distinto grado y se ponderan cuando chocan."
+    },
+    {
+     "front": "¿Qué dice la fórmula de Radbruch?",
+     "back": "Que el derecho positivo cede ante la justicia cuando su injusticia alcanza un grado insoportable: la \"injusticia extrema no es derecho\"."
+    },
+    {
+     "front": "¿Qué sostiene el realismo jurídico?",
+     "back": "Que el derecho es lo que los tribunales efectivamente deciden; importa predecir la conducta judicial más que el texto de las normas."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Filosofía del Derecho",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Según el positivismo jurídico, una norma injusta dictada por la autoridad competente y por el procedimiento debido:",
+       "options": [
+        {
+         "key": "a",
+         "text": "No es derecho"
+        },
+        {
+         "key": "b",
+         "text": "Es derecho válido, aunque pueda criticarse moralmente"
+        },
+        {
+         "key": "c",
+         "text": "Es nula de pleno derecho"
+        },
+        {
+         "key": "d",
+         "text": "Solo obliga a los jueces"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El positivismo separa validez y justicia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La norma fundamental de Kelsen:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Es la Constitución escrita"
+        },
+        {
+         "key": "b",
+         "text": "Es una norma presupuesta que da validez al sistema"
+        },
+        {
+         "key": "c",
+         "text": "Es un tratado internacional"
+        },
+        {
+         "key": "d",
+         "text": "Es la costumbre"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es presupuesta, no dictada por nadie.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para Hart, la regla que permite identificar qué normas pertenecen al sistema es la regla de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cambio"
+        },
+        {
+         "key": "b",
+         "text": "Adjudicación"
+        },
+        {
+         "key": "c",
+         "text": "Reconocimiento"
+        },
+        {
+         "key": "d",
+         "text": "Obligación"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La regla de reconocimiento, practicada por jueces y funcionarios.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Según Alexy, cuando dos principios chocan se resuelve mediante:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La regla de la ley posterior"
+        },
+        {
+         "key": "b",
+         "text": "La ponderación"
+        },
+        {
+         "key": "c",
+         "text": "La nulidad de uno de ellos"
+        },
+        {
+         "key": "d",
+         "text": "El voto de mayoría"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los principios son mandatos de optimización y se ponderan.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "\"La injusticia extrema no es derecho\" resume la fórmula de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Austin"
+        },
+        {
+         "key": "b",
+         "text": "Kelsen"
+        },
+        {
+         "key": "c",
+         "text": "Radbruch"
+        },
+        {
+         "key": "d",
+         "text": "Holmes"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Gustav Radbruch, tras la Segunda Guerra Mundial.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la crítica de Dworkin al modelo de reglas de Hart.",
+       "options": null,
+       "answer": null,
+       "explanation": "Dworkin sostiene que el derecho incluye principios además de reglas. Los principios no se identifican por su fuente (no pasan el test de la regla de reconocimiento), tienen peso y se aplican en los casos difíciles. Por eso el juez no crea derecho con discrecionalidad cuando las reglas se acaban: debe buscar la respuesta que mejor justifique el conjunto del derecho."
       }
      ]
     }
