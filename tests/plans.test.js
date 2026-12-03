@@ -54,3 +54,11 @@ test('the UNAB medicine plan has 12 semesters and 54 courses', () => {
   assert.equal(plan.semesters.length, 12);
   assert.equal(plan.semesters.flat().length, 54);
 });
+
+test('the UNAB computer engineering plan has 10 semesters and 48 courses', () => {
+  const plan = Plans.find(p => p.id === 'civil-informatica-unab');
+  assert.equal(plan.kind, 'tecnologia');
+  assert.equal(plan.semesters.length, 10);
+  assert.equal(plan.semesters.flat().length, 48);
+  assert.ok(plan.semesters[3].includes('Electricidad y Magnetismo'));
+});

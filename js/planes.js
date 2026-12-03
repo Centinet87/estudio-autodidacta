@@ -39,6 +39,24 @@
         ['Internado de Medicina Rural y Comunitaria', 'Internado de Psiquiatría', 'Internado Electivo', 'Integrador III'],
       ],
     },
+    {
+      id: 'civil-informatica-unab',
+      name: 'Ingeniería Civil Informática',
+      kind: 'tecnologia',
+      // Daytime plan published at unab.cl/carreras/mallas/ing_civil_informatica.pdf, same on every UNAB campus.
+      semesters: [
+        ['Introducción a la Programación', 'Introducción a la Ingeniería', 'Introducción a las Matemáticas', 'Física General'],
+        ['Base de Datos', 'Cálculo Diferencial', 'Física Experimental', 'Química y Ambiente', 'Habilidades Comunicativas'],
+        ['Compliance & Accountability', 'Algoritmos y Estructuras de Datos', 'Cálculo Integral', 'Mecánica', 'Taller de Innovación y Emprendimiento I'],
+        ['Sistemas y Ecuaciones Diferenciales Lineales', 'Electricidad y Magnetismo', 'Práctica I', 'Taller de Innovación y Emprendimiento II', 'Inglés I'],
+        ['Métodos Cuantitativos', 'Paradigmas de Programación', 'Fundamentos de Computación de Alto Desempeño', 'Análisis y Diseño de Algoritmos', 'Inglés II'],
+        ['Minería de Datos', 'Desarrollo Web y Móvil', 'Infraestructura TI', 'Fundamentos de Inteligencia Artificial', 'Inglés III'],
+        ['Ingeniería de Software I', 'Aprendizaje de Máquina', 'Optimización', 'Taller de Innovación y Emprendimiento III', 'Inglés IV'],
+        ['Gestión de la Transformación Digital', 'Ingeniería de Software II', 'Ciberseguridad', 'Tópicos de Especialidad I', 'Seminario de Licenciatura en Ingeniería', 'Responsabilidad Social'],
+        ['Portafolio de Proyectos', 'Administración Financiera de Proyectos I+D+i', 'Ciencia de Datos', 'Tópicos de Especialidad II', 'Tópicos de Especialidad III'],
+        ['Proyecto de Título', 'Taller de Transferencia Tecnológica', 'Práctica II'],
+      ],
+    },
   ];
   root.PLANES = PLANES;
   if (typeof module !== 'undefined') module.exports = PLANES;
