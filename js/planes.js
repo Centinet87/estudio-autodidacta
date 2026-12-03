@@ -21,7 +21,7 @@
     },
     {
       id: 'medicina-unab',
-      name: 'Medicina UNAB Concepción',
+      name: 'Medicina',
       kind: 'medicina',
       // Plan D.U.N° 54-2024, in force since the first semester of 2025, same curriculum on every UNAB campus.
       semesters: [
