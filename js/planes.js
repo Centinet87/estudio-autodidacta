@@ -19,6 +19,26 @@
         ['Electivo II', 'Electivo III', 'Electivo IV', 'Consultorio Jurídico II', 'Actividad Final de Graduación'],
       ],
     },
+    {
+      id: 'medicina-unab',
+      name: 'Medicina UNAB Concepción',
+      kind: 'medicina',
+      // Plan D.U.N° 54-2024, in force since the first semester of 2025, same curriculum on every UNAB campus.
+      semesters: [
+        ['Fundamentos de la Medicina I', 'Bases Morfológicas y Estructurales I', 'Biología Celular', 'Química General y Orgánica', 'Razonamiento Matemático Aplicado a la Medicina', 'Habilidades Comunicativas'],
+        ['Fundamentos de la Medicina II', 'Bases Morfológicas y Estructurales II', 'Genética y Biología Molecular Humana', 'Bioestadística', 'Física Aplicada a la Medicina'],
+        ['Psicología Médica', 'Bases Funcionales I', 'Microbiología y Parasitología', 'Epidemiología', 'Inglés I'],
+        ['Bases Funcionales II', 'Medicina Familiar y Comunitaria', 'Medicina y Sociedad', 'Salud Pública', 'Inglés II'],
+        ['Semiología', 'Bases Funcionales III', 'Farmacología', 'Integrador I', 'Inglés III'],
+        ['Ética Médica', 'Clínica Médico Quirúrgica I', 'Neurología', 'Gestión en Salud', 'Métodos de Investigación', 'Inglés IV'],
+        ['Clínica Médico Quirúrgica II', 'Dermatología', 'Otorrinolaringología', 'Psiquiatría', 'Medicina Basada en la Evidencia'],
+        ['Clínica Médico Quirúrgica III', 'Traumatología y Ortopedia', 'Oftalmología', 'Urología', 'Medicina Legal y Forense', 'Pensamiento Crítico'],
+        ['Pediatría y Cirugía Infantil', 'Obstetricia y Ginecología', 'Integrador II'],
+        ['Internado de Pediatría', 'Internado de Obstetricia y Ginecología'],
+        ['Internado de Cirugía', 'Internado de Medicina Interna'],
+        ['Internado de Medicina Rural y Comunitaria', 'Internado de Psiquiatría', 'Internado Electivo', 'Integrador III'],
+      ],
+    },
   ];
   root.PLANES = PLANES;
   if (typeof module !== 'undefined') module.exports = PLANES;

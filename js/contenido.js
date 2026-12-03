@@ -4669,6 +4669,2576 @@ window.CONTENIDO = {
     }
    ],
    "exams": []
+  },
+  {
+   "subjectName": "Bases Morfológicas y Estructurales I",
+   "cards": [
+    {
+     "front": "¿Qué es la posición anatómica?",
+     "back": "De pie, mirando al frente, brazos a los lados con las palmas hacia adelante y los pies juntos apuntando hacia adelante."
+    },
+    {
+     "front": "¿Qué divide el plano sagital?",
+     "back": "El cuerpo en mitades derecha e izquierda. El plano sagital medio lo divide en dos mitades iguales."
+    },
+    {
+     "front": "¿Qué divide el plano coronal (frontal)?",
+     "back": "El cuerpo en una parte anterior y una posterior."
+    },
+    {
+     "front": "¿Qué divide el plano transversal (horizontal)?",
+     "back": "El cuerpo en una parte superior y una inferior."
+    },
+    {
+     "front": "¿Qué significan proximal y distal?",
+     "back": "En las extremidades: proximal es más cerca de la raíz del miembro y distal más lejos. El codo es proximal a la muñeca."
+    },
+    {
+     "front": "¿Qué significan medial y lateral?",
+     "back": "Medial es más cerca de la línea media del cuerpo y lateral más lejos. El dedo meñique es medial en la mano en posición anatómica."
+    },
+    {
+     "front": "¿Cuáles son los cuatro tejidos básicos?",
+     "back": "Epitelial, conectivo, muscular y nervioso."
+    },
+    {
+     "front": "¿Cuántos huesos tiene un adulto?",
+     "back": "Alrededor de 206."
+    },
+    {
+     "front": "¿Cómo se clasifican las articulaciones según su estructura?",
+     "back": "Fibrosas (como las suturas del cráneo), cartilaginosas (como la sínfisis del pubis) y sinoviales (como la rodilla), que son las más móviles."
+    },
+    {
+     "front": "¿Cuáles son los tres tipos de tejido muscular?",
+     "back": "Esquelético (estriado y voluntario), cardíaco (estriado e involuntario) y liso (no estriado e involuntario)."
+    },
+    {
+     "front": "¿Cómo se clasifica un epitelio de revestimiento?",
+     "back": "Por el número de capas (simple o estratificado) y la forma de las células de la superficie (plano, cúbico o cilíndrico)."
+    },
+    {
+     "front": "¿Qué cavidades tiene el tronco?",
+     "back": "La torácica (con las pleuras y el pericardio) y la abdominopélvica, separadas por el diafragma."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Bases Morfológicas y Estructurales I",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El plano que divide el cuerpo en una parte anterior y una posterior es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sagital"
+        },
+        {
+         "key": "b",
+         "text": "Coronal"
+        },
+        {
+         "key": "c",
+         "text": "Transversal"
+        },
+        {
+         "key": "d",
+         "text": "Oblicuo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El plano coronal o frontal corta el cuerpo de un lado a otro.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el plano que separa anterior de posterior."
+        },
+        {
+         "label": "Descarta",
+         "text": "el sagital separa derecha de izquierda y el transversal arriba de abajo."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Respecto de la muñeca, el codo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Distal"
+        },
+        {
+         "key": "b",
+         "text": "Proximal"
+        },
+        {
+         "key": "c",
+         "text": "Medial"
+        },
+        {
+         "key": "d",
+         "text": "Lateral"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El codo está más cerca de la raíz del miembro superior.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la relación entre codo y muñeca."
+        },
+        {
+         "label": "Idea clave",
+         "text": "proximal y distal se usan en las extremidades."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "¿Cuál NO es uno de los cuatro tejidos básicos?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Epitelial"
+        },
+        {
+         "key": "b",
+         "text": "Conectivo"
+        },
+        {
+         "key": "c",
+         "text": "Óseo"
+        },
+        {
+         "key": "d",
+         "text": "Nervioso"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El hueso es un tipo de tejido conectivo, no un tejido básico aparte.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el que no es tejido básico."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La rodilla es una articulación:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Fibrosa"
+        },
+        {
+         "key": "b",
+         "text": "Cartilaginosa"
+        },
+        {
+         "key": "c",
+         "text": "Sinovial"
+        },
+        {
+         "key": "d",
+         "text": "Sutura"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Tiene cápsula articular y líquido sinovial, y es muy móvil.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el tipo de articulación de la rodilla."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El músculo cardíaco es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Estriado e involuntario"
+        },
+        {
+         "key": "b",
+         "text": "Liso e involuntario"
+        },
+        {
+         "key": "c",
+         "text": "Estriado y voluntario"
+        },
+        {
+         "key": "d",
+         "text": "Liso y voluntario"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Tiene estriaciones como el esquelético, pero se contrae sin control voluntario.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "los rasgos del músculo cardíaco."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Describe la posición anatómica y explica por qué se usa.",
+       "options": null,
+       "answer": null,
+       "explanation": "De pie, mirando al frente, con los brazos a los lados, las palmas hacia adelante y los pies juntos. Se usa como referencia común: todos los términos de posición y dirección se describen desde ella, sin importar cómo esté el paciente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Biología Celular",
+   "cards": [
+    {
+     "front": "¿Qué propone el modelo de mosaico fluido?",
+     "back": "Que la membrana es una bicapa de fosfolípidos fluida, con proteínas, colesterol y glúcidos que se desplazan en ella (Singer y Nicolson, 1972)."
+    },
+    {
+     "front": "¿Qué diferencia al transporte pasivo del activo?",
+     "back": "El pasivo va a favor del gradiente y no gasta energía (difusión, canales, transportadores). El activo va en contra del gradiente y gasta ATP, como la bomba sodio-potasio."
+    },
+    {
+     "front": "¿Qué hace la bomba sodio-potasio?",
+     "back": "Saca 3 iones de sodio y mete 2 de potasio por cada ATP. Mantiene el potencial de membrana y el volumen celular."
+    },
+    {
+     "front": "¿Qué es la ósmosis?",
+     "back": "El paso de agua a través de una membrana semipermeable desde la solución con menos solutos hacia la que tiene más."
+    },
+    {
+     "front": "¿Qué le pasa a un glóbulo rojo en una solución hipotónica?",
+     "back": "Entra agua, se hincha y puede romperse (hemólisis)."
+    },
+    {
+     "front": "¿Cuáles son las fases del ciclo celular?",
+     "back": "G1, S (se replica el ADN), G2 y M (mitosis y citocinesis). G1, S y G2 forman la interfase."
+    },
+    {
+     "front": "¿Cuáles son las fases de la mitosis?",
+     "back": "Profase, prometafase, metafase, anafase y telofase."
+    },
+    {
+     "front": "¿Qué diferencia a la mitosis de la meiosis?",
+     "back": "La mitosis da dos células diploides iguales a la madre. La meiosis da cuatro células haploides distintas, con recombinación, y forma gametos."
+    },
+    {
+     "front": "¿Qué hace la proteína p53?",
+     "back": "Detiene el ciclo celular si el ADN está dañado, para repararlo, o induce apoptosis si el daño no se puede reparar."
+    },
+    {
+     "front": "¿Qué es la apoptosis?",
+     "back": "La muerte celular programada: ordenada, sin inflamación, con fragmentación del ADN y formación de cuerpos apoptóticos."
+    },
+    {
+     "front": "¿Cuáles son los tres componentes del citoesqueleto?",
+     "back": "Microfilamentos de actina, filamentos intermedios y microtúbulos de tubulina."
+    },
+    {
+     "front": "¿Qué hace el retículo endoplásmico rugoso?",
+     "back": "Sintetiza proteínas en sus ribosomas, para secreción, membranas o lisosomas, y las envía al aparato de Golgi."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Biología Celular",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Por cada ATP, la bomba sodio-potasio:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Saca 3 Na⁺ y mete 2 K⁺"
+        },
+        {
+         "key": "b",
+         "text": "Saca 2 Na⁺ y mete 3 K⁺"
+        },
+        {
+         "key": "c",
+         "text": "Mete 3 Na⁺ y saca 2 K⁺"
+        },
+        {
+         "key": "d",
+         "text": "Saca 1 Na⁺ y mete 1 K⁺"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Saca tres iones de sodio y mete dos de potasio.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la estequiometría de la bomba."
+        },
+        {
+         "label": "Idea clave",
+         "text": "deja el interior más negativo y con más potasio que el exterior."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un glóbulo rojo en una solución hipotónica:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se arruga"
+        },
+        {
+         "key": "b",
+         "text": "No cambia"
+        },
+        {
+         "key": "c",
+         "text": "Se hincha y puede romperse"
+        },
+        {
+         "key": "d",
+         "text": "Se divide"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El agua entra por ósmosis hacia el interior, que tiene más solutos.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el efecto de una solución hipotónica."
+        },
+        {
+         "label": "Descarta",
+         "text": "se arruga en una solución hipertónica, alternativa a)."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "¿En qué fase del ciclo celular se replica el ADN?",
+       "options": [
+        {
+         "key": "a",
+         "text": "G1"
+        },
+        {
+         "key": "b",
+         "text": "S"
+        },
+        {
+         "key": "c",
+         "text": "G2"
+        },
+        {
+         "key": "d",
+         "text": "M"
+        }
+       ],
+       "answer": "b",
+       "explanation": "S significa síntesis: es la fase en que se duplica el ADN.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la fase de replicación."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La meiosis produce:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dos células diploides iguales"
+        },
+        {
+         "key": "b",
+         "text": "Cuatro células haploides distintas"
+        },
+        {
+         "key": "c",
+         "text": "Dos células haploides iguales"
+        },
+        {
+         "key": "d",
+         "text": "Cuatro células diploides"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Dos divisiones seguidas reducen el número de cromosomas a la mitad y la recombinación los hace distintos.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el producto de la meiosis."
+        },
+        {
+         "label": "Descarta",
+         "text": "dos células diploides iguales es la mitosis, alternativa a)."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La apoptosis se caracteriza por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Inflamación del tejido vecino"
+        },
+        {
+         "key": "b",
+         "text": "Ser ordenada y sin inflamación"
+        },
+        {
+         "key": "c",
+         "text": "Hinchazón y rotura celular"
+        },
+        {
+         "key": "d",
+         "text": "Ocurrir solo en bacterias"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La célula se fragmenta en cuerpos apoptóticos que se fagocitan sin inflamar.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el rasgo de la apoptosis."
+        },
+        {
+         "label": "Descarta",
+         "text": "la hinchazón, la rotura y la inflamación son de la necrosis."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre transporte pasivo y activo, con un ejemplo de cada uno.",
+       "options": null,
+       "answer": null,
+       "explanation": "El transporte pasivo mueve sustancias a favor de su gradiente y no gasta energía, como la difusión del oxígeno a través de la membrana. El activo las mueve en contra del gradiente y gasta ATP, como la bomba sodio-potasio."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Romano",
+   "cards": [
+    {
+     "front": "¿Qué fue la Ley de las XII Tablas?",
+     "back": "La primera fijación escrita del derecho romano, hacia el 451-450 a.C., lograda por la presión de la plebe para conocer el derecho."
+    },
+    {
+     "front": "¿Qué es el Corpus Iuris Civilis?",
+     "back": "La compilación del derecho romano ordenada por Justiniano en el siglo VI d.C.: Instituciones, Digesto (o Pandectas), Código y Novelas."
+    },
+    {
+     "front": "¿Qué diferencia al ius civile del ius gentium?",
+     "back": "El ius civile era el derecho propio de los ciudadanos romanos. El ius gentium regía las relaciones con extranjeros y entre ellos, y era común a los pueblos."
+    },
+    {
+     "front": "¿Qué hacía el pretor?",
+     "back": "Era el magistrado de la jurisdicción. El pretor urbano (desde 367 a.C.) veía los pleitos entre ciudadanos y el peregrino (desde 242 a.C.) los pleitos con extranjeros. Con su edicto creó el derecho honorario."
+    },
+    {
+     "front": "¿Quién fue Gayo?",
+     "back": "Un jurista del siglo II d.C., autor de las Instituciones, manual que ordena el derecho en personas, cosas y acciones y que sirvió de base a las Instituciones de Justiniano."
+    },
+    {
+     "front": "¿Cómo definió Ulpiano la justicia?",
+     "back": "Como la constante y perpetua voluntad de dar a cada uno su derecho."
+    },
+    {
+     "front": "¿Cuáles son los tres preceptos del derecho según Ulpiano?",
+     "back": "Vivir honestamente, no dañar a otro y dar a cada uno lo suyo."
+    },
+    {
+     "front": "¿Qué era la patria potestas?",
+     "back": "El poder del paterfamilias sobre sus descendientes y sobre los bienes de la familia."
+    },
+    {
+     "front": "¿Cuáles eran los tres status que daban capacidad plena?",
+     "back": "El de libertad, el de ciudadanía y el de familia. Perder uno era sufrir una capitis deminutio."
+    },
+    {
+     "front": "¿Cómo definen las Instituciones de Justiniano la obligación?",
+     "back": "Un vínculo jurídico que nos constriñe a pagar algo según el derecho de nuestra ciudad."
+    },
+    {
+     "front": "¿Cuáles eran las fuentes de las obligaciones para Gayo?",
+     "back": "El contrato y el delito. Justiniano agregó el cuasicontrato y el cuasidelito."
+    },
+    {
+     "front": "¿Qué facultades daba el dominio sobre una cosa?",
+     "back": "Usarla (ius utendi), percibir sus frutos (ius fruendi) y disponer de ella (ius abutendi)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Romano",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Cuándo se redactó la Ley de las XII Tablas?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Siglo V a.C."
+        },
+        {
+         "key": "b",
+         "text": "Siglo VI d.C."
+        },
+        {
+         "key": "c",
+         "text": "Siglo II d.C."
+        },
+        {
+         "key": "d",
+         "text": "Siglo I a.C."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Hacia el 451-450 a.C., en los primeros siglos de la República.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la época de las XII Tablas."
+        },
+        {
+         "label": "Descarta",
+         "text": "el siglo VI d.C. es de Justiniano y el II d.C. es de Gayo."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El Corpus Iuris Civilis fue ordenado por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Augusto"
+        },
+        {
+         "key": "b",
+         "text": "Justiniano"
+        },
+        {
+         "key": "c",
+         "text": "Gayo"
+        },
+        {
+         "key": "d",
+         "text": "Constantino"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Justiniano, emperador de Oriente, lo ordenó entre 529 y 534.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "quién mandó compilar el Corpus."
+        },
+        {
+         "label": "Descarta",
+         "text": "Gayo fue un jurista cuyas Instituciones sirvieron de modelo."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El pretor peregrino resolvía los pleitos:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Entre ciudadanos romanos"
+        },
+        {
+         "key": "b",
+         "text": "Con extranjeros o entre ellos"
+        },
+        {
+         "key": "c",
+         "text": "Religiosos"
+        },
+        {
+         "key": "d",
+         "text": "Militares"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Fue creado en 242 a.C. para los pleitos en que intervenían extranjeros.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la competencia del pretor peregrino."
+        },
+        {
+         "label": "Descarta",
+         "text": "los pleitos entre ciudadanos eran del pretor urbano."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Cuál NO es uno de los preceptos del derecho de Ulpiano?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Vivir honestamente"
+        },
+        {
+         "key": "b",
+         "text": "No dañar a otro"
+        },
+        {
+         "key": "c",
+         "text": "Dar a cada uno lo suyo"
+        },
+        {
+         "key": "d",
+         "text": "Obedecer al emperador"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Los tres preceptos son vivir honestamente, no dañar a otro y dar a cada uno lo suyo.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el que no es de Ulpiano."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Para Gayo, las obligaciones nacen:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Del contrato y del delito"
+        },
+        {
+         "key": "b",
+         "text": "De la ley y de la costumbre"
+        },
+        {
+         "key": "c",
+         "text": "Del pacto y del testamento"
+        },
+        {
+         "key": "d",
+         "text": "Solo del contrato"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Gayo divide las obligaciones en las que nacen del contrato y las que nacen del delito.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "las fuentes según Gayo."
+        },
+        {
+         "label": "Idea clave",
+         "text": "el cuasicontrato y el cuasidelito aparecen después, con Justiniano."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre el ius civile y el ius gentium.",
+       "options": null,
+       "answer": null,
+       "explanation": "El ius civile era el derecho exclusivo de los ciudadanos romanos, formal y ligado a la ciudad. El ius gentium nació para regular el trato con extranjeros: era más flexible, basado en la buena fe, y se entendía común a todos los pueblos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Fundamentos de la Medicina I",
+   "cards": [
+    {
+     "front": "¿Cómo define la OMS la salud?",
+     "back": "Como un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades (Constitución de la OMS, 1946)."
+    },
+    {
+     "front": "¿Qué propone el modelo biopsicosocial?",
+     "back": "Que la enfermedad se entiende considerando juntos los factores biológicos, psicológicos y sociales del paciente. Lo planteó George Engel en 1977 frente al modelo biomédico."
+    },
+    {
+     "front": "¿Qué son los determinantes sociales de la salud?",
+     "back": "Las condiciones en que las personas nacen, crecen, trabajan, viven y envejecen (ingreso, educación, vivienda, trabajo), que explican buena parte de las diferencias en salud."
+    },
+    {
+     "front": "¿Cuáles son los cuatro principios de la bioética de Beauchamp y Childress?",
+     "back": "Autonomía, beneficencia, no maleficencia y justicia."
+    },
+    {
+     "front": "¿Qué diferencia la prevención primaria, secundaria y terciaria?",
+     "back": "Primaria: evitar que la enfermedad aparezca (vacunas). Secundaria: detectarla temprano (tamizaje). Terciaria: limitar secuelas y rehabilitar."
+    },
+    {
+     "front": "¿Qué regula la Ley 20.584?",
+     "back": "Los derechos y deberes de los pacientes en su atención de salud, entre ellos el consentimiento informado y la confidencialidad de la ficha clínica."
+    },
+    {
+     "front": "¿Qué es el consentimiento informado?",
+     "back": "La aceptación libre de un procedimiento por parte del paciente, después de recibir información clara sobre su objetivo, riesgos, beneficios y alternativas."
+    },
+    {
+     "front": "¿Qué son las GES (ex AUGE)?",
+     "back": "Las Garantías Explícitas en Salud de la Ley 19.966: para un listado de problemas de salud se garantizan acceso, oportunidad, calidad y protección financiera."
+    },
+    {
+     "front": "¿Qué es la Atención Primaria de Salud en Chile?",
+     "back": "El primer nivel de atención, cercano a la comunidad (CESFAM, postas rurales, CECOSF), con enfoque familiar y comunitario."
+    },
+    {
+     "front": "¿Qué es el profesionalismo médico?",
+     "back": "El compromiso de poner el bienestar del paciente por sobre el propio interés, con competencia, honestidad, confidencialidad y responsabilidad social."
+    },
+    {
+     "front": "¿Qué es la medicina basada en la evidencia?",
+     "back": "Integrar la mejor evidencia científica disponible con la experiencia clínica y los valores y preferencias del paciente."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Fundamentos de la Medicina I",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Vacunar contra el sarampión es un ejemplo de prevención:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Primaria"
+        },
+        {
+         "key": "b",
+         "text": "Secundaria"
+        },
+        {
+         "key": "c",
+         "text": "Terciaria"
+        },
+        {
+         "key": "d",
+         "text": "Cuaternaria"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La vacuna evita que la enfermedad aparezca.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el nivel de prevención."
+        },
+        {
+         "label": "Idea clave",
+         "text": "primaria actúa antes de la enfermedad; secundaria la detecta temprano."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Cuál NO es uno de los principios de Beauchamp y Childress?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Autonomía"
+        },
+        {
+         "key": "b",
+         "text": "Beneficencia"
+        },
+        {
+         "key": "c",
+         "text": "Justicia"
+        },
+        {
+         "key": "d",
+         "text": "Rentabilidad"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Los cuatro principios son autonomía, beneficencia, no maleficencia y justicia.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el que no pertenece."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El modelo biopsicosocial fue propuesto por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hipócrates"
+        },
+        {
+         "key": "b",
+         "text": "George Engel"
+        },
+        {
+         "key": "c",
+         "text": "Louis Pasteur"
+        },
+        {
+         "key": "d",
+         "text": "William Osler"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Engel lo publicó en 1977 como crítica al modelo biomédico.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el autor del modelo."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La Ley 20.584 regula:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Los derechos y deberes de los pacientes"
+        },
+        {
+         "key": "b",
+         "text": "El Código Sanitario"
+        },
+        {
+         "key": "c",
+         "text": "El sistema de ISAPRE"
+        },
+        {
+         "key": "d",
+         "text": "El ejercicio de la farmacia"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Es la ley de derechos y deberes de los pacientes, de 2012.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el contenido de la Ley 20.584."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Una mamografía de tamizaje en una mujer sin síntomas es prevención:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Primaria"
+        },
+        {
+         "key": "b",
+         "text": "Secundaria"
+        },
+        {
+         "key": "c",
+         "text": "Terciaria"
+        },
+        {
+         "key": "d",
+         "text": "Ninguna"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Busca la enfermedad en una etapa temprana, antes de que dé síntomas.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el nivel de prevención del tamizaje."
+        },
+        {
+         "label": "Idea clave",
+         "text": "detectar temprano es prevención secundaria."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es el consentimiento informado y qué debe recibir el paciente antes de darlo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es la aceptación libre y voluntaria de un procedimiento por parte del paciente. Antes debe recibir información clara y comprensible sobre el objetivo del procedimiento, sus riesgos, beneficios y alternativas, y saber que puede negarse o retirarlo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Habilidades Comunicativas",
+   "cards": [
+    {
+     "front": "¿Cuáles son los elementos de la comunicación?",
+     "back": "Emisor, receptor, mensaje, código, canal y contexto (o referente)."
+    },
+    {
+     "front": "¿Qué diferencia a la coherencia de la cohesión?",
+     "back": "La coherencia es el sentido global del texto: un tema y una progresión lógica. La cohesión es la conexión gramatical entre oraciones, con conectores, pronombres y sinónimos."
+    },
+    {
+     "front": "¿Qué es la tesis de un texto argumentativo?",
+     "back": "La idea u opinión central que el texto defiende y que los argumentos sostienen."
+    },
+    {
+     "front": "¿Cómo se estructura un texto argumentativo?",
+     "back": "Introducción con la tesis, desarrollo con los argumentos (y la refutación de objeciones) y conclusión que reafirma la tesis."
+    },
+    {
+     "front": "Da tres conectores adversativos.",
+     "back": "Sin embargo, no obstante, pero. Oponen una idea a la anterior."
+    },
+    {
+     "front": "Da tres conectores causales.",
+     "back": "Porque, ya que, puesto que. Introducen la causa de lo dicho."
+    },
+    {
+     "front": "Da tres conectores consecutivos.",
+     "back": "Por lo tanto, por ende, en consecuencia. Introducen un efecto o conclusión."
+    },
+    {
+     "front": "¿Qué diferencia parafrasear de citar?",
+     "back": "Citar reproduce las palabras exactas del autor entre comillas. Parafrasear dice la idea con palabras propias. Las dos exigen indicar la fuente."
+    },
+    {
+     "front": "¿Qué es la falacia ad hominem?",
+     "back": "Atacar a la persona que argumenta en vez de responder a su argumento."
+    },
+    {
+     "front": "¿Qué es la escucha activa?",
+     "back": "Atender al otro con intención de comprenderlo: mirar, no interrumpir, preguntar y resumir lo que dijo para confirmar."
+    },
+    {
+     "front": "¿Qué es el registro formal?",
+     "back": "El uso de la lengua para contextos académicos o profesionales: vocabulario preciso, sin muletillas ni coloquialismos, oraciones completas."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Habilidades Comunicativas",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El conector «sin embargo» es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Causal"
+        },
+        {
+         "key": "b",
+         "text": "Adversativo"
+        },
+        {
+         "key": "c",
+         "text": "Consecutivo"
+        },
+        {
+         "key": "d",
+         "text": "Aditivo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Opone la idea que sigue a la anterior.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el tipo de conector."
+        },
+        {
+         "label": "Idea clave",
+         "text": "«sin embargo» equivale a «pero» o «no obstante»."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La tesis de un texto argumentativo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Su título"
+        },
+        {
+         "key": "b",
+         "text": "La idea que el texto defiende"
+        },
+        {
+         "key": "c",
+         "text": "Un ejemplo"
+        },
+        {
+         "key": "d",
+         "text": "La bibliografía"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la opinión central que los argumentos sostienen.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "qué es la tesis."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La cohesión de un texto es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Su sentido global"
+        },
+        {
+         "key": "b",
+         "text": "La conexión gramatical entre oraciones"
+        },
+        {
+         "key": "c",
+         "text": "Su ortografía"
+        },
+        {
+         "key": "d",
+         "text": "Su extensión"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se logra con conectores, pronombres, sinónimos y elipsis.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la cohesión."
+        },
+        {
+         "label": "Descarta",
+         "text": "el sentido global es la coherencia, alternativa a)."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La falacia ad hominem consiste en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Atacar a la persona en vez del argumento"
+        },
+        {
+         "key": "b",
+         "text": "Generalizar desde pocos casos"
+        },
+        {
+         "key": "c",
+         "text": "Apelar a lo que piensa la mayoría"
+        },
+        {
+         "key": "d",
+         "text": "Usar la conclusión como premisa"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Desvía la discusión del argumento hacia quien lo dice.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la falacia ad hominem."
+        },
+        {
+         "label": "Descarta",
+         "text": "la b) es generalización apresurada, la c) es ad populum y la d) es petición de principio."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El conector «por lo tanto» es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Consecutivo"
+        },
+        {
+         "key": "b",
+         "text": "Adversativo"
+        },
+        {
+         "key": "c",
+         "text": "Concesivo"
+        },
+        {
+         "key": "d",
+         "text": "Temporal"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Introduce una consecuencia o conclusión.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el tipo de conector."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Qué diferencia hay entre citar y parafrasear, y qué tienen en común?",
+       "options": null,
+       "answer": null,
+       "explanation": "Citar es copiar las palabras exactas del autor entre comillas; parafrasear es expresar su idea con palabras propias. En ambos casos hay que indicar la fuente, porque la idea no es nuestra."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Historia del Derecho",
+   "cards": [
+    {
+     "front": "¿Qué es el ius commune?",
+     "back": "El derecho común europeo formado por el derecho romano de Justiniano y el derecho canónico, estudiado en las universidades desde la Edad Media (Bolonia, siglos XI y XII)."
+    },
+    {
+     "front": "¿Qué son las Siete Partidas?",
+     "back": "Un cuerpo de derecho castellano redactado bajo Alfonso X el Sabio en el siglo XIII, inspirado en el ius commune. Rigió en América como derecho supletorio."
+    },
+    {
+     "front": "¿Qué fue el derecho indiano?",
+     "back": "Las normas dictadas para gobernar las Indias durante el dominio español, por la Corona y por autoridades en América. El derecho castellano se aplicaba en subsidio."
+    },
+    {
+     "front": "¿De qué año es la Recopilación de Leyes de los Reinos de las Indias?",
+     "back": "De 1680."
+    },
+    {
+     "front": "¿Qué era la Real Audiencia?",
+     "back": "El tribunal superior en Indias, que además tenía funciones de gobierno. En Chile funcionó primero en Concepción (1567) y desde 1609 en Santiago."
+    },
+    {
+     "front": "¿Qué es la codificación?",
+     "back": "El proceso del siglo XIX de reunir el derecho de una materia en un solo cuerpo escrito, ordenado en artículos y sistemático, que reemplaza a las fuentes anteriores."
+    },
+    {
+     "front": "¿De qué año es el Código Civil francés?",
+     "back": "De 1804 (Código de Napoleón). Fue el modelo de la codificación civil del siglo XIX."
+    },
+    {
+     "front": "¿Quién redactó el Código Civil chileno y cuándo empezó a regir?",
+     "back": "Andrés Bello. Se promulgó en 1855 y rige desde el 1 de enero de 1857."
+    },
+    {
+     "front": "¿Cuáles fueron las fuentes del Código Civil chileno?",
+     "back": "El derecho romano, las Siete Partidas y el derecho castellano, el Código Civil francés y autores como Pothier y Savigny."
+    },
+    {
+     "front": "¿Cuándo se promulgaron el Código de Comercio y el Código Penal chilenos?",
+     "back": "El de Comercio en 1865 y el Penal en 1874."
+    },
+    {
+     "front": "¿Por qué la Independencia no cambió de inmediato el derecho privado en Chile?",
+     "back": "Las leyes castellanas e indianas siguieron vigentes hasta que los códigos las reemplazaron. Primero cambió el derecho político, con las constituciones."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Historia del Derecho",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Desde cuándo rige el Código Civil chileno?",
+       "options": [
+        {
+         "key": "a",
+         "text": "1810"
+        },
+        {
+         "key": "b",
+         "text": "1855"
+        },
+        {
+         "key": "c",
+         "text": "1857"
+        },
+        {
+         "key": "d",
+         "text": "1865"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Se promulgó en 1855, pero empezó a regir el 1 de enero de 1857.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la entrada en vigencia, no la promulgación."
+        },
+        {
+         "label": "Descarta",
+         "text": "1855 es la promulgación y 1865 es el Código de Comercio."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Las Siete Partidas se redactaron bajo:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Justiniano"
+        },
+        {
+         "key": "b",
+         "text": "Alfonso X el Sabio"
+        },
+        {
+         "key": "c",
+         "text": "Napoleón"
+        },
+        {
+         "key": "d",
+         "text": "Andrés Bello"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Las Partidas son obra del rey castellano Alfonso X, en el siglo XIII.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el autor de las Siete Partidas."
+        },
+        {
+         "label": "Descarta",
+         "text": "Justiniano compiló el derecho romano en el siglo VI y Bello redactó el Código Civil chileno."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La Recopilación de Leyes de los Reinos de las Indias es de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1492"
+        },
+        {
+         "key": "b",
+         "text": "1680"
+        },
+        {
+         "key": "c",
+         "text": "1810"
+        },
+        {
+         "key": "d",
+         "text": "1857"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Recopilación se publicó en 1680, bajo Carlos II.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el año de la Recopilación de Indias."
+        },
+        {
+         "label": "Idea clave",
+         "text": "es del período colonial, antes de la Independencia y de los códigos."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El ius commune se formó con:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El derecho romano justinianeo y el derecho canónico"
+        },
+        {
+         "key": "b",
+         "text": "El derecho germánico y el musulmán"
+        },
+        {
+         "key": "c",
+         "text": "Solo el derecho indiano"
+        },
+        {
+         "key": "d",
+         "text": "Los códigos del siglo XIX"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Por eso se le llama también derecho romano-canónico.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "las dos fuentes del ius commune."
+        },
+        {
+         "label": "Idea clave",
+         "text": "las universidades medievales estudiaban el Corpus Iuris Civilis y el derecho de la Iglesia."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Una fuente directa del Código Civil chileno fue:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El Código Civil alemán de 1900"
+        },
+        {
+         "key": "b",
+         "text": "El Código Civil francés de 1804"
+        },
+        {
+         "key": "c",
+         "text": "La Constitución de 1980"
+        },
+        {
+         "key": "d",
+         "text": "El common law inglés"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Bello usó el Código de Napoleón junto al derecho romano y castellano.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "una fuente que Bello pudo usar."
+        },
+        {
+         "label": "Descarta",
+         "text": "el código alemán y la Constitución de 1980 son posteriores a 1855."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Qué diferencia a un código moderno de una recopilación como la de Indias?",
+       "options": null,
+       "answer": null,
+       "explanation": "Una recopilación junta normas dictadas en distintos momentos, sin reemplazar las anteriores ni ordenarlas en un sistema único. Un código regula una materia completa en un solo cuerpo, ordenado en artículos numerados, con un lenguaje general y abstracto, y deroga las fuentes anteriores sobre esa materia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Instituciones Políticas y Derecho Constitucional Orgánico",
+   "cards": [
+    {
+     "front": "¿Qué diferencia al poder constituyente originario del derivado?",
+     "back": "El originario crea una Constitución nueva y no tiene límites jurídicos previos. El derivado reforma la Constitución vigente siguiendo el procedimiento y los límites que ella misma fija."
+    },
+    {
+     "front": "¿Qué forma de Estado tiene Chile?",
+     "back": "Unitario (art. 3 CPR). Su administración es funcional y territorialmente descentralizada o desconcentrada."
+    },
+    {
+     "front": "¿Qué forma de gobierno tiene Chile?",
+     "back": "Una república democrática (art. 4 CPR) con régimen presidencial."
+    },
+    {
+     "front": "¿Qué dice el principio de supremacía constitucional (art. 6 CPR)?",
+     "back": "Los órganos del Estado deben someter su acción a la Constitución y a las normas dictadas conforme a ella. Sus preceptos obligan a autoridades, personas, instituciones y grupos."
+    },
+    {
+     "front": "¿Qué establece el principio de juridicidad (art. 7 CPR)?",
+     "back": "Los órganos actúan válidamente con investidura regular, dentro de su competencia y en la forma que prescriba la ley. Todo acto en contravención es nulo."
+    },
+    {
+     "front": "¿Cuánto dura el mandato presidencial?",
+     "back": "Cuatro años, sin reelección para el período siguiente (art. 25 CPR)."
+    },
+    {
+     "front": "¿Cómo se compone el Congreso Nacional?",
+     "back": "Por la Cámara de Diputadas y Diputados, con 155 miembros elegidos por cuatro años, y el Senado, con 50 senadores elegidos por ocho años."
+    },
+    {
+     "front": "¿Cuántos ministros tiene el Tribunal Constitucional?",
+     "back": "Diez (art. 92 CPR)."
+    },
+    {
+     "front": "¿Qué hace la Contraloría General de la República?",
+     "back": "Controla la legalidad de los actos de la Administración (toma de razón) y fiscaliza el ingreso e inversión de los fondos públicos (art. 98 CPR)."
+    },
+    {
+     "front": "¿Qué propuso Montesquieu con la separación de poderes?",
+     "back": "Repartir las funciones legislativa, ejecutiva y judicial en órganos distintos, para que el poder frene al poder y proteja la libertad."
+    },
+    {
+     "front": "¿Qué es un Estado de derecho?",
+     "back": "Aquel donde gobernantes y gobernados se someten a normas jurídicas preexistentes, con separación de poderes, respeto de los derechos fundamentales y control de los actos del poder."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Instituciones Políticas y Derecho Constitucional Orgánico",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Cuántos senadores tiene el Senado de Chile?",
+       "options": [
+        {
+         "key": "a",
+         "text": "38"
+        },
+        {
+         "key": "b",
+         "text": "50"
+        },
+        {
+         "key": "c",
+         "text": "120"
+        },
+        {
+         "key": "d",
+         "text": "155"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El Senado tiene 50 miembros desde la reforma electoral de 2015.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el número de senadores."
+        },
+        {
+         "label": "Descarta",
+         "text": "155 es el número de diputados."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El Presidente de la República dura en su cargo:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cuatro años, sin reelección para el período siguiente"
+        },
+        {
+         "key": "b",
+         "text": "Seis años, sin reelección"
+        },
+        {
+         "key": "c",
+         "text": "Cuatro años, con reelección inmediata"
+        },
+        {
+         "key": "d",
+         "text": "Ocho años"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Art. 25 CPR: cuatro años y no puede ser reelegido para el período siguiente.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la duración del mandato presidencial."
+        },
+        {
+         "label": "Idea clave",
+         "text": "puede volver a postular, pero no de forma inmediata."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El art. 7 de la Constitución consagra:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El principio de juridicidad"
+        },
+        {
+         "key": "b",
+         "text": "La libertad de culto"
+        },
+        {
+         "key": "c",
+         "text": "El plebiscito"
+        },
+        {
+         "key": "d",
+         "text": "El derecho de propiedad"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Los órganos actúan válidamente con investidura regular, dentro de su competencia y en la forma legal.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el principio del art. 7."
+        },
+        {
+         "label": "Idea clave",
+         "text": "el acto que no cumple esos requisitos es nulo."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Según el art. 3 de la Constitución, Chile es un Estado:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Federal"
+        },
+        {
+         "key": "b",
+         "text": "Unitario"
+        },
+        {
+         "key": "c",
+         "text": "Confederado"
+        },
+        {
+         "key": "d",
+         "text": "Autonómico"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Chile tiene un solo centro de poder político, con regiones que no son Estados.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la forma de Estado."
+        },
+        {
+         "label": "Idea clave",
+         "text": "hay descentralización administrativa, no política como en un Estado federal."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Qué órgano realiza la toma de razón de los actos de la Administración?",
+       "options": [
+        {
+         "key": "a",
+         "text": "El Tribunal Constitucional"
+        },
+        {
+         "key": "b",
+         "text": "La Corte Suprema"
+        },
+        {
+         "key": "c",
+         "text": "La Contraloría General de la República"
+        },
+        {
+         "key": "d",
+         "text": "El Senado"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La toma de razón es el control preventivo de legalidad de la Contraloría.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el órgano que hace la toma de razón."
+        },
+        {
+         "label": "Idea clave",
+         "text": "art. 98 y 99 CPR."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre el poder constituyente originario y el derivado.",
+       "options": null,
+       "answer": null,
+       "explanation": "El poder constituyente originario dicta una Constitución nueva, ya sea al nacer un Estado o tras una ruptura, y no está sujeto a normas jurídicas previas. El derivado reforma la Constitución vigente: actúa por el procedimiento y con los quórums que ella fija, por lo que es un poder limitado."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Introducción al Derecho",
+   "cards": [
+    {
+     "front": "Formato: pregunta",
+     "back": "respuesta. Artículos del Código Civil chileno (CC)."
+    },
+    {
+     "front": "¿Cómo define la ley el artículo 1 del Código Civil?",
+     "back": "Como una declaración de la voluntad soberana que, manifestada en la forma prescrita por la Constitución, manda, prohíbe o permite."
+    },
+    {
+     "front": "¿Qué diferencia al derecho objetivo del derecho subjetivo?",
+     "back": "El objetivo es el conjunto de normas que rigen la conducta en sociedad. El subjetivo es la facultad que esas normas reconocen a una persona para exigir algo de otra."
+    },
+    {
+     "front": "¿Qué rasgos distinguen la norma jurídica de la norma moral?",
+     "back": "La jurídica es heterónoma, bilateral, exterior y coercible. La moral es autónoma, unilateral, interior e incoercible."
+    },
+    {
+     "front": "¿Cuáles son las fuentes formales del derecho?",
+     "back": "La Constitución y la ley, la costumbre, la jurisprudencia, la doctrina, los actos jurídicos (como el contrato) y los principios generales del derecho."
+    },
+    {
+     "front": "¿Qué valor tiene la costumbre en materia civil?",
+     "back": "Solo constituye derecho cuando la ley se remite a ella (art. 2 CC). Es costumbre según la ley, no en silencio ni contra ella."
+    },
+    {
+     "front": "¿Cuándo vale la costumbre en materia comercial?",
+     "back": "Suple el silencio de la ley si sus hechos son uniformes, públicos, generalmente ejecutados en la República o en una localidad y reiterados por largo tiempo (art. 4 del Código de Comercio)."
+    },
+    {
+     "front": "¿A quién obligan las sentencias judiciales según el art. 3 CC?",
+     "back": "Solo a las partes de la causa en que se pronuncian: es el efecto relativo de las sentencias."
+    },
+    {
+     "front": "¿Desde cuándo se presume conocida la ley?",
+     "back": "Desde que entra en vigencia, por regla general con su publicación en el Diario Oficial (arts. 6 y 7 CC). Después nadie puede alegar ignorancia de ella (art. 8 CC)."
+    },
+    {
+     "front": "¿Qué dice el art. 19 inciso 1 del CC?",
+     "back": "Cuando el sentido de la ley es claro, no se desatenderá su tenor literal a pretexto de consultar su espíritu."
+    },
+    {
+     "front": "¿Cuáles son los elementos de interpretación de la ley del Código Civil?",
+     "back": "Gramatical, histórico, lógico y sistemático (arts. 19 a 24 CC)."
+    },
+    {
+     "front": "¿Qué dice el art. 9 del CC sobre la retroactividad?",
+     "back": "La ley puede solo disponer para lo futuro y no tendrá jamás efecto retroactivo. Obliga al juez, no al legislador, que sí puede dictar leyes retroactivas salvo donde la Constitución lo prohíbe (por ejemplo, en materia penal desfavorable)."
+    },
+    {
+     "front": "¿Qué representa la pirámide de Kelsen?",
+     "back": "La jerarquía de las normas: la Constitución en la cima, luego las leyes, los reglamentos y los actos particulares. Cada norma vale porque se ajusta a la superior."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Introducción al Derecho",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Según el art. 2 del Código Civil, la costumbre en materia civil:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Siempre es fuente del derecho"
+        },
+        {
+         "key": "b",
+         "text": "Solo constituye derecho cuando la ley se remite a ella"
+        },
+        {
+         "key": "c",
+         "text": "Prima sobre la ley"
+        },
+        {
+         "key": "d",
+         "text": "Nunca es fuente del derecho"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La costumbre civil vale solo «según la ley»: cuando la ley se remite a ella.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el valor de la costumbre en materia civil."
+        },
+        {
+         "label": "Idea clave",
+         "text": "el art. 2 CC dice que la costumbre no constituye derecho sino en los casos en que la ley se remite a ella."
+        },
+        {
+         "label": "Descarta",
+         "text": "la c) es al revés (la ley prima) y la a) y la d) son absolutas."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Según el art. 3 del Código Civil, las sentencias judiciales obligan:",
+       "options": [
+        {
+         "key": "a",
+         "text": "A todos los jueces del país"
+        },
+        {
+         "key": "b",
+         "text": "Solo en las causas en que se pronuncian"
+        },
+        {
+         "key": "c",
+         "text": "A todos los habitantes"
+        },
+        {
+         "key": "d",
+         "text": "Solo a la Corte Suprema"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es el efecto relativo de las sentencias.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el alcance de una sentencia."
+        },
+        {
+         "label": "Idea clave",
+         "text": "el art. 3 inciso 2 CC limita su fuerza obligatoria a las causas en que actualmente se pronuncian."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "¿Cuál NO es un elemento de interpretación de la ley del Código Civil?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Gramatical"
+        },
+        {
+         "key": "b",
+         "text": "Histórico"
+        },
+        {
+         "key": "c",
+         "text": "Sistemático"
+        },
+        {
+         "key": "d",
+         "text": "Jurisprudencial"
+        }
+       ],
+       "answer": "d",
+       "explanation": "La jurisprudencia es una fuente del derecho, no un elemento de interpretación del Código.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el que no pertenece a la lista de los arts. 19 a 24 CC."
+        },
+        {
+         "label": "Idea clave",
+         "text": "los elementos son gramatical, histórico, lógico y sistemático."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La ley se presume conocida por todos:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Desde que la aprueba el Congreso"
+        },
+        {
+         "key": "b",
+         "text": "Desde que entra en vigencia"
+        },
+        {
+         "key": "c",
+         "text": "Seis meses después de publicada"
+        },
+        {
+         "key": "d",
+         "text": "Solo si se notifica a cada persona"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Rige desde su vigencia, por regla general su publicación en el Diario Oficial.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "desde cuándo nadie puede alegar ignorancia de la ley."
+        },
+        {
+         "label": "Idea clave",
+         "text": "arts. 7 y 8 CC: publicada la ley, se entiende conocida de todos."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Qué rasgo distingue a la norma jurídica de la norma moral?",
+       "options": [
+        {
+         "key": "a",
+         "text": "La autonomía"
+        },
+        {
+         "key": "b",
+         "text": "La interioridad"
+        },
+        {
+         "key": "c",
+         "text": "La coercibilidad"
+        },
+        {
+         "key": "d",
+         "text": "La unilateralidad"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Solo la norma jurídica puede imponerse por la fuerza si no se cumple.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el rasgo propio del derecho."
+        },
+        {
+         "label": "Idea clave",
+         "text": "autonomía, interioridad y unilateralidad son rasgos de la moral."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica en tres frases qué dice el art. 9 del Código Civil sobre la retroactividad y a quién obliga.",
+       "options": null,
+       "answer": null,
+       "explanation": "La ley puede solo disponer para lo futuro y no tendrá jamás efecto retroactivo. Esa regla es una ley más, así que obliga al juez, que no puede darle efecto retroactivo a una ley por su cuenta. El legislador sí puede dictar leyes retroactivas, salvo donde la Constitución lo prohíbe, como en materia penal desfavorable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Química General y Orgánica",
+   "cards": [
+    {
+     "front": "¿Qué es un mol?",
+     "back": "La cantidad de sustancia que tiene $6{,}022\\cdot10^{23}$ partículas (número de Avogadro)."
+    },
+    {
+     "front": "¿Cómo se define el pH?",
+     "back": "$\\mathrm{pH} = -\\log[\\mathrm{H^+}]$. Bajo 7 es ácido, 7 es neutro y sobre 7 es básico (a 25 °C)."
+    },
+    {
+     "front": "¿Cuál es el pH normal de la sangre arterial?",
+     "back": "Entre 7,35 y 7,45."
+    },
+    {
+     "front": "¿Qué es una solución amortiguadora (buffer)?",
+     "back": "Una mezcla de un ácido débil y su base conjugada que resiste cambios de pH al agregar pequeñas cantidades de ácido o base."
+    },
+    {
+     "front": "¿Cuál es el principal buffer de la sangre?",
+     "back": "El sistema bicarbonato/ácido carbónico: $\\mathrm{CO_2 + H_2O \\rightleftharpoons H_2CO_3 \\rightleftharpoons H^+ + HCO_3^-}$."
+    },
+    {
+     "front": "¿Qué dice la ecuación de Henderson-Hasselbalch?",
+     "back": "$\\mathrm{pH} = \\mathrm{p}K_a + \\log\\dfrac{[\\text{base}]}{[\\text{ácido}]}$."
+    },
+    {
+     "front": "¿Qué diferencia un enlace iónico de uno covalente?",
+     "back": "El iónico se forma por transferencia de electrones entre átomos de electronegatividad muy distinta (NaCl). El covalente, por compartir electrones (H₂O)."
+    },
+    {
+     "front": "¿Qué es un puente de hidrógeno?",
+     "back": "La atracción entre un hidrógeno unido a un átomo muy electronegativo (O, N o F) y otro átomo electronegativo cercano. Explica propiedades del agua y la doble hélice del ADN."
+    },
+    {
+     "front": "¿Qué grupo funcional define a un alcohol?",
+     "back": "El hidroxilo, –OH."
+    },
+    {
+     "front": "¿Qué grupo funcional define a un ácido carboxílico?",
+     "back": "El carboxilo, –COOH."
+    },
+    {
+     "front": "¿Qué grupo funcional define a una amina?",
+     "back": "El amino, –NH₂ (o sus formas sustituidas)."
+    },
+    {
+     "front": "¿Qué son los enantiómeros?",
+     "back": "Isómeros que son imágenes especulares no superponibles, por tener un carbono quiral. Pueden tener efectos biológicos distintos."
+    },
+    {
+     "front": "¿Qué es la osmolaridad?",
+     "back": "El número de osmoles de soluto por litro de solución. La del plasma es de unos 285 a 295 mOsm/L."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Química General y Orgánica",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una solución con $[\\mathrm{H^+}] = 10^{-4}\\ \\mathrm{M}$ tiene un pH de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4"
+        },
+        {
+         "key": "b",
+         "text": "−4"
+        },
+        {
+         "key": "c",
+         "text": "10"
+        },
+        {
+         "key": "d",
+         "text": "0,0001"
+        }
+       ],
+       "answer": "a",
+       "explanation": "El pH es el logaritmo negativo de la concentración de protones.",
+       "steps": [
+        {
+         "label": "Fórmula",
+         "text": "$\\mathrm{pH} = -\\log[\\mathrm{H^+}]$."
+        },
+        {
+         "label": "Cómo se usa",
+         "text": "$-\\log(10^{-4}) = 4$."
+        },
+        {
+         "label": "Resultado",
+         "text": "pH 4, alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El pH normal de la sangre arterial está entre:",
+       "options": [
+        {
+         "key": "a",
+         "text": "6,8 y 7,0"
+        },
+        {
+         "key": "b",
+         "text": "7,35 y 7,45"
+        },
+        {
+         "key": "c",
+         "text": "7,8 y 8,0"
+        },
+        {
+         "key": "d",
+         "text": "1,5 y 3,5"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Fuera de ese rango hay acidemia (bajo 7,35) o alcalemia (sobre 7,45).",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el rango normal."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El grupo –COOH corresponde a un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Alcohol"
+        },
+        {
+         "key": "b",
+         "text": "Aldehído"
+        },
+        {
+         "key": "c",
+         "text": "Ácido carboxílico"
+        },
+        {
+         "key": "d",
+         "text": "Amina"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El carboxilo es el grupo de los ácidos orgánicos, como el ácido acético.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el grupo funcional."
+        },
+        {
+         "label": "Descarta",
+         "text": "el alcohol tiene –OH y la amina –NH₂."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El cloruro de sodio (NaCl) se forma por un enlace:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Covalente polar"
+        },
+        {
+         "key": "b",
+         "text": "Iónico"
+        },
+        {
+         "key": "c",
+         "text": "Puente de hidrógeno"
+        },
+        {
+         "key": "d",
+         "text": "Metálico"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El sodio cede un electrón al cloro y se atraen como iones.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el tipo de enlace del NaCl."
+        },
+        {
+         "label": "Idea clave",
+         "text": "gran diferencia de electronegatividad, transferencia de electrones."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un buffer está formado por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un ácido fuerte y una base fuerte"
+        },
+        {
+         "key": "b",
+         "text": "Un ácido débil y su base conjugada"
+        },
+        {
+         "key": "c",
+         "text": "Agua destilada"
+        },
+        {
+         "key": "d",
+         "text": "Una sal neutra"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El ácido débil neutraliza bases y su base conjugada neutraliza ácidos.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la composición de un buffer."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Cuántas moléculas hay en 0,5 mol de glucosa? Muestra el cálculo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Se multiplica por el número de Avogadro: $0{,}5\\ \\mathrm{mol} \\times 6{,}022\\cdot10^{23}\\ \\mathrm{mol^{-1}} = 3{,}011\\cdot10^{23}$ moléculas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Razonamiento Matemático Aplicado a la Medicina",
+   "cards": [
+    {
+     "front": "¿Cómo se calcula una dosis por peso?",
+     "back": "Dosis total = dosis por kilo × peso. Con 10 mg/kg y 30 kg: $10 \\times 30 = 300\\ \\mathrm{mg}$."
+    },
+    {
+     "front": "¿Qué significa una solución al 5 % p/v?",
+     "back": "5 gramos de soluto por cada 100 mL de solución."
+    },
+    {
+     "front": "¿Cuántos mg hay en 1 g?",
+     "back": "1000 mg. Y 1 mg son 1000 µg."
+    },
+    {
+     "front": "¿Cuántos mL hay en 1 L?",
+     "back": "1000 mL. Y 1 dL son 100 mL."
+    },
+    {
+     "front": "¿Qué es la vida media de un fármaco?",
+     "back": "El tiempo en que su concentración en el plasma baja a la mitad. Tras $n$ vidas medias queda $\\left(\\tfrac{1}{2}\\right)^n$ de lo inicial."
+    },
+    {
+     "front": "¿Cuánto fármaco queda después de 4 vidas medias?",
+     "back": "$\\left(\\tfrac{1}{2}\\right)^4 = \\tfrac{1}{16}$, es decir, alrededor del 6 %. En la práctica se considera eliminado tras 4 a 5 vidas medias."
+    },
+    {
+     "front": "¿Cómo se plantea una regla de tres directa?",
+     "back": "Si $a$ corresponde a $b$, entonces $x$ corresponde a $\\dfrac{x \\cdot b}{a}$. Sirve cuando las dos magnitudes crecen juntas."
+    },
+    {
+     "front": "¿Cómo se calcula un caudal en mL/h?",
+     "back": "Volumen total dividido por el tiempo: 1000 mL en 8 h son $1000 / 8 = 125\\ \\mathrm{mL/h}$."
+    },
+    {
+     "front": "¿Cuántas gotas son 1 mL con un equipo de macrogoteo estándar?",
+     "back": "20 gotas. Con microgoteo, 60 microgotas."
+    },
+    {
+     "front": "Si el pH baja una unidad, ¿cuánto cambia la concentración de H⁺?",
+     "back": "Se multiplica por 10, porque la escala de pH es logarítmica en base 10."
+    },
+    {
+     "front": "¿Cómo se calcula el índice de masa corporal?",
+     "back": "$\\mathrm{IMC} = \\dfrac{\\text{peso (kg)}}{\\text{talla (m)}^2}$. Con 70 kg y 1,75 m: $70 / 3{,}0625 \\approx 22{,}9$."
+    },
+    {
+     "front": "¿Qué es un porcentaje?",
+     "back": "Una fracción de 100: el 15 % de 200 es $0{,}15 \\times 200 = 30$."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Razonamiento Matemático Aplicado a la Medicina",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un niño de 20 kg debe recibir 15 mg/kg de paracetamol. ¿Cuánto le das?",
+       "options": [
+        {
+         "key": "a",
+         "text": "150 mg"
+        },
+        {
+         "key": "b",
+         "text": "300 mg"
+        },
+        {
+         "key": "c",
+         "text": "30 mg"
+        },
+        {
+         "key": "d",
+         "text": "3000 mg"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se multiplica la dosis por kilo por el peso.",
+       "steps": [
+        {
+         "label": "Fórmula",
+         "text": "dosis total = dosis por kilo × peso."
+        },
+        {
+         "label": "Cómo se usa",
+         "text": "$15\\ \\mathrm{mg/kg} \\times 20\\ \\mathrm{kg} = 300\\ \\mathrm{mg}$."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Cuántos gramos de glucosa hay en 500 mL de suero glucosado al 5 %?",
+       "options": [
+        {
+         "key": "a",
+         "text": "5 g"
+        },
+        {
+         "key": "b",
+         "text": "25 g"
+        },
+        {
+         "key": "c",
+         "text": "50 g"
+        },
+        {
+         "key": "d",
+         "text": "2,5 g"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Al 5 % p/v son 5 g por cada 100 mL.",
+       "steps": [
+        {
+         "label": "Idea clave",
+         "text": "500 mL son 5 veces 100 mL."
+        },
+        {
+         "label": "Cómo se usa",
+         "text": "$5\\ \\mathrm{g} \\times 5 = 25\\ \\mathrm{g}$."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un fármaco tiene una vida media de 6 horas. Si hay 80 mg en el plasma, ¿cuánto queda a las 18 horas?",
+       "options": [
+        {
+         "key": "a",
+         "text": "40 mg"
+        },
+        {
+         "key": "b",
+         "text": "20 mg"
+        },
+        {
+         "key": "c",
+         "text": "10 mg"
+        },
+        {
+         "key": "d",
+         "text": "0 mg"
+        }
+       ],
+       "answer": "c",
+       "explanation": "En 18 horas pasan tres vidas medias.",
+       "steps": [
+        {
+         "label": "Cómo se usa",
+         "text": "$18 / 6 = 3$ vidas medias, y $80 \\to 40 \\to 20 \\to 10\\ \\mathrm{mg}$."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Hay que pasar 1000 mL de suero en 8 horas. ¿A cuántos mL por hora?",
+       "options": [
+        {
+         "key": "a",
+         "text": "100 mL/h"
+        },
+        {
+         "key": "b",
+         "text": "125 mL/h"
+        },
+        {
+         "key": "c",
+         "text": "80 mL/h"
+        },
+        {
+         "key": "d",
+         "text": "150 mL/h"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El caudal es el volumen dividido por el tiempo.",
+       "steps": [
+        {
+         "label": "Cómo se usa",
+         "text": "$1000\\ \\mathrm{mL} / 8\\ \\mathrm{h} = 125\\ \\mathrm{mL/h}$."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Si la concentración de H⁺ de una solución se multiplica por 10, su pH:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sube 1"
+        },
+        {
+         "key": "b",
+         "text": "Baja 1"
+        },
+        {
+         "key": "c",
+         "text": "Se multiplica por 10"
+        },
+        {
+         "key": "d",
+         "text": "No cambia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El pH es el logaritmo negativo: más protones, pH más bajo.",
+       "steps": [
+        {
+         "label": "Fórmula",
+         "text": "$\\mathrm{pH} = -\\log[\\mathrm{H^+}]$."
+        },
+        {
+         "label": "Cómo se usa",
+         "text": "$-\\log(10\\,[\\mathrm{H^+}]) = -1 - \\log[\\mathrm{H^+}]$, una unidad menos."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Un jarabe trae 250 mg en 5 mL. ¿Cuántos mL das para una dosis de 375 mg? Muestra el cálculo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Por regla de tres: si 250 mg están en 5 mL, 375 mg están en $\\dfrac{375 \\times 5}{250} = 7{,}5\\ \\mathrm{mL}$."
+      }
+     ]
+    }
+   ]
   }
  ]
 };

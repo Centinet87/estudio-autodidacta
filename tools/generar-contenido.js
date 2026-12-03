@@ -1,6 +1,7 @@
 // Bundles ../contenido/ into js/contenido.js, which the app adds to the matching subjects on start.
 //  - contenido/<course>/: tarjetas.md + exam .md files for a Canvas course (COURSES maps folder → Canvas id).
 //  - contenido/medicina/<NN-name>.md: cards for the Medicine example subject built from ../examenes/<NN-name>.md.
+//  - contenido/asignaturas/<Subject name>/: tarjetas.md + exam .md files for every subject with that exact name (study plans).
 // Run: node tools/generar-contenido.js
 const fs = require('node:fs');
 const path = require('node:path');
@@ -17,6 +18,10 @@ const readIn = folder => file => fs.readFileSync(path.join(folder, file), 'utf8'
 const cardsOf = text => Parser.parseCardLines(text).cards;
 
 function coursePack(dir, canvasId) {
+  return { canvasId, label: dir, ...folderPack(dir) };
+}
+
+function folderPack(dir) {
   const read = readIn(path.join(contentDir, dir));
   const files = fs.readdirSync(path.join(contentDir, dir)).filter(f => f.endsWith('.md')).sort();
   const exams = files.filter(f => f !== 'tarjetas.md').map(f => Parser.parseExam(read(f)));
@@ -24,7 +29,7 @@ function coursePack(dir, canvasId) {
     const broken = exam.questions.filter(q => q.options && !q.answer);
     if (broken.length) throw new Error(`${dir}: «${exam.title}» sin pauta en ${broken.map(q => q.n).join(', ')}`);
   }
-  return { canvasId, label: dir, cards: files.includes('tarjetas.md') ? cardsOf(read('tarjetas.md')) : [], exams };
+  return { cards: files.includes('tarjetas.md') ? cardsOf(read('tarjetas.md')) : [], exams };
 }
 
 /** Same subject name as tools/generar-semilla.js gives the example subject. */
@@ -35,9 +40,12 @@ function medicinePack(file) {
 }
 
 const medicineDir = path.join(contentDir, 'medicina');
+const subjectsDir = path.join(contentDir, 'asignaturas');
+const subjectPack = name => ({ subjectName: name, label: name, ...folderPack(path.join('asignaturas', name)) });
 const packs = [
   ...Object.entries(COURSES).map(([dir, id]) => coursePack(dir, id)),
   ...(fs.existsSync(medicineDir) ? fs.readdirSync(medicineDir).filter(f => f.endsWith('.md')).sort().map(medicinePack) : []),
+  ...(fs.existsSync(subjectsDir) ? fs.readdirSync(subjectsDir).filter(d => !d.startsWith('.')).sort().map(subjectPack) : []),
 ].map(({ label, ...pack }) => {
   process.stdout.write(`${label}: ${pack.cards.length} tarjetas, ${pack.exams.length} exámenes\n`);
   return pack;

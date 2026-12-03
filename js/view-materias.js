@@ -148,7 +148,9 @@ Tiempo sugerido: 20 minutos. Aprobado: 3 de 4.
     const missing = (window.PLANES || []).filter(p => !Store.planCareer(state, p));
     if (!missing.length) return null;
     const add = plan => {
-      App.commit(Store.addPlan(App.state, plan));
+      App.commit(Store.addPlan(App.state, plan), { render: false });
+      App.loadContent(); // the plan's subjects that have study material get it right away
+      App.render();
       toast(`Agregué «${plan.name}»: ${plural(plan.semesters.length, 'semestre', 'semestres')} y ${plural(plan.semesters.flat().length, 'materia', 'materias')}.`);
     };
     return h('div', { class: 'row wrap plan-bar' }, h('span', { class: 'muted small' }, 'Mallas listas:'),

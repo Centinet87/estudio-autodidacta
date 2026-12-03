@@ -47,3 +47,10 @@ test('a renamed plan career still counts as that plan and is not duplicated', ()
   assert.equal(again.careers.length, 1);
   assert.equal(again.subjects.length, 3);
 });
+
+test('the UNAB medicine plan has 12 semesters and 54 courses', () => {
+  const plan = Plans.find(p => p.id === 'medicina-unab');
+  assert.equal(plan.kind, 'medicina');
+  assert.equal(plan.semesters.length, 12);
+  assert.equal(plan.semesters.flat().length, 54);
+});
