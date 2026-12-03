@@ -31,10 +31,16 @@ test('addPlan keeps a same-named subject from another career apart', () => {
   assert.equal(s.subjects.filter(x => x.name === 'Inglés I').length, 2);
 });
 
-test('the UNAB law plan has 10 semesters and 54 courses', () => {
-  const plan = Plans.find(p => p.id === 'derecho-unab');
+test('the general law plan has 10 semesters, 61 distinct courses and replaces the UNAB one', () => {
+  const plan = Plans.find(p => p.id === 'derecho-chile');
+  assert.equal(plan.name, 'Derecho');
+  assert.equal(plan.kind, 'derecho');
   assert.equal(plan.semesters.length, 10);
-  assert.equal(plan.semesters.flat().length, 54);
+  const names = plan.semesters.flat();
+  assert.equal(names.length, 61);
+  assert.equal(new Set(names).size, names.length);
+  assert.ok(['Derecho Internacional Privado', 'Derecho Concursal', 'Derecho Ambiental'].every(n => names.includes(n)));
+  assert.equal(Plans.find(p => p.id === 'derecho-unab'), undefined);
 });
 
 test('a renamed plan career still counts as that plan and is not duplicated', () => {
