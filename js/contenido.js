@@ -4671,6 +4671,931 @@ window.CONTENIDO = {
    "exams": []
   },
   {
+   "subjectName": "Administración Financiera de Proyectos I+D+i",
+   "cards": [
+    {
+     "front": "¿Qué significa I+D+i?",
+     "back": "Investigación, desarrollo e innovación: generar conocimiento, convertirlo en prototipos y llevarlo al mercado."
+    },
+    {
+     "front": "¿Qué es el valor del dinero en el tiempo?",
+     "back": "Un peso hoy vale más que un peso mañana, porque puede invertirse y ganar intereses."
+    },
+    {
+     "front": "¿Cómo se calcula el valor presente de un flujo futuro?",
+     "back": "VP = F/(1 + r)ⁿ, con r la tasa de descuento y n los períodos."
+    },
+    {
+     "front": "¿Qué es el VAN?",
+     "back": "El valor actual neto: la suma de los flujos descontados menos la inversión; si es positivo, el proyecto crea valor."
+    },
+    {
+     "front": "¿Qué es la TIR?",
+     "back": "La tasa de descuento que hace cero el VAN; se compara con la tasa exigida."
+    },
+    {
+     "front": "¿Qué es el período de recuperación?",
+     "back": "El tiempo que tarda el proyecto en recuperar la inversión inicial con sus flujos."
+    },
+    {
+     "front": "¿Por qué los proyectos de I+D+i son difíciles de evaluar?",
+     "back": "Porque tienen alta incertidumbre técnica y de mercado, flujos lejanos y beneficios intangibles como el aprendizaje."
+    },
+    {
+     "front": "¿Qué es la Ley de Incentivo Tributario a la I+D (Ley 20.241)?",
+     "back": "Permite a las empresas descontar de impuestos parte de lo invertido en I+D certificado por CORFO."
+    },
+    {
+     "front": "¿Qué fondos públicos apoyan la I+D+i en Chile?",
+     "back": "Entre otros, los de CORFO y los de la ANID (como FONDEF y FONDECYT)."
+    },
+    {
+     "front": "¿Qué es un análisis de sensibilidad?",
+     "back": "Ver cómo cambia el VAN al variar un supuesto (precio, costo, demanda) para identificar los más críticos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Administración Financiera de Proyectos I+D+i",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El valor presente de $110 recibidos en un año, con tasa del 10%, es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "$90"
+        },
+        {
+         "key": "b",
+         "text": "$100"
+        },
+        {
+         "key": "c",
+         "text": "$110"
+        },
+        {
+         "key": "d",
+         "text": "$121"
+        }
+       ],
+       "answer": "b",
+       "explanation": "110/1,1 = 100.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un proyecto invierte $100 y recibe $60 al final de cada uno de los dos años siguientes. Con tasa 0%, su VAN es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "−$40"
+        },
+        {
+         "key": "b",
+         "text": "$0"
+        },
+        {
+         "key": "c",
+         "text": "$20"
+        },
+        {
+         "key": "d",
+         "text": "$120"
+        }
+       ],
+       "answer": "c",
+       "explanation": "60 + 60 − 100 = 20.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si la TIR de un proyecto es 15% y la tasa exigida es 10%, el proyecto:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se rechaza"
+        },
+        {
+         "key": "b",
+         "text": "Se acepta"
+        },
+        {
+         "key": "c",
+         "text": "Tiene VAN negativo"
+        },
+        {
+         "key": "d",
+         "text": "No se puede evaluar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Rinde más que lo exigido.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El organismo que certifica los proyectos para el incentivo tributario a la I+D es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El SII"
+        },
+        {
+         "key": "b",
+         "text": "CORFO"
+        },
+        {
+         "key": "c",
+         "text": "El Banco Central"
+        },
+        {
+         "key": "d",
+         "text": "La CMF"
+        }
+       ],
+       "answer": "b",
+       "explanation": "CORFO.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué el período de recuperación no basta para decidir si invertir.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque ignora los flujos posteriores a la recuperación y, en su forma simple, el valor del dinero en el tiempo. Un proyecto puede recuperar rápido y luego no generar nada, y otro tardar más pero crear mucho más valor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Algoritmos y Estructuras de Datos",
+   "cards": [
+    {
+     "front": "¿Qué mide la notación O grande?",
+     "back": "La cota superior del crecimiento del tiempo o la memoria de un algoritmo según el tamaño de la entrada, en el peor caso."
+    },
+    {
+     "front": "¿Qué diferencia hay entre un arreglo y una lista enlazada?",
+     "back": "El arreglo da acceso por índice en O(1) pero insertar al medio es O(n); la lista enlazada inserta en O(1) si se tiene el nodo, pero acceder al i-ésimo elemento es O(n)."
+    },
+    {
+     "front": "¿Qué es una pila (stack)?",
+     "back": "Una estructura LIFO: el último elemento en entrar es el primero en salir (push y pop)."
+    },
+    {
+     "front": "¿Qué es una cola (queue)?",
+     "back": "Una estructura FIFO: el primer elemento en entrar es el primero en salir."
+    },
+    {
+     "front": "¿Qué es una tabla hash?",
+     "back": "Una estructura que guarda pares clave-valor usando una función hash; busca, inserta y borra en O(1) en promedio."
+    },
+    {
+     "front": "¿Qué es un árbol binario de búsqueda?",
+     "back": "Un árbol en que cada nodo tiene a su izquierda valores menores y a su derecha valores mayores; buscar es O(log n) si está balanceado."
+    },
+    {
+     "front": "¿Cuál es la complejidad de la búsqueda binaria?",
+     "back": "O(log n), y requiere que el arreglo esté ordenado."
+    },
+    {
+     "front": "¿Cuál es la complejidad de mergesort y quicksort?",
+     "back": "Mergesort es O(n log n) siempre; quicksort es O(n log n) en promedio y O(n²) en el peor caso."
+    },
+    {
+     "front": "¿Qué es un heap y para qué sirve?",
+     "back": "Un árbol casi completo en que cada padre es mayor (o menor) que sus hijos; implementa colas de prioridad con inserción y extracción en O(log n)."
+    },
+    {
+     "front": "¿Qué diferencia hay entre BFS y DFS en un grafo?",
+     "back": "BFS recorre por niveles con una cola y encuentra caminos más cortos en grafos sin pesos; DFS avanza en profundidad con una pila o recursión."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Algoritmos y Estructuras de Datos",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Dos ciclos anidados que recorren cada uno los n elementos tienen complejidad:",
+       "options": [
+        {
+         "key": "a",
+         "text": "O(n)"
+        },
+        {
+         "key": "b",
+         "text": "O(n log n)"
+        },
+        {
+         "key": "c",
+         "text": "O(n²)"
+        },
+        {
+         "key": "d",
+         "text": "O(2ⁿ)"
+        }
+       ],
+       "answer": "c",
+       "explanation": "n × n operaciones.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Para deshacer acciones en un editor (Ctrl+Z) conviene usar una:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cola"
+        },
+        {
+         "key": "b",
+         "text": "Pila"
+        },
+        {
+         "key": "c",
+         "text": "Tabla hash"
+        },
+        {
+         "key": "d",
+         "text": "Lista ordenada"
+        }
+       ],
+       "answer": "b",
+       "explanation": "LIFO: lo último hecho es lo primero que se deshace.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La búsqueda binaria en un arreglo ordenado de 1.000.000 elementos hace a lo más unas:",
+       "options": [
+        {
+         "key": "a",
+         "text": "20 comparaciones"
+        },
+        {
+         "key": "b",
+         "text": "1.000 comparaciones"
+        },
+        {
+         "key": "c",
+         "text": "500.000 comparaciones"
+        },
+        {
+         "key": "d",
+         "text": "1.000.000 comparaciones"
+        }
+       ],
+       "answer": "a",
+       "explanation": "log₂(1.000.000) ≈ 20.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para encontrar el camino con menos aristas entre dos nodos de un grafo sin pesos se usa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "DFS"
+        },
+        {
+         "key": "b",
+         "text": "BFS"
+        },
+        {
+         "key": "c",
+         "text": "Quicksort"
+        },
+        {
+         "key": "d",
+         "text": "Un heap"
+        }
+       ],
+       "answer": "b",
+       "explanation": "BFS recorre por niveles.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué una tabla hash puede degradarse a O(n) en una búsqueda.",
+       "options": null,
+       "answer": null,
+       "explanation": "Si muchas claves caen en la misma posición (colisiones), por una mala función hash o una tabla muy llena, la búsqueda debe recorrer todos esos elementos uno a uno. Por eso se usa una buena función hash y se redimensiona la tabla."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Análisis y Diseño de Algoritmos",
+   "cards": [
+    {
+     "front": "¿Qué es la técnica de dividir y conquistar?",
+     "back": "Dividir el problema en subproblemas del mismo tipo, resolverlos recursivamente y combinar sus soluciones, como en mergesort."
+    },
+    {
+     "front": "¿Qué dice el teorema maestro?",
+     "back": "Da la complejidad de recurrencias T(n) = aT(n/b) + f(n) comparando f(n) con n^(log_b a)."
+    },
+    {
+     "front": "¿Cuál es la recurrencia de mergesort y su solución?",
+     "back": "T(n) = 2T(n/2) + O(n), que resulta O(n log n)."
+    },
+    {
+     "front": "¿Qué es la programación dinámica?",
+     "back": "Resolver problemas con subproblemas superpuestos guardando sus resultados para no recalcularlos (memoización o tabla)."
+    },
+    {
+     "front": "¿Qué propiedades debe tener un problema para usar programación dinámica?",
+     "back": "Subestructura óptima y subproblemas superpuestos."
+    },
+    {
+     "front": "¿Qué es un algoritmo voraz (greedy)?",
+     "back": "Uno que en cada paso elige la opción localmente mejor, esperando llegar al óptimo global; funciona solo en ciertos problemas."
+    },
+    {
+     "front": "¿Qué resuelve el algoritmo de Dijkstra?",
+     "back": "Los caminos más cortos desde un nodo a todos los demás en un grafo con pesos no negativos."
+    },
+    {
+     "front": "¿Qué resuelven Kruskal y Prim?",
+     "back": "El árbol de expansión mínima de un grafo con pesos."
+    },
+    {
+     "front": "¿Qué es la clase P y la clase NP?",
+     "back": "P son los problemas resolubles en tiempo polinomial; NP, aquellos cuya solución se verifica en tiempo polinomial."
+    },
+    {
+     "front": "¿Qué es un problema NP-completo?",
+     "back": "Uno que está en NP y al que se reduce cualquier problema de NP; si uno se resolviera en tiempo polinomial, P = NP."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Análisis y Diseño de Algoritmos",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "T(n) = 2T(n/2) + n tiene solución:",
+       "options": [
+        {
+         "key": "a",
+         "text": "O(n)"
+        },
+        {
+         "key": "b",
+         "text": "O(n log n)"
+        },
+        {
+         "key": "c",
+         "text": "O(n²)"
+        },
+        {
+         "key": "d",
+         "text": "O(log n)"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Caso de mergesort.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Calcular Fibonacci guardando los valores ya calculados es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Algoritmo voraz"
+        },
+        {
+         "key": "b",
+         "text": "Programación dinámica"
+        },
+        {
+         "key": "c",
+         "text": "Fuerza bruta"
+        },
+        {
+         "key": "d",
+         "text": "Backtracking"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Memoización de subproblemas superpuestos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Dijkstra no funciona correctamente con:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Grafos dirigidos"
+        },
+        {
+         "key": "b",
+         "text": "Pesos negativos"
+        },
+        {
+         "key": "c",
+         "text": "Grafos con ciclos"
+        },
+        {
+         "key": "d",
+         "text": "Más de 100 nodos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Supone que una arista no puede acortar un camino ya cerrado.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El problema del vendedor viajero en su versión de decisión es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "De clase P conocida"
+        },
+        {
+         "key": "b",
+         "text": "NP-completo"
+        },
+        {
+         "key": "c",
+         "text": "No decidible"
+        },
+        {
+         "key": "d",
+         "text": "O(n log n)"
+        }
+       ],
+       "answer": "b",
+       "explanation": "NP-completo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Da un ejemplo donde un algoritmo voraz no entrega la solución óptima.",
+       "options": null,
+       "answer": null,
+       "explanation": "Dar vuelto de 6 con monedas de 1, 3 y 4: el voraz toma 4 + 1 + 1 (tres monedas), pero lo óptimo es 3 + 3 (dos monedas). También la mochila 0/1 elegida por mayor valor por peso."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Aprendizaje de Máquina",
+   "cards": [
+    {
+     "front": "¿Qué es el aprendizaje de máquina?",
+     "back": "El campo que desarrolla algoritmos que mejoran su desempeño en una tarea a partir de datos, sin ser programados regla por regla."
+    },
+    {
+     "front": "¿Qué diferencia hay entre clasificación y regresión?",
+     "back": "La clasificación predice una categoría; la regresión predice un valor numérico continuo."
+    },
+    {
+     "front": "¿Qué es el sobreajuste (overfitting)?",
+     "back": "Cuando el modelo aprende el ruido de los datos de entrenamiento y rinde bien en ellos pero mal en datos nuevos."
+    },
+    {
+     "front": "¿Para qué se separan datos de entrenamiento, validación y prueba?",
+     "back": "Para entrenar, ajustar hiperparámetros y luego medir el desempeño final con datos que el modelo nunca vio."
+    },
+    {
+     "front": "¿Qué es la validación cruzada k-fold?",
+     "back": "Dividir los datos en k partes, entrenar k veces dejando una parte distinta para validar y promediar los resultados."
+    },
+    {
+     "front": "¿Qué es el descenso de gradiente?",
+     "back": "Un método de optimización que ajusta los parámetros en la dirección opuesta al gradiente de la función de pérdida."
+    },
+    {
+     "front": "¿Qué es la regularización?",
+     "back": "Agregar una penalización a la complejidad del modelo (como L1 o L2) para reducir el sobreajuste."
+    },
+    {
+     "front": "¿Qué miden la precisión y el recall?",
+     "back": "La precisión: de los predichos positivos, cuántos lo son; el recall: de los positivos reales, cuántos se detectaron."
+    },
+    {
+     "front": "¿Qué es una red neuronal?",
+     "back": "Un modelo formado por capas de neuronas artificiales que combinan entradas con pesos y aplican funciones de activación no lineales."
+    },
+    {
+     "front": "¿Qué es el compromiso sesgo-varianza?",
+     "back": "Un modelo muy simple tiene alto sesgo (subajuste) y uno muy complejo alta varianza (sobreajuste); se busca el punto intermedio."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Aprendizaje de Máquina",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un modelo tiene 99% de acierto en entrenamiento y 60% en prueba. Lo más probable es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Subajuste"
+        },
+        {
+         "key": "b",
+         "text": "Sobreajuste"
+        },
+        {
+         "key": "c",
+         "text": "Datos perfectos"
+        },
+        {
+         "key": "d",
+         "text": "Un error de hardware"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Memoriza el entrenamiento y no generaliza.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Predecir el precio de una casa es un problema de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Clasificación"
+        },
+        {
+         "key": "b",
+         "text": "Regresión"
+        },
+        {
+         "key": "c",
+         "text": "Clustering"
+        },
+        {
+         "key": "d",
+         "text": "Reducción de dimensionalidad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Valor numérico continuo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un detector de cáncer encuentra 80 de 100 casos reales. Su recall es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "20%"
+        },
+        {
+         "key": "b",
+         "text": "80%"
+        },
+        {
+         "key": "c",
+         "text": "100%"
+        },
+        {
+         "key": "d",
+         "text": "No se puede saber"
+        }
+       ],
+       "answer": "b",
+       "explanation": "80/100.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para reducir el sobreajuste se puede:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Agregar regularización"
+        },
+        {
+         "key": "b",
+         "text": "Entrenar más épocas sin control"
+        },
+        {
+         "key": "c",
+         "text": "Quitar datos de entrenamiento"
+        },
+        {
+         "key": "d",
+         "text": "Evaluar con los datos de entrenamiento"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Penaliza la complejidad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué la exactitud (accuracy) engaña cuando las clases están desbalanceadas.",
+       "options": null,
+       "answer": null,
+       "explanation": "Si el 99% de los casos es negativo, un modelo que siempre dice \"negativo\" tiene 99% de exactitud sin detectar ningún positivo. Por eso se usan precisión, recall, F1 o el área bajo la curva ROC."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Base de Datos",
+   "cards": [
+    {
+     "front": "¿Qué es una base de datos relacional?",
+     "back": "Un conjunto de datos organizados en tablas (relaciones) formadas por filas y columnas, que se vinculan entre sí mediante claves."
+    },
+    {
+     "front": "¿Qué es una clave primaria?",
+     "back": "Una columna o conjunto de columnas que identifica de manera única cada fila de una tabla; no puede repetirse ni ser nula."
+    },
+    {
+     "front": "¿Qué es una clave foránea?",
+     "back": "Una columna que referencia la clave primaria de otra tabla y mantiene la integridad referencial entre ambas."
+    },
+    {
+     "front": "¿Qué es el modelo entidad-relación?",
+     "back": "Un modelo conceptual que representa entidades, sus atributos y las relaciones entre ellas, antes de llevarlo a tablas."
+    },
+    {
+     "front": "¿Qué significa cardinalidad 1:N?",
+     "back": "Que un elemento de una entidad se relaciona con muchos de otra, pero cada uno de estos se relaciona con uno solo del primero."
+    },
+    {
+     "front": "¿Para qué sirve la normalización?",
+     "back": "Para eliminar redundancia y anomalías de inserción, actualización y borrado, dividiendo los datos en tablas bien estructuradas."
+    },
+    {
+     "front": "¿Qué exige la primera forma normal (1FN)?",
+     "back": "Que cada columna contenga valores atómicos, sin listas ni grupos repetidos dentro de una celda."
+    },
+    {
+     "front": "¿Qué hace un JOIN en SQL?",
+     "back": "Combina filas de dos o más tablas según una condición, normalmente la igualdad entre una clave foránea y una primaria."
+    },
+    {
+     "front": "¿Qué diferencia hay entre WHERE y HAVING?",
+     "back": "WHERE filtra filas antes de agrupar; HAVING filtra grupos después de un GROUP BY."
+    },
+    {
+     "front": "¿Qué significan las propiedades ACID?",
+     "back": "Atomicidad, Consistencia, Aislamiento y Durabilidad: garantías de que las transacciones se ejecutan de forma confiable."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Base de Datos",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una columna que referencia la clave primaria de otra tabla es una:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Clave candidata"
+        },
+        {
+         "key": "b",
+         "text": "Clave foránea"
+        },
+        {
+         "key": "c",
+         "text": "Vista"
+        },
+        {
+         "key": "d",
+         "text": "Índice único"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Clave foránea.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Para contar los alumnos por carrera y mostrar solo las carreras con más de 50, se usa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "WHERE COUNT(*) > 50"
+        },
+        {
+         "key": "b",
+         "text": "GROUP BY carrera HAVING COUNT(*) > 50"
+        },
+        {
+         "key": "c",
+         "text": "ORDER BY COUNT(*)"
+        },
+        {
+         "key": "d",
+         "text": "DISTINCT carrera"
+        }
+       ],
+       "answer": "b",
+       "explanation": "HAVING filtra grupos después del GROUP BY.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Guardar \"fono1, fono2, fono3\" en una sola celda viola la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Primera forma normal"
+        },
+        {
+         "key": "b",
+         "text": "Tercera forma normal"
+        },
+        {
+         "key": "c",
+         "text": "Integridad referencial"
+        },
+        {
+         "key": "d",
+         "text": "Propiedad de durabilidad"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La 1FN exige valores atómicos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La propiedad ACID que garantiza que una transacción se ejecuta completa o no se ejecuta nada es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Consistencia"
+        },
+        {
+         "key": "b",
+         "text": "Aislamiento"
+        },
+        {
+         "key": "c",
+         "text": "Atomicidad"
+        },
+        {
+         "key": "d",
+         "text": "Durabilidad"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Atomicidad: todo o nada.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Escribe una consulta SQL que muestre el nombre de cada alumno y el nombre de su carrera, con las tablas alumno(id, nombre, carrera_id) y carrera(id, nombre).",
+       "options": null,
+       "answer": null,
+       "explanation": "SELECT a.nombre, c.nombre FROM alumno a JOIN carrera c ON a.carrera_id = c.id;"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Bases Funcionales I",
    "cards": [
     {
@@ -6424,6 +7349,746 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Ciberseguridad",
+   "cards": [
+    {
+     "front": "¿Qué es la tríada CIA?",
+     "back": "Los tres objetivos de la seguridad de la información: confidencialidad, integridad y disponibilidad."
+    },
+    {
+     "front": "¿Qué diferencia hay entre amenaza, vulnerabilidad y riesgo?",
+     "back": "La amenaza es lo que puede causar daño; la vulnerabilidad, la debilidad que lo permite; el riesgo, la probabilidad por el impacto de que ocurra."
+    },
+    {
+     "front": "¿Qué diferencia hay entre cifrado simétrico y asimétrico?",
+     "back": "El simétrico usa la misma clave para cifrar y descifrar (AES); el asimétrico usa un par de claves pública y privada (RSA)."
+    },
+    {
+     "front": "¿Para qué sirve una función hash en seguridad?",
+     "back": "Para verificar integridad y guardar contraseñas: es de una vía y un cambio mínimo en la entrada cambia todo el resultado."
+    },
+    {
+     "front": "¿Por qué las contraseñas se guardan con hash y sal?",
+     "back": "La sal es un valor aleatorio por usuario que impide usar tablas precalculadas y que dos contraseñas iguales tengan el mismo hash."
+    },
+    {
+     "front": "¿Qué es el phishing?",
+     "back": "Un engaño, normalmente por correo o mensaje, que suplanta a una entidad confiable para robar credenciales o instalar malware."
+    },
+    {
+     "front": "¿Qué es la inyección SQL y cómo se previene?",
+     "back": "Insertar código SQL en una entrada para alterar una consulta; se previene con consultas parametrizadas."
+    },
+    {
+     "front": "¿Qué es la autenticación multifactor (MFA)?",
+     "back": "Exigir dos o más factores distintos: algo que sabes, algo que tienes y algo que eres."
+    },
+    {
+     "front": "¿Qué es el ransomware?",
+     "back": "Malware que cifra los archivos de la víctima y exige un rescate para entregar la clave."
+    },
+    {
+     "front": "¿Qué es el principio de mínimo privilegio?",
+     "back": "Dar a cada usuario o proceso solo los permisos indispensables para su tarea."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ciberseguridad",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un ataque que deja un sitio web caído afecta principalmente la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Confidencialidad"
+        },
+        {
+         "key": "b",
+         "text": "Integridad"
+        },
+        {
+         "key": "c",
+         "text": "Disponibilidad"
+        },
+        {
+         "key": "d",
+         "text": "Autenticidad"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Disponibilidad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Para prevenir la inyección SQL se deben usar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Consultas parametrizadas"
+        },
+        {
+         "key": "b",
+         "text": "Contraseñas largas"
+        },
+        {
+         "key": "c",
+         "text": "Antivirus"
+        },
+        {
+         "key": "d",
+         "text": "Más memoria RAM"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Separan datos de código.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un correo del \"banco\" que pide confirmar la clave en un enlace es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ransomware"
+        },
+        {
+         "key": "b",
+         "text": "Phishing"
+        },
+        {
+         "key": "c",
+         "text": "Fuerza bruta"
+        },
+        {
+         "key": "d",
+         "text": "Un firewall"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Phishing.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Clave + código enviado al teléfono es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cifrado simétrico"
+        },
+        {
+         "key": "b",
+         "text": "Autenticación multifactor"
+        },
+        {
+         "key": "c",
+         "text": "Hash"
+        },
+        {
+         "key": "d",
+         "text": "Mínimo privilegio"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Algo que sabes y algo que tienes.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué los respaldos sin conexión son la mejor defensa contra el ransomware.",
+       "options": null,
+       "answer": null,
+       "explanation": "El ransomware cifra todo lo que alcanza, incluidos los respaldos conectados. Un respaldo aislado no puede cifrarse, así que permite recuperar los datos sin pagar el rescate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Ciencia de Datos",
+   "cards": [
+    {
+     "front": "¿Qué es la ciencia de datos?",
+     "back": "El campo que combina estadística, programación y conocimiento del dominio para extraer conocimiento y decisiones a partir de datos."
+    },
+    {
+     "front": "¿Qué es el análisis exploratorio de datos (EDA)?",
+     "back": "Revisar los datos con estadísticas y gráficos para entender su estructura, detectar errores, outliers y relaciones antes de modelar."
+    },
+    {
+     "front": "¿Qué es un DataFrame?",
+     "back": "Una tabla en memoria con columnas con nombre y tipos, como en pandas (Python) o R."
+    },
+    {
+     "front": "¿Qué opciones hay ante valores faltantes?",
+     "back": "Eliminar filas o columnas, imputar (media, mediana, modelo) o marcar la ausencia como una categoría, según por qué faltan."
+    },
+    {
+     "front": "¿Qué es el feature engineering?",
+     "back": "Crear o transformar variables a partir de los datos originales para que el modelo aprenda mejor."
+    },
+    {
+     "front": "¿Qué es la fuga de datos (data leakage)?",
+     "back": "Usar al entrenar información que no estaría disponible al predecir, lo que infla artificialmente el desempeño."
+    },
+    {
+     "front": "¿Qué gráfico conviene para ver la distribución de una variable numérica?",
+     "back": "Un histograma o un diagrama de caja."
+    },
+    {
+     "front": "¿Qué es una prueba A/B?",
+     "back": "Un experimento que compara dos versiones asignadas al azar a usuarios para medir cuál rinde mejor."
+    },
+    {
+     "front": "¿Qué son las 3 V del big data?",
+     "back": "Volumen, velocidad y variedad de los datos."
+    },
+    {
+     "front": "¿Por qué importa comunicar los resultados?",
+     "back": "Porque un análisis solo genera valor si quienes deciden lo entienden: con visualizaciones claras y conclusiones accionables."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ciencia de Datos",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Para predecir si un cliente se irá, usar la variable \"fecha de cancelación del contrato\" produce:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Mejor generalización"
+        },
+        {
+         "key": "b",
+         "text": "Fuga de datos"
+        },
+        {
+         "key": "c",
+         "text": "Subajuste"
+        },
+        {
+         "key": "d",
+         "text": "Normalización"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Esa fecha solo existe después del abandono.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Para comparar la distribución de sueldos entre tres áreas conviene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un gráfico de torta"
+        },
+        {
+         "key": "b",
+         "text": "Diagramas de caja lado a lado"
+        },
+        {
+         "key": "c",
+         "text": "Un mapa"
+        },
+        {
+         "key": "d",
+         "text": "Una tabla de 10.000 filas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Muestran mediana, dispersión y outliers.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Mostrar a la mitad de los usuarios un botón verde y a la otra mitad uno azul, al azar, es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una prueba A/B"
+        },
+        {
+         "key": "b",
+         "text": "Un EDA"
+        },
+        {
+         "key": "c",
+         "text": "Un clustering"
+        },
+        {
+         "key": "d",
+         "text": "Una imputación"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Prueba A/B.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Calcular la edad a partir de la fecha de nacimiento para usarla en un modelo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Feature engineering"
+        },
+        {
+         "key": "b",
+         "text": "Data leakage"
+        },
+        {
+         "key": "c",
+         "text": "Una prueba A/B"
+        },
+        {
+         "key": "d",
+         "text": "Sobreajuste"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Se crea una variable nueva.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué la asignación al azar es esencial en una prueba A/B.",
+       "options": null,
+       "answer": null,
+       "explanation": "El azar reparte por igual entre los grupos todas las demás características de los usuarios. Así, la diferencia de resultados se puede atribuir a la versión mostrada y no a que un grupo era distinto desde el principio."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Circuitos AC",
+   "cards": [
+    {
+     "front": "¿Qué es un fasor?",
+     "back": "Un número complejo que representa la amplitud y la fase de una señal sinusoidal de frecuencia conocida."
+    },
+    {
+     "front": "¿Cuál es la impedancia de un resistor, un inductor y un condensador?",
+     "back": "Z_R = R; Z_L = jωL; Z_C = 1/(jωC)."
+    },
+    {
+     "front": "¿Qué relación de fase hay en un inductor?",
+     "back": "El voltaje adelanta 90° a la corriente."
+    },
+    {
+     "front": "¿Qué relación de fase hay en un condensador?",
+     "back": "La corriente adelanta 90° al voltaje."
+    },
+    {
+     "front": "¿Cuál es la frecuencia de resonancia de un circuito LC?",
+     "back": "ω₀ = 1/√(LC), o f₀ = 1/(2π√(LC))."
+    },
+    {
+     "front": "¿Qué ocurre con la impedancia de un RLC serie en resonancia?",
+     "back": "Es mínima e igual a R, porque las reactancias se cancelan."
+    },
+    {
+     "front": "¿Qué es la potencia activa?",
+     "back": "P = V_rms·I_rms·cos φ: la potencia que realmente se convierte en trabajo, en watts."
+    },
+    {
+     "front": "¿Qué es el factor de potencia?",
+     "back": "cos φ, el coseno del desfase entre voltaje y corriente; idealmente cercano a 1."
+    },
+    {
+     "front": "¿Qué es la potencia reactiva?",
+     "back": "Q = V_rms·I_rms·sen φ, en VAR: energía que oscila entre la fuente y los elementos reactivos sin consumirse."
+    },
+    {
+     "front": "¿Qué voltaje y frecuencia tiene la red domiciliaria chilena?",
+     "back": "220 V RMS a 50 Hz."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Circuitos AC",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Si la frecuencia se duplica, la reactancia de un condensador:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se duplica"
+        },
+        {
+         "key": "b",
+         "text": "Se reduce a la mitad"
+        },
+        {
+         "key": "c",
+         "text": "No cambia"
+        },
+        {
+         "key": "d",
+         "text": "Se cuadruplica"
+        }
+       ],
+       "answer": "b",
+       "explanation": "X_C = 1/(ωC).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un RLC serie con L = 10 mH y C = 1 µF resuena a ω₀ de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "100 rad/s"
+        },
+        {
+         "key": "b",
+         "text": "1.000 rad/s"
+        },
+        {
+         "key": "c",
+         "text": "10.000 rad/s"
+        },
+        {
+         "key": "d",
+         "text": "100.000 rad/s"
+        }
+       ],
+       "answer": "c",
+       "explanation": "1/√(0,01 × 10⁻⁶) = 1/10⁻⁴ = 10.000 rad/s.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una carga de 220 V RMS consume 10 A RMS con factor de potencia 0,8. La potencia activa es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1.760 W"
+        },
+        {
+         "key": "b",
+         "text": "2.200 W"
+        },
+        {
+         "key": "c",
+         "text": "2.750 W"
+        },
+        {
+         "key": "d",
+         "text": "1.320 W"
+        }
+       ],
+       "answer": "a",
+       "explanation": "220 × 10 × 0,8 = 1.760 W.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "En un inductor ideal:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Voltaje y corriente están en fase"
+        },
+        {
+         "key": "b",
+         "text": "El voltaje adelanta 90° a la corriente"
+        },
+        {
+         "key": "c",
+         "text": "La corriente adelanta 90° al voltaje"
+        },
+        {
+         "key": "d",
+         "text": "No hay corriente"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Voltaje adelanta.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué las empresas eléctricas penalizan un factor de potencia bajo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Con factor de potencia bajo, para entregar la misma potencia activa circula más corriente. Esa corriente extra calienta líneas y transformadores y obliga a sobredimensionar la red, aunque no se convierta en trabajo útil."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Circuitos DC",
+   "cards": [
+    {
+     "front": "¿Cómo se suman resistencias en serie?",
+     "back": "R_eq = R₁ + R₂ + …; por todas pasa la misma corriente."
+    },
+    {
+     "front": "¿Cómo se suman resistencias en paralelo?",
+     "back": "1/R_eq = 1/R₁ + 1/R₂ + …; todas tienen el mismo voltaje."
+    },
+    {
+     "front": "¿Cuál es la resistencia equivalente de dos resistencias en paralelo?",
+     "back": "R₁R₂/(R₁ + R₂)."
+    },
+    {
+     "front": "¿Qué dice la ley de corrientes de Kirchhoff (LCK)?",
+     "back": "La suma de corrientes que entran a un nodo es igual a la suma de las que salen."
+    },
+    {
+     "front": "¿Qué dice la ley de voltajes de Kirchhoff (LVK)?",
+     "back": "La suma de voltajes en cualquier lazo cerrado es cero."
+    },
+    {
+     "front": "¿Qué es un divisor de voltaje?",
+     "back": "Dos resistencias en serie donde V_salida = V_entrada·R₂/(R₁ + R₂)."
+    },
+    {
+     "front": "¿Qué es un divisor de corriente?",
+     "back": "En dos ramas en paralelo, la corriente en R₁ es I_total·R₂/(R₁ + R₂)."
+    },
+    {
+     "front": "¿Qué dice el teorema de Thévenin?",
+     "back": "Cualquier circuito lineal visto desde dos terminales equivale a una fuente de voltaje V_th en serie con una resistencia R_th."
+    },
+    {
+     "front": "¿Qué dice el teorema de superposición?",
+     "back": "En un circuito lineal con varias fuentes, la respuesta es la suma de las respuestas a cada fuente actuando sola, con las demás anuladas."
+    },
+    {
+     "front": "¿Cuándo se transfiere la máxima potencia a una carga?",
+     "back": "Cuando la resistencia de carga es igual a la resistencia de Thévenin de la fuente."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Circuitos DC",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Dos resistencias de 6 Ω en paralelo equivalen a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3 Ω"
+        },
+        {
+         "key": "b",
+         "text": "6 Ω"
+        },
+        {
+         "key": "c",
+         "text": "12 Ω"
+        },
+        {
+         "key": "d",
+         "text": "36 Ω"
+        }
+       ],
+       "answer": "a",
+       "explanation": "6·6/(6 + 6) = 3 Ω.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un divisor con R₁ = 3 kΩ y R₂ = 1 kΩ alimentado con 12 V entrega en R₂:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3 V"
+        },
+        {
+         "key": "b",
+         "text": "4 V"
+        },
+        {
+         "key": "c",
+         "text": "9 V"
+        },
+        {
+         "key": "d",
+         "text": "12 V"
+        }
+       ],
+       "answer": "a",
+       "explanation": "12 × 1/(3 + 1) = 3 V.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "A un nodo entran 5 A y 2 A, y sale una corriente de 4 A por otra rama. La corriente que falta y sale por la tercera rama es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 A"
+        },
+        {
+         "key": "b",
+         "text": "3 A"
+        },
+        {
+         "key": "c",
+         "text": "7 A"
+        },
+        {
+         "key": "d",
+         "text": "11 A"
+        }
+       ],
+       "answer": "b",
+       "explanation": "5 + 2 = 4 + I, I = 3 A.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una fuente con R_th = 50 Ω entrega la máxima potencia a una carga de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0 Ω"
+        },
+        {
+         "key": "b",
+         "text": "25 Ω"
+        },
+        {
+         "key": "c",
+         "text": "50 Ω"
+        },
+        {
+         "key": "d",
+         "text": "100 Ω"
+        }
+       ],
+       "answer": "c",
+       "explanation": "R_carga = R_th.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica cómo se obtiene la resistencia de Thévenin de un circuito que solo tiene fuentes independientes.",
+       "options": null,
+       "answer": null,
+       "explanation": "Se anulan las fuentes independientes (las de voltaje se reemplazan por un cortocircuito y las de corriente por un circuito abierto) y se calcula la resistencia equivalente vista desde los dos terminales."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Clínica Médico Quirúrgica I",
    "cards": [
     {
@@ -7095,6 +8760,746 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Tomar hemocultivos, iniciar antibióticos de amplio espectro en la primera hora, reponer volumen con cristaloides, medir lactato, buscar y controlar el foco infeccioso, y usar vasopresores si la presión arterial media sigue bajo 65 mmHg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Compliance & Accountability",
+   "cards": [
+    {
+     "front": "¿Qué es el compliance?",
+     "back": "El conjunto de políticas y controles con que una organización asegura que cumple las leyes, normas y compromisos éticos que le aplican."
+    },
+    {
+     "front": "¿Qué es la accountability?",
+     "back": "La obligación de rendir cuentas: responder por las decisiones tomadas y demostrar que se cumplieron las normas."
+    },
+    {
+     "front": "¿Qué establece la Ley 20.393?",
+     "back": "La responsabilidad penal de las personas jurídicas por delitos como cohecho, lavado de activos y financiamiento del terrorismo, ampliada por la Ley de Delitos Económicos (21.595)."
+    },
+    {
+     "front": "¿Qué es un modelo de prevención de delitos?",
+     "back": "El sistema que una empresa adopta para prevenir delitos: encargado de prevención, identificación de riesgos, protocolos, canal de denuncias y sanciones internas."
+    },
+    {
+     "front": "¿Para qué sirve un canal de denuncias?",
+     "back": "Para que trabajadores y terceros informen irregularidades de forma confidencial y sin represalias."
+    },
+    {
+     "front": "¿Qué es un conflicto de interés?",
+     "back": "Una situación en que el interés personal de alguien puede influir indebidamente en una decisión que debe tomar para la organización."
+    },
+    {
+     "front": "¿Qué regula la Ley 19.628?",
+     "back": "La protección de la vida privada y el tratamiento de datos personales en Chile; la Ley 21.719 de 2024 la reforma y crea una agencia de protección de datos."
+    },
+    {
+     "front": "¿Qué es la debida diligencia?",
+     "back": "La revisión de antecedentes y riesgos de un tercero (proveedor, socio, cliente) antes de contratar con él."
+    },
+    {
+     "front": "¿Qué son las tres líneas de defensa?",
+     "back": "Un modelo de control: la gestión operativa (primera), las funciones de riesgo y cumplimiento (segunda) y la auditoría interna (tercera)."
+    },
+    {
+     "front": "¿Qué es una auditoría?",
+     "back": "Una revisión independiente que verifica si los procesos, registros o sistemas cumplen las normas y controles definidos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Compliance & Accountability",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La ley chilena que establece la responsabilidad penal de las personas jurídicas es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 19.628"
+        },
+        {
+         "key": "b",
+         "text": "Ley 20.393"
+        },
+        {
+         "key": "c",
+         "text": "Ley 19.496"
+        },
+        {
+         "key": "d",
+         "text": "Ley 20.720"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley 20.393.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un gerente que adjudica un contrato a la empresa de su hermano enfrenta un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Conflicto de interés"
+        },
+        {
+         "key": "b",
+         "text": "Error de auditoría"
+        },
+        {
+         "key": "c",
+         "text": "Riesgo de mercado"
+        },
+        {
+         "key": "d",
+         "text": "Caso de fuerza mayor"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Su interés personal puede influir en la decisión.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Revisar los antecedentes de un proveedor antes de contratarlo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Accountability"
+        },
+        {
+         "key": "b",
+         "text": "Debida diligencia"
+        },
+        {
+         "key": "c",
+         "text": "Auditoría externa"
+        },
+        {
+         "key": "d",
+         "text": "Canal de denuncias"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Debida diligencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "En el modelo de tres líneas de defensa, la auditoría interna es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Primera línea"
+        },
+        {
+         "key": "b",
+         "text": "Segunda línea"
+        },
+        {
+         "key": "c",
+         "text": "Tercera línea"
+        },
+        {
+         "key": "d",
+         "text": "No forma parte del modelo"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Tercera línea, independiente de la gestión.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Nombra tres elementos de un modelo de prevención de delitos y explica para qué sirve uno de ellos.",
+       "options": null,
+       "answer": null,
+       "explanation": "Encargado de prevención, matriz de riesgos, protocolos y procedimientos, canal de denuncias, sanciones internas y capacitación. Por ejemplo, el canal de denuncias permite detectar irregularidades a tiempo porque quien las ve puede informarlas de forma confidencial y sin represalias."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Computación en la Nube",
+   "cards": [
+    {
+     "front": "¿Qué es la computación en la nube?",
+     "back": "El acceso a recursos de cómputo (servidores, almacenamiento, servicios) por internet, bajo demanda y pagando por uso."
+    },
+    {
+     "front": "¿Qué son IaaS, PaaS y SaaS?",
+     "back": "Infraestructura (máquinas virtuales), plataforma (entorno para desplegar aplicaciones) y software (aplicación lista para usar) como servicio."
+    },
+    {
+     "front": "¿Qué es el modelo de responsabilidad compartida?",
+     "back": "El proveedor asegura la infraestructura física; el cliente es responsable de sus datos, accesos y configuración."
+    },
+    {
+     "front": "¿Qué es la elasticidad?",
+     "back": "La capacidad de aumentar o reducir recursos automáticamente según la demanda."
+    },
+    {
+     "front": "¿Qué es serverless?",
+     "back": "Un modelo en que se ejecutan funciones sin administrar servidores, y se paga solo por las ejecuciones."
+    },
+    {
+     "front": "¿Qué es una región y una zona de disponibilidad?",
+     "back": "Una región es un área geográfica con centros de datos; las zonas son centros aislados dentro de ella para tolerar fallas."
+    },
+    {
+     "front": "¿Qué es Docker?",
+     "back": "Una herramienta para empaquetar aplicaciones con sus dependencias en contenedores portables."
+    },
+    {
+     "front": "¿Qué es Kubernetes?",
+     "back": "Un orquestador que despliega, escala y recupera automáticamente contenedores en un clúster."
+    },
+    {
+     "front": "¿Qué es el edge computing?",
+     "back": "Procesar los datos cerca de donde se generan (sensores, dispositivos) en vez de enviarlo todo a la nube, para reducir latencia y tráfico."
+    },
+    {
+     "front": "¿Qué es la infraestructura como código?",
+     "back": "Definir servidores, redes y servicios en archivos versionables, como con Terraform, para crearlos de forma repetible."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Computación en la Nube",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Arrendar máquinas virtuales para instalar tu propio sistema y aplicaciones es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "SaaS"
+        },
+        {
+         "key": "b",
+         "text": "PaaS"
+        },
+        {
+         "key": "c",
+         "text": "IaaS"
+        },
+        {
+         "key": "d",
+         "text": "On-premise"
+        }
+       ],
+       "answer": "c",
+       "explanation": "IaaS.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una función que se ejecuta solo cuando llega un mensaje de un sensor, sin servidor propio, es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Serverless"
+        },
+        {
+         "key": "b",
+         "text": "Un mainframe"
+        },
+        {
+         "key": "c",
+         "text": "Un data lake"
+        },
+        {
+         "key": "d",
+         "text": "Un VPN"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Serverless.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si una base de datos en la nube queda pública por mala configuración, la responsabilidad es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Del proveedor"
+        },
+        {
+         "key": "b",
+         "text": "Del cliente"
+        },
+        {
+         "key": "c",
+         "text": "Del país"
+        },
+        {
+         "key": "d",
+         "text": "De nadie"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Responsabilidad compartida: la configuración es del cliente.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Procesar en la cámara de una línea de producción para detectar fallas sin esperar a la nube es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Edge computing"
+        },
+        {
+         "key": "b",
+         "text": "Mainframe"
+        },
+        {
+         "key": "c",
+         "text": "SaaS"
+        },
+        {
+         "key": "d",
+         "text": "Backup"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Edge computing.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué desplegar en varias zonas de disponibilidad mejora la disponibilidad de un servicio.",
+       "options": null,
+       "answer": null,
+       "explanation": "Las zonas son centros de datos separados, con energía y red independientes. Si una falla por un corte o un incendio, las copias del servicio en otra zona siguen atendiendo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Comunicación en Español",
+   "cards": [
+    {
+     "front": "¿Qué es la coherencia de un texto?",
+     "back": "Que todas sus partes se relacionan con un tema central y siguen un orden lógico."
+    },
+    {
+     "front": "¿Qué es la cohesión?",
+     "back": "El uso de conectores, referencias y sinónimos que enlazan las oraciones y párrafos entre sí."
+    },
+    {
+     "front": "¿Qué es un conector de contraste?",
+     "back": "Una palabra que opone ideas, como \"sin embargo\", \"no obstante\" o \"en cambio\"."
+    },
+    {
+     "front": "¿Qué estructura tiene un texto argumentativo?",
+     "back": "Introducción con la tesis, desarrollo con argumentos y evidencia, y conclusión."
+    },
+    {
+     "front": "¿Qué es una tesis?",
+     "back": "La postura principal que el autor defiende en un texto argumentativo."
+    },
+    {
+     "front": "¿Cuándo lleva tilde una palabra aguda?",
+     "back": "Cuando termina en vocal, n o s, como \"canción\" o \"café\"."
+    },
+    {
+     "front": "¿Cuándo lleva tilde una palabra grave?",
+     "back": "Cuando no termina en vocal, n ni s, como \"árbol\" o \"lápiz\"."
+    },
+    {
+     "front": "¿Las palabras esdrújulas llevan tilde?",
+     "back": "Siempre, como \"electrónica\" o \"teléfono\"."
+    },
+    {
+     "front": "¿Qué es el registro formal?",
+     "back": "Un uso del lenguaje cuidado e impersonal, propio de informes, correos institucionales y textos académicos."
+    },
+    {
+     "front": "¿Qué es parafrasear?",
+     "back": "Expresar con palabras propias la idea de otro, manteniendo su sentido y citando la fuente."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Comunicación en Español",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Cuál palabra está bien escrita?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Electrónica"
+        },
+        {
+         "key": "b",
+         "text": "Electronica"
+        },
+        {
+         "key": "c",
+         "text": "Electrónicá"
+        },
+        {
+         "key": "d",
+         "text": "Eléctronica"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Esdrújula, siempre con tilde.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El conector adecuado en \"El circuito funcionó; ___, consumió más energía de lo previsto\" es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "por lo tanto"
+        },
+        {
+         "key": "b",
+         "text": "sin embargo"
+        },
+        {
+         "key": "c",
+         "text": "además"
+        },
+        {
+         "key": "d",
+         "text": "es decir"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Contraste.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La palabra \"lápiz\" lleva tilde porque es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Aguda terminada en z"
+        },
+        {
+         "key": "b",
+         "text": "Grave no terminada en vocal, n ni s"
+        },
+        {
+         "key": "c",
+         "text": "Esdrújula"
+        },
+        {
+         "key": "d",
+         "text": "Monosílaba"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Grave terminada en z.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "En un informe técnico conviene usar registro:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Coloquial"
+        },
+        {
+         "key": "b",
+         "text": "Formal"
+        },
+        {
+         "key": "c",
+         "text": "Poético"
+        },
+        {
+         "key": "d",
+         "text": "Jerga juvenil"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Formal.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Reescribe en registro formal: \"Profe, no pude mandar la tarea porque se me cayó el internet, ¿me da más tiempo?\".",
+       "options": null,
+       "answer": null,
+       "explanation": "Por ejemplo: \"Estimado profesor: no pude entregar la tarea a tiempo debido a una falla en mi conexión a internet. ¿Sería posible contar con un plazo adicional para enviarla? Saludos cordiales.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Comunicación en Inglés",
+   "cards": [
+    {
+     "front": "¿Cómo se dice \"resistencia\" en un circuito, en inglés?",
+     "back": "Resistor (el componente) y resistance (la magnitud)."
+    },
+    {
+     "front": "¿Qué significa \"datasheet\"?",
+     "back": "La hoja de datos de un componente, con sus especificaciones técnicas."
+    },
+    {
+     "front": "¿Cómo se forma el presente simple para describir cómo funciona algo?",
+     "back": "Sujeto + verbo, con -s en tercera persona: \"The diode allows current in one direction\"."
+    },
+    {
+     "front": "¿Cuándo se usa la voz pasiva en textos técnicos?",
+     "back": "Cuando importa la acción más que quien la hace: \"The signal is filtered before sampling\"."
+    },
+    {
+     "front": "¿Qué significan \"input\" y \"output\"?",
+     "back": "Entrada y salida."
+    },
+    {
+     "front": "¿Qué diferencia hay entre \"voltage\" y \"current\"?",
+     "back": "Voltage es voltaje (diferencia de potencial); current es corriente."
+    },
+    {
+     "front": "¿Cómo se dice \"tierra\" en un circuito?",
+     "back": "Ground (GND)."
+    },
+    {
+     "front": "¿Qué significa \"troubleshooting\"?",
+     "back": "Diagnosticar y resolver fallas paso a paso."
+    },
+    {
+     "front": "¿Cómo se abre un correo formal en inglés?",
+     "back": "\"Dear Mr./Ms. [apellido],\" o \"Dear Sir or Madam,\" si no se conoce el nombre."
+    },
+    {
+     "front": "¿Qué significan \"rising edge\" y \"falling edge\"?",
+     "back": "Flanco de subida y flanco de bajada de una señal digital."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Comunicación en Inglés",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "\"The output voltage drops when the load increases\" significa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El voltaje de salida baja cuando la carga aumenta"
+        },
+        {
+         "key": "b",
+         "text": "El voltaje de entrada sube con la carga"
+        },
+        {
+         "key": "c",
+         "text": "La carga baja el voltaje de entrada"
+        },
+        {
+         "key": "d",
+         "text": "La salida se corta"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Drop = bajar; load = carga.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La forma pasiva correcta es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "The circuit tests the engineer"
+        },
+        {
+         "key": "b",
+         "text": "The circuit was tested by the engineer"
+        },
+        {
+         "key": "c",
+         "text": "The circuit testing engineer"
+        },
+        {
+         "key": "d",
+         "text": "The engineer was tested the circuit"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Was + participio + by.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "\"Ground\" en un esquema eléctrico es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El suelo del laboratorio"
+        },
+        {
+         "key": "b",
+         "text": "La referencia de 0 V o tierra"
+        },
+        {
+         "key": "c",
+         "text": "La fuente de poder"
+        },
+        {
+         "key": "d",
+         "text": "Un fusible"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Referencia de 0 V.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "En la hoja de datos, \"maximum ratings\" indica:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Los valores típicos"
+        },
+        {
+         "key": "b",
+         "text": "Los límites que no se deben superar"
+        },
+        {
+         "key": "c",
+         "text": "El precio"
+        },
+        {
+         "key": "d",
+         "text": "Las dimensiones"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Límites absolutos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Traduce al inglés: \"El microcontrolador lee la señal del sensor cada 10 milisegundos\".",
+       "options": null,
+       "answer": null,
+       "explanation": "\"The microcontroller reads the sensor signal every 10 milliseconds.\""
       }
      ]
     }
@@ -7778,6 +10183,191 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Control Automático",
+   "cards": [
+    {
+     "front": "¿Qué diferencia hay entre control en lazo abierto y en lazo cerrado?",
+     "back": "En lazo abierto la acción no depende de la salida; en lazo cerrado se mide la salida y se corrige según el error respecto de la referencia."
+    },
+    {
+     "front": "¿Qué es el error en un sistema de control?",
+     "back": "La diferencia entre la referencia (valor deseado) y la salida medida."
+    },
+    {
+     "front": "¿Cuál es la función de transferencia de lazo cerrado con realimentación unitaria?",
+     "back": "T(s) = G(s)/(1 + G(s))."
+    },
+    {
+     "front": "¿Qué hace la acción proporcional de un PID?",
+     "back": "Corrige en proporción al error actual; aumenta la rapidez pero puede dejar error en estado estacionario."
+    },
+    {
+     "front": "¿Qué hace la acción integral?",
+     "back": "Acumula el error en el tiempo y elimina el error en estado estacionario, aunque puede aumentar el sobrepaso."
+    },
+    {
+     "front": "¿Qué hace la acción derivativa?",
+     "back": "Reacciona a la rapidez de cambio del error, anticipándose y amortiguando oscilaciones; es sensible al ruido."
+    },
+    {
+     "front": "¿Qué es el sobrepaso máximo?",
+     "back": "Cuánto supera la salida su valor final en la respuesta a escalón, en porcentaje."
+    },
+    {
+     "front": "¿Qué es el tiempo de establecimiento?",
+     "back": "El tiempo que tarda la salida en quedar dentro de una banda (2% o 5%) de su valor final."
+    },
+    {
+     "front": "¿Qué es el margen de fase?",
+     "back": "Cuánto retardo de fase adicional tolera el lazo antes de volverse inestable, medido donde la ganancia es 1."
+    },
+    {
+     "front": "¿Qué es el método de Ziegler-Nichols?",
+     "back": "Un procedimiento empírico para sintonizar un PID a partir de la ganancia y el período de oscilación críticos del sistema."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Control Automático",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Con G(s) = 9/(s + 1) y realimentación unitaria, la ganancia en estado estacionario del lazo cerrado es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,9"
+        },
+        {
+         "key": "b",
+         "text": "1"
+        },
+        {
+         "key": "c",
+         "text": "9"
+        },
+        {
+         "key": "d",
+         "text": "0,1"
+        }
+       ],
+       "answer": "a",
+       "explanation": "T(0) = 9/(1 + 9) = 0,9.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La acción que elimina el error en estado estacionario ante un escalón es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Proporcional"
+        },
+        {
+         "key": "b",
+         "text": "Integral"
+        },
+        {
+         "key": "c",
+         "text": "Derivativa"
+        },
+        {
+         "key": "d",
+         "text": "Ninguna"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Integral.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un termostato que enciende la calefacción según la temperatura medida es control en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Lazo abierto"
+        },
+        {
+         "key": "b",
+         "text": "Lazo cerrado"
+        },
+        {
+         "key": "c",
+         "text": "Prealimentación pura"
+        },
+        {
+         "key": "d",
+         "text": "Sin realimentación"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Mide y corrige.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La acción derivativa amplifica principalmente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El error acumulado"
+        },
+        {
+         "key": "b",
+         "text": "El ruido de medición"
+        },
+        {
+         "key": "c",
+         "text": "La referencia"
+        },
+        {
+         "key": "d",
+         "text": "La ganancia estática"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Deriva cambios rápidos, como el ruido.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué un controlador solo proporcional deja error estacionario en un sistema de tipo 0.",
+       "options": null,
+       "answer": null,
+       "explanation": "El control proporcional solo actúa si hay error: para mantener una salida distinta de cero necesita una acción distinta de cero y, por lo tanto, un error distinto de cero. El error estacionario vale 1/(1 + Kp·G(0)) y solo se anula con ganancia infinita o con acción integral."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Cumplimiento e Incumplimiento de las Obligaciones Contractuales",
    "cards": [
     {
@@ -7999,6 +10589,746 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "En un contrato bilateral, una parte puede negarse a cumplir mientras la otra no cumpla o no se allane a cumplir, y no queda en mora (artículo 1552). Por ejemplo, si el comprador demanda la entrega del auto sin haber pagado el precio que debía pagar primero o a la vez, el vendedor puede oponer esta excepción."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Cálculo Diferencial",
+   "cards": [
+    {
+     "front": "¿Qué significa lím x→a f(x) = L?",
+     "back": "Que f(x) se acerca tanto como se quiera a L cuando x se acerca suficientemente a a, sin importar el valor de f en a."
+    },
+    {
+     "front": "¿Cuándo es continua una función en x = a?",
+     "back": "Cuando f(a) existe, el límite en a existe y ambos son iguales."
+    },
+    {
+     "front": "¿Cuánto vale lím x→0 sen(x)/x?",
+     "back": "1."
+    },
+    {
+     "front": "¿Cómo se define la derivada?",
+     "back": "f'(x) = lím h→0 [f(x + h) − f(x)]/h: la tasa de cambio instantánea, o pendiente de la recta tangente."
+    },
+    {
+     "front": "¿Cuál es la derivada de xⁿ?",
+     "back": "n·xⁿ⁻¹."
+    },
+    {
+     "front": "¿Qué dice la regla del producto?",
+     "back": "(f·g)' = f'·g + f·g'."
+    },
+    {
+     "front": "¿Qué dice la regla de la cadena?",
+     "back": "(f(g(x)))' = f'(g(x))·g'(x)."
+    },
+    {
+     "front": "¿Cuáles son las derivadas de sen x, cos x, eˣ y ln x?",
+     "back": "cos x, −sen x, eˣ y 1/x."
+    },
+    {
+     "front": "¿Cómo se encuentran los máximos y mínimos de una función?",
+     "back": "Buscando los puntos críticos donde f'(x) = 0 o no existe, y clasificándolos con el signo de f' o con f''."
+    },
+    {
+     "front": "¿Qué dice la regla de L'Hôpital?",
+     "back": "Si un límite da 0/0 o ∞/∞, es igual al límite del cociente de las derivadas, si este existe."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Cálculo Diferencial",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "lím x→2 (x² − 4)/(x − 2) vale:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0"
+        },
+        {
+         "key": "b",
+         "text": "2"
+        },
+        {
+         "key": "c",
+         "text": "4"
+        },
+        {
+         "key": "d",
+         "text": "No existe"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Se factoriza (x − 2)(x + 2)/(x − 2) = x + 2, que en 2 vale 4.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La derivada de f(x) = 3x⁴ − 2x es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "12x³ − 2"
+        },
+        {
+         "key": "b",
+         "text": "12x³"
+        },
+        {
+         "key": "c",
+         "text": "3x³ − 2"
+        },
+        {
+         "key": "d",
+         "text": "12x⁴ − 2"
+        }
+       ],
+       "answer": "a",
+       "explanation": "3·4x³ − 2 = 12x³ − 2.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La derivada de f(x) = sen(x²) es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "cos(x²)"
+        },
+        {
+         "key": "b",
+         "text": "2x·cos(x²)"
+        },
+        {
+         "key": "c",
+         "text": "−2x·sen(x²)"
+        },
+        {
+         "key": "d",
+         "text": "2x·sen(x²)"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Regla de la cadena: cos(x²)·2x.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "f(x) = x² − 6x + 1 tiene un mínimo en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "x = 0"
+        },
+        {
+         "key": "b",
+         "text": "x = 3"
+        },
+        {
+         "key": "c",
+         "text": "x = 6"
+        },
+        {
+         "key": "d",
+         "text": "x = −3"
+        }
+       ],
+       "answer": "b",
+       "explanation": "f'(x) = 2x − 6 = 0 en x = 3, y f'' = 2 > 0.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué representa geométricamente la derivada de una función en un punto.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es la pendiente de la recta tangente a la gráfica en ese punto, y mide la rapidez con que cambia la función ahí."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Cálculo I",
+   "cards": [
+    {
+     "front": "¿Qué significa que lím x→a f(x) = L?",
+     "back": "Que f(x) se acerca a L tanto como se quiera cuando x se acerca lo suficiente a a."
+    },
+    {
+     "front": "¿Cuándo existe un límite en un punto?",
+     "back": "Cuando los límites laterales por la izquierda y por la derecha existen y son iguales."
+    },
+    {
+     "front": "¿Cuánto vale lím x→∞ (1 + 1/x)ˣ?",
+     "back": "e ≈ 2,718."
+    },
+    {
+     "front": "¿Qué dice el teorema del valor intermedio?",
+     "back": "Si f es continua en [a, b], toma todos los valores entre f(a) y f(b); sirve para probar que una ecuación tiene raíz."
+    },
+    {
+     "front": "¿Qué es la derivada en un punto?",
+     "back": "La pendiente de la recta tangente: f'(a) = lím h→0 [f(a + h) − f(a)]/h."
+    },
+    {
+     "front": "¿Cuál es la derivada de un cociente?",
+     "back": "(f/g)' = (f'g − fg')/g²."
+    },
+    {
+     "front": "¿Qué es la derivación implícita?",
+     "back": "Derivar ambos lados de una ecuación que relaciona x e y tratando y como función de x, para obtener dy/dx."
+    },
+    {
+     "front": "¿Qué dice el teorema del valor medio?",
+     "back": "Si f es continua en [a, b] y derivable en (a, b), existe c con f'(c) = [f(b) − f(a)]/(b − a)."
+    },
+    {
+     "front": "¿Qué indica el signo de la segunda derivada?",
+     "back": "Si f'' > 0 la función es cóncava hacia arriba; si f'' < 0, hacia abajo; donde cambia de signo hay un punto de inflexión."
+    },
+    {
+     "front": "¿Qué es una razón de cambio relacionada?",
+     "back": "Un problema en que se calcula la rapidez de cambio de una cantidad a partir de la de otra con la que está relacionada, derivando respecto al tiempo."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Cálculo I",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "lím x→∞ (3x² + 1)/(x² − 5) vale:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0"
+        },
+        {
+         "key": "b",
+         "text": "1"
+        },
+        {
+         "key": "c",
+         "text": "3"
+        },
+        {
+         "key": "d",
+         "text": "∞"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Se dividen los términos de mayor grado: 3/1.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La derivada de f(x) = x/(x + 1) es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1/(x + 1)²"
+        },
+        {
+         "key": "b",
+         "text": "x/(x + 1)²"
+        },
+        {
+         "key": "c",
+         "text": "1"
+        },
+        {
+         "key": "d",
+         "text": "−1/(x + 1)²"
+        }
+       ],
+       "answer": "a",
+       "explanation": "[(x + 1) − x]/(x + 1)².",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si x² + y² = 25, dy/dx en el punto (3, 4) vale:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3/4"
+        },
+        {
+         "key": "b",
+         "text": "−3/4"
+        },
+        {
+         "key": "c",
+         "text": "4/3"
+        },
+        {
+         "key": "d",
+         "text": "−4/3"
+        }
+       ],
+       "answer": "b",
+       "explanation": "2x + 2y·y' = 0, y' = −x/y = −3/4.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "f(x) = x³ tiene un punto de inflexión en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "x = −1"
+        },
+        {
+         "key": "b",
+         "text": "x = 0"
+        },
+        {
+         "key": "c",
+         "text": "x = 1"
+        },
+        {
+         "key": "d",
+         "text": "No tiene"
+        }
+       ],
+       "answer": "b",
+       "explanation": "f'' = 6x cambia de signo en 0.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Usa el teorema del valor intermedio para mostrar que x³ + x − 1 = 0 tiene una raíz entre 0 y 1.",
+       "options": null,
+       "answer": null,
+       "explanation": "f(x) = x³ + x − 1 es continua; f(0) = −1 < 0 y f(1) = 1 > 0. Como toma todos los valores entre −1 y 1, existe c en (0, 1) con f(c) = 0."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Cálculo Integral",
+   "cards": [
+    {
+     "front": "¿Qué es una primitiva (antiderivada) de f?",
+     "back": "Una función F tal que F'(x) = f(x); todas las primitivas difieren en una constante C."
+    },
+    {
+     "front": "¿Cuál es la integral de xⁿ (n ≠ −1)?",
+     "back": "xⁿ⁺¹/(n + 1) + C."
+    },
+    {
+     "front": "¿Cuál es la integral de 1/x?",
+     "back": "ln|x| + C."
+    },
+    {
+     "front": "¿Qué dice el teorema fundamental del cálculo?",
+     "back": "Si F es primitiva de f continua en [a, b], entonces ∫ₐᵇ f(x) dx = F(b) − F(a)."
+    },
+    {
+     "front": "¿En qué consiste la sustitución?",
+     "back": "En cambiar la variable u = g(x), du = g'(x)dx, para convertir la integral en una más simple."
+    },
+    {
+     "front": "¿Qué dice la fórmula de integración por partes?",
+     "back": "∫u dv = uv − ∫v du."
+    },
+    {
+     "front": "¿Qué representa ∫ₐᵇ f(x) dx si f ≥ 0?",
+     "back": "El área bajo la curva de f entre x = a y x = b."
+    },
+    {
+     "front": "¿Cómo se calcula el área entre dos curvas?",
+     "back": "∫ₐᵇ [f(x) − g(x)] dx, con f la curva de arriba en el intervalo."
+    },
+    {
+     "front": "¿Cómo se calcula el volumen de un sólido de revolución por discos?",
+     "back": "V = π∫ₐᵇ [f(x)]² dx al girar f en torno al eje x."
+    },
+    {
+     "front": "¿Qué es una integral impropia?",
+     "back": "Una integral con un límite infinito o con un integrando no acotado, que se define como un límite y puede converger o divergir."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Cálculo Integral",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "∫₀² 3x² dx vale:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4"
+        },
+        {
+         "key": "b",
+         "text": "6"
+        },
+        {
+         "key": "c",
+         "text": "8"
+        },
+        {
+         "key": "d",
+         "text": "12"
+        }
+       ],
+       "answer": "c",
+       "explanation": "[x³]₀² = 8.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "∫ 2x·cos(x²) dx es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "sen(x²) + C"
+        },
+        {
+         "key": "b",
+         "text": "−sen(x²) + C"
+        },
+        {
+         "key": "c",
+         "text": "2sen(x²) + C"
+        },
+        {
+         "key": "d",
+         "text": "x²·sen(x²) + C"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Con u = x², du = 2x dx.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para calcular ∫ x·eˣ dx conviene usar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sustitución u = eˣ"
+        },
+        {
+         "key": "b",
+         "text": "Integración por partes"
+        },
+        {
+         "key": "c",
+         "text": "Fracciones parciales"
+        },
+        {
+         "key": "d",
+         "text": "Sustitución trigonométrica"
+        }
+       ],
+       "answer": "b",
+       "explanation": "u = x, dv = eˣdx; da x·eˣ − eˣ + C.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "∫₁^∞ 1/x² dx:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Diverge"
+        },
+        {
+         "key": "b",
+         "text": "Vale 1"
+        },
+        {
+         "key": "c",
+         "text": "Vale 2"
+        },
+        {
+         "key": "d",
+         "text": "Vale 0"
+        }
+       ],
+       "answer": "b",
+       "explanation": "lím [−1/x]₁ᵇ = 0 − (−1) = 1.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Calcula el área encerrada entre y = x e y = x² en [0, 1].",
+       "options": null,
+       "answer": null,
+       "explanation": "En [0, 1] la recta está sobre la parábola: ∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Cálculo en Varias Variables",
+   "cards": [
+    {
+     "front": "¿Qué es una derivada parcial?",
+     "back": "La derivada de una función de varias variables respecto de una de ellas, manteniendo las demás constantes."
+    },
+    {
+     "front": "¿Qué es el gradiente?",
+     "back": "El vector de derivadas parciales ∇f = (∂f/∂x, ∂f/∂y, …); apunta en la dirección de mayor crecimiento."
+    },
+    {
+     "front": "¿Qué es la derivada direccional?",
+     "back": "La tasa de cambio de f en la dirección de un vector unitario u: D_u f = ∇f · u."
+    },
+    {
+     "front": "¿Cómo se encuentran puntos críticos de f(x, y)?",
+     "back": "Resolviendo ∇f = 0 y clasificándolos con el determinante de la matriz hessiana."
+    },
+    {
+     "front": "¿Qué son los multiplicadores de Lagrange?",
+     "back": "Un método para optimizar f sujeta a g = c resolviendo ∇f = λ∇g."
+    },
+    {
+     "front": "¿Qué representa una integral doble ∬ f dA?",
+     "back": "El volumen bajo la superficie f sobre una región del plano, si f ≥ 0."
+    },
+    {
+     "front": "¿Cuál es el jacobiano de las coordenadas polares?",
+     "back": "r: dA = r dr dθ."
+    },
+    {
+     "front": "¿Cuál es el elemento de volumen en coordenadas esféricas?",
+     "back": "dV = ρ² sen φ dρ dφ dθ."
+    },
+    {
+     "front": "¿Qué dice el teorema de Green?",
+     "back": "La circulación de un campo en una curva cerrada del plano es igual a la integral doble de ∂Q/∂x − ∂P/∂y en la región que encierra."
+    },
+    {
+     "front": "¿Qué es un campo conservativo?",
+     "back": "Uno que es gradiente de una función potencial; su integral de línea depende solo de los extremos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Cálculo en Varias Variables",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Si f(x, y) = x²y + 3y, ∂f/∂x es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "2xy"
+        },
+        {
+         "key": "b",
+         "text": "x² + 3"
+        },
+        {
+         "key": "c",
+         "text": "2x + 3"
+        },
+        {
+         "key": "d",
+         "text": "2xy + 3"
+        }
+       ],
+       "answer": "a",
+       "explanation": "y se trata como constante.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El gradiente de f(x, y) = x² + y² en (1, 2) es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "(1, 2)"
+        },
+        {
+         "key": "b",
+         "text": "(2, 4)"
+        },
+        {
+         "key": "c",
+         "text": "(2, 2)"
+        },
+        {
+         "key": "d",
+         "text": "(4, 2)"
+        }
+       ],
+       "answer": "b",
+       "explanation": "∇f = (2x, 2y).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El área de un círculo de radio 2 en coordenadas polares es ∫₀^2π ∫₀² ___ dr dθ:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1"
+        },
+        {
+         "key": "b",
+         "text": "r"
+        },
+        {
+         "key": "c",
+         "text": "r²"
+        },
+        {
+         "key": "d",
+         "text": "2r"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El jacobiano es r.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El punto crítico de f(x, y) = x² + y² − 4x es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "(0, 0)"
+        },
+        {
+         "key": "b",
+         "text": "(2, 0)"
+        },
+        {
+         "key": "c",
+         "text": "(4, 0)"
+        },
+        {
+         "key": "d",
+         "text": "(0, 2)"
+        }
+       ],
+       "answer": "b",
+       "explanation": "2x − 4 = 0 y 2y = 0.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué el gradiente es perpendicular a las curvas de nivel.",
+       "options": null,
+       "answer": null,
+       "explanation": "Sobre una curva de nivel f es constante, así que su derivada direccional tangente a la curva es cero: ∇f · t = 0. Por lo tanto ∇f es perpendicular a la dirección tangente."
       }
      ]
     }
@@ -12975,6 +16305,191 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Desarrollo Web y Móvil",
+   "cards": [
+    {
+     "front": "¿Qué rol cumplen HTML, CSS y JavaScript?",
+     "back": "HTML define la estructura y el contenido, CSS la presentación y JavaScript el comportamiento interactivo."
+    },
+    {
+     "front": "¿Qué es el DOM?",
+     "back": "El modelo de objetos del documento: la representación en árbol de la página que JavaScript puede leer y modificar."
+    },
+    {
+     "front": "¿Qué es el diseño responsive?",
+     "back": "Diseñar páginas que se adaptan a distintos tamaños de pantalla, usando layouts fluidos y media queries."
+    },
+    {
+     "front": "¿Qué es una API REST?",
+     "back": "Una interfaz que expone recursos mediante URLs y usa los métodos HTTP (GET, POST, PUT, DELETE) para operar sobre ellos."
+    },
+    {
+     "front": "¿Qué significan los códigos HTTP 200, 404 y 500?",
+     "back": "200: éxito; 404: recurso no encontrado; 500: error interno del servidor."
+    },
+    {
+     "front": "¿Qué diferencia hay entre frontend y backend?",
+     "back": "El frontend corre en el navegador o el teléfono y muestra la interfaz; el backend corre en el servidor y maneja datos, lógica y seguridad."
+    },
+    {
+     "front": "¿Qué es JSON?",
+     "back": "Un formato de texto para intercambiar datos estructurados con pares clave-valor y listas; es el más usado en APIs web."
+    },
+    {
+     "front": "¿Qué diferencia hay entre una app nativa, híbrida y una PWA?",
+     "back": "La nativa se programa para cada sistema (Kotlin, Swift); la híbrida usa tecnologías web dentro de una app (Capacitor, React Native); la PWA es un sitio web instalable que funciona sin conexión."
+    },
+    {
+     "front": "¿Qué es un service worker?",
+     "back": "Un script que corre en segundo plano y permite caché sin conexión y notificaciones push en una PWA."
+    },
+    {
+     "front": "¿Qué es XSS y cómo se previene?",
+     "back": "Inyección de scripts maliciosos en una página; se previene escapando o sanitizando todo dato del usuario antes de mostrarlo."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Desarrollo Web y Móvil",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Para crear un recurso nuevo en una API REST se usa normalmente el método:",
+       "options": [
+        {
+         "key": "a",
+         "text": "GET"
+        },
+        {
+         "key": "b",
+         "text": "POST"
+        },
+        {
+         "key": "c",
+         "text": "DELETE"
+        },
+        {
+         "key": "d",
+         "text": "HEAD"
+        }
+       ],
+       "answer": "b",
+       "explanation": "POST crea recursos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una respuesta 404 significa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Éxito"
+        },
+        {
+         "key": "b",
+         "text": "No autorizado"
+        },
+        {
+         "key": "c",
+         "text": "Recurso no encontrado"
+        },
+        {
+         "key": "d",
+         "text": "Error del servidor"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Not Found.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La tecnología que permite que una PWA funcione sin conexión es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El DOM"
+        },
+        {
+         "key": "b",
+         "text": "El service worker"
+        },
+        {
+         "key": "c",
+         "text": "CSS Grid"
+        },
+        {
+         "key": "d",
+         "text": "JSON"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Service worker con caché.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Insertar en la página un comentario de usuario con innerHTML sin sanitizar expone a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "XSS"
+        },
+        {
+         "key": "b",
+         "text": "Inyección SQL"
+        },
+        {
+         "key": "c",
+         "text": "Denegación de servicio"
+        },
+        {
+         "key": "d",
+         "text": "Ninguna vulnerabilidad"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Cross-site scripting.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué es una media query y para qué sirve.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es una regla de CSS que aplica estilos solo si se cumple una condición del dispositivo, como el ancho de pantalla (@media (max-width: 600px)). Sirve para adaptar el diseño a teléfonos, tablets y computadores."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Destrezas de Asesoría Legal",
    "cards": [
     {
@@ -13198,6 +16713,376 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Economía y Desarrollo Sostenible",
+   "cards": [
+    {
+     "front": "¿Qué estudia la economía?",
+     "back": "Cómo las sociedades asignan recursos escasos entre usos alternativos para satisfacer necesidades."
+    },
+    {
+     "front": "¿Qué es el costo de oportunidad?",
+     "back": "El valor de la mejor alternativa a la que se renuncia al tomar una decisión."
+    },
+    {
+     "front": "¿Qué dice la ley de la demanda?",
+     "back": "Que, todo lo demás constante, al subir el precio baja la cantidad demandada."
+    },
+    {
+     "front": "¿Qué es el equilibrio de mercado?",
+     "back": "El precio en que la cantidad ofrecida iguala a la demandada."
+    },
+    {
+     "front": "¿Qué es una externalidad?",
+     "back": "Un efecto de una actividad sobre terceros que no se refleja en el precio, como la contaminación (negativa) o la vacunación (positiva)."
+    },
+    {
+     "front": "¿Qué es el desarrollo sostenible según el Informe Brundtland (1987)?",
+     "back": "El que satisface las necesidades del presente sin comprometer la capacidad de las generaciones futuras de satisfacer las suyas."
+    },
+    {
+     "front": "¿Qué es un impuesto pigouviano?",
+     "back": "Un impuesto sobre una actividad con externalidad negativa, como el impuesto verde a las emisiones de CO₂, para que el precio refleje su costo social."
+    },
+    {
+     "front": "¿Qué es la economía circular?",
+     "back": "Un modelo que mantiene productos y materiales en uso el mayor tiempo posible mediante reparar, reutilizar y reciclar, en vez de \"extraer, producir, desechar\"."
+    },
+    {
+     "front": "¿Qué establece la Ley REP en Chile (Ley 20.920)?",
+     "back": "La responsabilidad extendida del productor: los fabricantes e importadores deben financiar la gestión de los residuos de sus productos, como aparatos eléctricos y electrónicos."
+    },
+    {
+     "front": "¿Qué mide el PIB y qué no capta?",
+     "back": "El valor de los bienes y servicios finales producidos en un período; no capta la distribución del ingreso ni el agotamiento de recursos naturales."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Economía y Desarrollo Sostenible",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una fábrica que contamina un río sin pagar por ello genera:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una externalidad positiva"
+        },
+        {
+         "key": "b",
+         "text": "Una externalidad negativa"
+        },
+        {
+         "key": "c",
+         "text": "Un bien público"
+        },
+        {
+         "key": "d",
+         "text": "Un equilibrio eficiente"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Costo impuesto a terceros.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La ley chilena que obliga a los productores a hacerse cargo de los residuos de sus productos es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 19.300"
+        },
+        {
+         "key": "b",
+         "text": "Ley REP (20.920)"
+        },
+        {
+         "key": "c",
+         "text": "Ley 20.417"
+        },
+        {
+         "key": "d",
+         "text": "Ley 21.455"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley 20.920.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si estudias en vez de trabajar, el sueldo que dejas de ganar es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Costo hundido"
+        },
+        {
+         "key": "b",
+         "text": "Costo de oportunidad"
+        },
+        {
+         "key": "c",
+         "text": "Costo fijo"
+        },
+        {
+         "key": "d",
+         "text": "Costo marginal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Costo de oportunidad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Reparar y reacondicionar teléfonos usados en vez de desecharlos es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Economía lineal"
+        },
+        {
+         "key": "b",
+         "text": "Economía circular"
+        },
+        {
+         "key": "c",
+         "text": "Externalidad negativa"
+        },
+        {
+         "key": "d",
+         "text": "Monopolio"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Economía circular.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica cómo un impuesto a las emisiones de CO₂ corrige una falla de mercado.",
+       "options": null,
+       "answer": null,
+       "explanation": "Sin el impuesto, quien emite no paga el daño que causa al resto, así que produce más emisiones de las socialmente convenientes. El impuesto agrega ese costo al precio, de modo que las empresas reducen emisiones o cambian a tecnologías más limpias."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Ecuaciones Diferenciales",
+   "cards": [
+    {
+     "front": "¿Qué es una ecuación diferencial lineal?",
+     "back": "Una en que la función incógnita y sus derivadas aparecen solo a la primera potencia y sin multiplicarse entre sí."
+    },
+    {
+     "front": "¿Qué es un problema de valor inicial?",
+     "back": "Una ecuación diferencial junto con condiciones en un punto, como y(0) = 1, que fijan una solución única."
+    },
+    {
+     "front": "¿Qué ecuación describe un circuito RC al cargarse?",
+     "back": "RC·dV/dt + V = V₀, con solución V(t) = V₀(1 − e^(−t/RC))."
+    },
+    {
+     "front": "¿Qué es la constante de tiempo τ = RC?",
+     "back": "El tiempo en que un condensador alcanza cerca del 63% de su carga final."
+    },
+    {
+     "front": "¿Qué ecuación describe un circuito RLC serie?",
+     "back": "L·q'' + R·q' + q/C = V(t)."
+    },
+    {
+     "front": "¿Qué determinan las raíces de la ecuación característica en un RLC?",
+     "back": "Si son reales distintas, respuesta sobreamortiguada; iguales, crítica; complejas, subamortiguada (oscila)."
+    },
+    {
+     "front": "¿Qué es el método de coeficientes indeterminados?",
+     "back": "Proponer una solución particular con la misma forma que el término forzante, con coeficientes por determinar."
+    },
+    {
+     "front": "¿Qué es la resonancia?",
+     "back": "La gran amplitud que aparece cuando la frecuencia de la fuerza externa coincide con la natural del sistema."
+    },
+    {
+     "front": "¿Cuál es la transformada de Laplace de e^(at)?",
+     "back": "1/(s − a)."
+    },
+    {
+     "front": "¿Cuál es la transformada de Laplace de y'?",
+     "back": "sY(s) − y(0)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ecuaciones Diferenciales",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En un circuito RC con R = 10 kΩ y C = 100 µF, la constante de tiempo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,1 s"
+        },
+        {
+         "key": "b",
+         "text": "1 s"
+        },
+        {
+         "key": "c",
+         "text": "10 s"
+        },
+        {
+         "key": "d",
+         "text": "1.000 s"
+        }
+       ],
+       "answer": "b",
+       "explanation": "10.000 × 0,0001 = 1 s.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un RLC cuya ecuación característica tiene raíces −1 ± 3i responde de forma:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sobreamortiguada"
+        },
+        {
+         "key": "b",
+         "text": "Crítica"
+        },
+        {
+         "key": "c",
+         "text": "Subamortiguada, oscilando"
+        },
+        {
+         "key": "d",
+         "text": "Inestable"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Raíces complejas con parte real negativa.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La transformada de Laplace de e^(2t) es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1/(s + 2)"
+        },
+        {
+         "key": "b",
+         "text": "1/(s − 2)"
+        },
+        {
+         "key": "c",
+         "text": "2/s"
+        },
+        {
+         "key": "d",
+         "text": "s − 2"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1/(s − a) con a = 2.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para y'' + y = 3e^(2t), la solución particular se propone de la forma:",
+       "options": [
+        {
+         "key": "a",
+         "text": "A"
+        },
+        {
+         "key": "b",
+         "text": "Ae^(2t)"
+        },
+        {
+         "key": "c",
+         "text": "A·cos t"
+        },
+        {
+         "key": "d",
+         "text": "At"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Misma forma que el forzante.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué, tras unas cinco constantes de tiempo, se considera que un condensador está completamente cargado.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque V(t) = V₀(1 − e^(−t/τ)) y en t = 5τ, e^(−5) ≈ 0,007: el condensador está a más del 99% de su voltaje final, y la diferencia es despreciable en la práctica."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Ejecución y Recursos",
    "cards": [
     {
@@ -13415,6 +17300,931 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "La casación en la forma persigue anular una sentencia por vicios de procedimiento (errores in procedendo) taxativos del artículo 768. La casación en el fondo persigue anularla por infracción de ley que influye sustancialmente en lo dispositivo (errores in iudicando) y la conoce la Corte Suprema."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Electromagnetismo",
+   "cards": [
+    {
+     "front": "¿Qué dice la ley de Coulomb?",
+     "back": "La fuerza entre dos cargas es F = k·q₁q₂/r², con k ≈ 9 × 10⁹ N·m²/C²; se repelen si tienen igual signo."
+    },
+    {
+     "front": "¿Qué es el campo eléctrico?",
+     "back": "La fuerza por unidad de carga en un punto: E = F/q; se mide en N/C o V/m."
+    },
+    {
+     "front": "¿Qué dice la ley de Gauss?",
+     "back": "El flujo eléctrico a través de una superficie cerrada es la carga encerrada dividida por ε₀."
+    },
+    {
+     "front": "¿Qué es el potencial eléctrico?",
+     "back": "La energía potencial por unidad de carga; la diferencia de potencial es el voltaje."
+    },
+    {
+     "front": "¿Qué es la capacitancia?",
+     "back": "La razón entre la carga almacenada y el voltaje: C = Q/V; en un condensador de placas, C = ε₀A/d."
+    },
+    {
+     "front": "¿Qué fuerza siente una carga en un campo magnético?",
+     "back": "F = qv × B: es perpendicular a la velocidad y al campo."
+    },
+    {
+     "front": "¿Qué dice la ley de Ampère?",
+     "back": "La circulación del campo magnético en un camino cerrado es μ₀ por la corriente que lo atraviesa."
+    },
+    {
+     "front": "¿Qué campo produce un alambre recto infinito?",
+     "back": "B = μ₀I/(2πr), en círculos alrededor del alambre."
+    },
+    {
+     "front": "¿Qué dice la ley de Faraday?",
+     "back": "Un flujo magnético variable induce una fuerza electromotriz: ε = −dΦ/dt."
+    },
+    {
+     "front": "¿Qué expresa la ley de Lenz?",
+     "back": "Que la corriente inducida se opone al cambio de flujo que la produce (el signo menos de Faraday)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Electromagnetismo",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Si se duplica la distancia entre dos cargas, la fuerza entre ellas:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se duplica"
+        },
+        {
+         "key": "b",
+         "text": "Se reduce a la mitad"
+        },
+        {
+         "key": "c",
+         "text": "Se reduce a la cuarta parte"
+        },
+        {
+         "key": "d",
+         "text": "No cambia"
+        }
+       ],
+       "answer": "c",
+       "explanation": "F ∝ 1/r².",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Si se reduce a la mitad la separación entre las placas de un condensador, su capacitancia:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se reduce a la mitad"
+        },
+        {
+         "key": "b",
+         "text": "Se duplica"
+        },
+        {
+         "key": "c",
+         "text": "Se cuadruplica"
+        },
+        {
+         "key": "d",
+         "text": "No cambia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "C = ε₀A/d.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un imán que se acerca a una espira induce corriente porque:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cambia el flujo magnético"
+        },
+        {
+         "key": "b",
+         "text": "El imán tiene carga"
+        },
+        {
+         "key": "c",
+         "text": "La espira se calienta"
+        },
+        {
+         "key": "d",
+         "text": "Aumenta la resistencia"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Flujo variable.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El campo magnético de un alambre recto a una distancia r es proporcional a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "r"
+        },
+        {
+         "key": "b",
+         "text": "1/r"
+        },
+        {
+         "key": "c",
+         "text": "1/r²"
+        },
+        {
+         "key": "d",
+         "text": "r²"
+        }
+       ],
+       "answer": "b",
+       "explanation": "B = μ₀I/(2πr).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica con la ley de Faraday cómo funciona un transformador.",
+       "options": null,
+       "answer": null,
+       "explanation": "La corriente alterna en el primario crea un flujo magnético variable en el núcleo. Ese flujo atraviesa el secundario e induce en él un voltaje. La razón de voltajes es la razón entre el número de vueltas de ambas bobinas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Electrónica Digital",
+   "cards": [
+    {
+     "front": "¿Cómo se convierte 1011 binario a decimal?",
+     "back": "1·8 + 0·4 + 1·2 + 1·1 = 11."
+    },
+    {
+     "front": "¿Qué es el complemento a dos?",
+     "back": "La forma de representar negativos en binario: se invierten los bits y se suma 1."
+    },
+    {
+     "front": "¿Qué hacen las compuertas AND, OR y NOT?",
+     "back": "AND da 1 si todas las entradas son 1; OR da 1 si alguna es 1; NOT invierte la entrada."
+    },
+    {
+     "front": "¿Por qué NAND y NOR son compuertas universales?",
+     "back": "Porque con solo una de ellas se puede construir cualquier función lógica."
+    },
+    {
+     "front": "¿Qué dicen las leyes de De Morgan?",
+     "back": "NOT(A·B) = NOT A + NOT B, y NOT(A + B) = NOT A · NOT B."
+    },
+    {
+     "front": "¿Para qué sirve un mapa de Karnaugh?",
+     "back": "Para simplificar gráficamente funciones lógicas de pocas variables agrupando unos adyacentes."
+    },
+    {
+     "front": "¿Qué diferencia hay entre lógica combinacional y secuencial?",
+     "back": "En la combinacional la salida depende solo de las entradas actuales; en la secuencial depende también del estado anterior (memoria)."
+    },
+    {
+     "front": "¿Qué es un flip-flop D?",
+     "back": "Un elemento de memoria que copia la entrada D a la salida Q en el flanco del reloj."
+    },
+    {
+     "front": "¿Qué es un multiplexor?",
+     "back": "Un circuito que elige una de varias entradas según unas líneas de selección y la pasa a la salida."
+    },
+    {
+     "front": "¿Qué es una máquina de estados finitos?",
+     "back": "Un modelo de circuito secuencial con un número finito de estados y transiciones según las entradas (Moore o Mealy)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Electrónica Digital",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El número decimal 25 en binario es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10011"
+        },
+        {
+         "key": "b",
+         "text": "11001"
+        },
+        {
+         "key": "c",
+         "text": "11100"
+        },
+        {
+         "key": "d",
+         "text": "10101"
+        }
+       ],
+       "answer": "b",
+       "explanation": "16 + 8 + 1 = 25.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "−3 en complemento a dos de 4 bits es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1011"
+        },
+        {
+         "key": "b",
+         "text": "1101"
+        },
+        {
+         "key": "c",
+         "text": "0011"
+        },
+        {
+         "key": "d",
+         "text": "1100"
+        }
+       ],
+       "answer": "b",
+       "explanation": "3 = 0011, invertido 1100, más 1 = 1101.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "NOT(A + B) es igual a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "NOT A + NOT B"
+        },
+        {
+         "key": "b",
+         "text": "NOT A · NOT B"
+        },
+        {
+         "key": "c",
+         "text": "A · B"
+        },
+        {
+         "key": "d",
+         "text": "A + B"
+        }
+       ],
+       "answer": "b",
+       "explanation": "De Morgan.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un multiplexor de 8 entradas necesita:",
+       "options": [
+        {
+         "key": "a",
+         "text": "2 líneas de selección"
+        },
+        {
+         "key": "b",
+         "text": "3 líneas de selección"
+        },
+        {
+         "key": "c",
+         "text": "8 líneas de selección"
+        },
+        {
+         "key": "d",
+         "text": "1 línea de selección"
+        }
+       ],
+       "answer": "b",
+       "explanation": "2³ = 8.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica la diferencia entre un circuito combinacional y uno secuencial con un ejemplo de cada uno.",
+       "options": null,
+       "answer": null,
+       "explanation": "En el combinacional la salida depende solo de las entradas del momento, como un sumador. En el secuencial depende además de lo que pasó antes, porque guarda estado, como un contador que avanza con cada pulso de reloj."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Electrónica de Potencia en Energía Renovable",
+   "cards": [
+    {
+     "front": "¿Qué estudia la electrónica de potencia?",
+     "back": "La conversión y el control eficiente de la energía eléctrica con interruptores semiconductores."
+    },
+    {
+     "front": "¿Qué tipos de convertidores existen?",
+     "back": "AC-DC (rectificador), DC-DC (chopper), DC-AC (inversor) y AC-AC."
+    },
+    {
+     "front": "¿Qué hace un convertidor buck?",
+     "back": "Reduce el voltaje continuo: V_salida = D·V_entrada, con D el ciclo de trabajo."
+    },
+    {
+     "front": "¿Qué hace un convertidor boost?",
+     "back": "Eleva el voltaje continuo: V_salida = V_entrada/(1 − D)."
+    },
+    {
+     "front": "¿Por qué los convertidores conmutados son más eficientes que los lineales?",
+     "back": "Porque los interruptores están totalmente cerrados o abiertos y disipan poca potencia, en vez de quemar la diferencia de voltaje como calor."
+    },
+    {
+     "front": "¿Qué hace un inversor en un sistema fotovoltaico?",
+     "back": "Convierte la continua de los paneles en alterna sincronizada con la red."
+    },
+    {
+     "front": "¿Qué es el MPPT?",
+     "back": "El seguimiento del punto de máxima potencia: el control ajusta el voltaje de operación del panel para extraer la mayor potencia según la radiación y temperatura."
+    },
+    {
+     "front": "¿Qué diferencia hay entre un sistema on-grid y off-grid?",
+     "back": "El on-grid está conectado a la red e inyecta excedentes; el off-grid es aislado y necesita baterías."
+    },
+    {
+     "front": "¿Qué es la generación distribuida en Chile (net billing)?",
+     "back": "El régimen de la Ley 20.571 que permite a usuarios con paneles inyectar excedentes a la red y recibir un pago o descuento por ellos."
+    },
+    {
+     "front": "¿Qué semiconductores de potencia se usan en inversores?",
+     "back": "Principalmente IGBT y MOSFET, y cada vez más los de carburo de silicio (SiC) y nitruro de galio (GaN)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Electrónica de Potencia en Energía Renovable",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un buck con 24 V de entrada y ciclo de trabajo 0,25 entrega:",
+       "options": [
+        {
+         "key": "a",
+         "text": "6 V"
+        },
+        {
+         "key": "b",
+         "text": "12 V"
+        },
+        {
+         "key": "c",
+         "text": "18 V"
+        },
+        {
+         "key": "d",
+         "text": "96 V"
+        }
+       ],
+       "answer": "a",
+       "explanation": "0,25 × 24 = 6 V.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un boost con 12 V de entrada y D = 0,5 entrega:",
+       "options": [
+        {
+         "key": "a",
+         "text": "6 V"
+        },
+        {
+         "key": "b",
+         "text": "12 V"
+        },
+        {
+         "key": "c",
+         "text": "24 V"
+        },
+        {
+         "key": "d",
+         "text": "36 V"
+        }
+       ],
+       "answer": "c",
+       "explanation": "12/(1 − 0,5) = 24 V.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El algoritmo que busca extraer la máxima potencia de un panel según la radiación es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "PWM"
+        },
+        {
+         "key": "b",
+         "text": "MPPT"
+        },
+        {
+         "key": "c",
+         "text": "PID de velocidad"
+        },
+        {
+         "key": "d",
+         "text": "Net billing"
+        }
+       ],
+       "answer": "b",
+       "explanation": "MPPT.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una casa con paneles conectada a la red que vende sus excedentes usa un sistema:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Off-grid"
+        },
+        {
+         "key": "b",
+         "text": "On-grid"
+        },
+        {
+         "key": "c",
+         "text": "Aislado con generador diésel"
+        },
+        {
+         "key": "d",
+         "text": "Solo térmico"
+        }
+       ],
+       "answer": "b",
+       "explanation": "On-grid.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué un regulador lineal que baja de 24 V a 5 V es ineficiente.",
+       "options": null,
+       "answer": null,
+       "explanation": "El regulador lineal deja pasar la misma corriente y disipa como calor la diferencia de voltaje. Su eficiencia es cerca de 5/24 ≈ 21%: casi el 80% de la energía se pierde."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Electrónica y Semiconductores",
+   "cards": [
+    {
+     "front": "¿Qué es una unión PN?",
+     "back": "La zona donde se juntan un semiconductor tipo p y uno tipo n; forma una región de agotamiento y se comporta como diodo."
+    },
+    {
+     "front": "¿Cuál es la caída de voltaje típica de un diodo de silicio en conducción?",
+     "back": "Cerca de 0,7 V."
+    },
+    {
+     "front": "¿Qué es la polarización directa e inversa de un diodo?",
+     "back": "Directa: ánodo más positivo que cátodo, conduce; inversa: al revés, casi no conduce hasta la ruptura."
+    },
+    {
+     "front": "¿Qué hace un diodo Zener?",
+     "back": "Conduce en inversa a un voltaje fijo (voltaje Zener) y se usa para regular voltaje."
+    },
+    {
+     "front": "¿Qué es un rectificador de onda completa?",
+     "back": "Un circuito, como el puente de cuatro diodos, que convierte ambos semiciclos de la alterna en pulsos del mismo signo."
+    },
+    {
+     "front": "¿Para qué sirve el condensador después de un rectificador?",
+     "back": "Para filtrar los pulsos y entregar un voltaje continuo con poco rizado."
+    },
+    {
+     "front": "¿Qué regiones de operación tiene un transistor BJT?",
+     "back": "Corte, activa (amplificador) y saturación (interruptor cerrado)."
+    },
+    {
+     "front": "¿Qué relación hay entre corrientes en un BJT en región activa?",
+     "back": "I_C = β·I_B, e I_E = I_B + I_C."
+    },
+    {
+     "front": "¿Qué diferencia hay entre un BJT y un MOSFET?",
+     "back": "El BJT se controla por corriente de base; el MOSFET, por voltaje de compuerta, con corriente de compuerta casi nula."
+    },
+    {
+     "front": "¿Qué hace un amplificador operacional ideal en lazo cerrado?",
+     "back": "Ajusta su salida para que el voltaje entre sus entradas sea cero, y por ellas no entra corriente."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Electrónica y Semiconductores",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un diodo de silicio en serie con una resistencia de 1 kΩ y una fuente de 5,7 V conduce una corriente de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,7 mA"
+        },
+        {
+         "key": "b",
+         "text": "5 mA"
+        },
+        {
+         "key": "c",
+         "text": "5,7 mA"
+        },
+        {
+         "key": "d",
+         "text": "0 mA"
+        }
+       ],
+       "answer": "b",
+       "explanation": "(5,7 − 0,7)/1.000 = 5 mA.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un BJT con β = 100 e I_B = 20 µA en región activa tiene I_C de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,2 mA"
+        },
+        {
+         "key": "b",
+         "text": "2 mA"
+        },
+        {
+         "key": "c",
+         "text": "20 mA"
+        },
+        {
+         "key": "d",
+         "text": "100 µA"
+        }
+       ],
+       "answer": "b",
+       "explanation": "100 × 20 µA = 2 mA.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La ganancia de un amplificador inversor con R_f = 10 kΩ y R_in = 1 kΩ es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10"
+        },
+        {
+         "key": "b",
+         "text": "−10"
+        },
+        {
+         "key": "c",
+         "text": "11"
+        },
+        {
+         "key": "d",
+         "text": "−1"
+        }
+       ],
+       "answer": "b",
+       "explanation": "−R_f/R_in = −10.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para obtener 5,1 V estables a partir de 9 V se puede usar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un diodo Zener de 5,1 V con su resistencia"
+        },
+        {
+         "key": "b",
+         "text": "Un LED"
+        },
+        {
+         "key": "c",
+         "text": "Un condensador solo"
+        },
+        {
+         "key": "d",
+         "text": "Un BJT en corte"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Regulador Zener.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica cómo un puente rectificador con condensador convierte alterna en continua.",
+       "options": null,
+       "answer": null,
+       "explanation": "Los cuatro diodos dirigen ambos semiciclos de la alterna a la carga con la misma polaridad, dando pulsos positivos. El condensador se carga en los picos y se descarga lentamente entre ellos, de modo que el voltaje queda casi constante con un pequeño rizado."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Emprendimiento Tecnológico",
+   "cards": [
+    {
+     "front": "¿Qué distingue a un emprendimiento tecnológico (deep tech) de otros?",
+     "back": "Se basa en un avance científico o de ingeniería difícil de copiar, con ciclos de desarrollo largos y alto riesgo técnico."
+    },
+    {
+     "front": "¿Qué es el modelo de negocio?",
+     "back": "La forma en que la empresa crea, entrega y captura valor: a quién vende, qué ofrece, cómo cobra y con qué costos."
+    },
+    {
+     "front": "¿Qué diferencia hay entre vender hardware y vender servicios?",
+     "back": "El hardware genera ingresos por unidad con costos de fabricación; el servicio (como suscripción) genera ingresos recurrentes."
+    },
+    {
+     "front": "¿Qué es hardware como servicio?",
+     "back": "Cobrar una suscripción por el uso de un equipo y sus datos en vez de venderlo, por ejemplo sensores con plataforma de monitoreo."
+    },
+    {
+     "front": "¿Qué es el costo de bienes vendidos (COGS) en hardware?",
+     "back": "El costo directo de fabricar cada unidad: componentes, ensamblaje y pruebas."
+    },
+    {
+     "front": "¿Qué es el capital de riesgo?",
+     "back": "Inversión en empresas jóvenes con alto potencial de crecimiento, a cambio de participación en la propiedad."
+    },
+    {
+     "front": "¿Qué instrumentos públicos apoyan el emprendimiento tecnológico en Chile?",
+     "back": "Programas de CORFO (como Semilla Inicia y Expande) y de la ANID, además de incubadoras universitarias."
+    },
+    {
+     "front": "¿Qué es la propiedad intelectual en un emprendimiento tecnológico?",
+     "back": "Las patentes, diseños, software y secretos que protegen la ventaja tecnológica de la empresa."
+    },
+    {
+     "front": "¿Qué es el \"time to market\"?",
+     "back": "El tiempo que tarda un producto desde la idea hasta estar a la venta."
+    },
+    {
+     "front": "¿Qué es un acuerdo de socios?",
+     "back": "Un contrato entre los fundadores que regula la propiedad, las decisiones, los aportes y qué pasa si alguien se va."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Emprendimiento Tecnológico",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una empresa instala sensores de riego gratis y cobra una cuota mensual por la plataforma. Su modelo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Venta única de hardware"
+        },
+        {
+         "key": "b",
+         "text": "Hardware como servicio"
+        },
+        {
+         "key": "c",
+         "text": "Franquicia"
+        },
+        {
+         "key": "d",
+         "text": "Licencia de patente"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Hardware como servicio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Si cada equipo cuesta $40.000 en componentes y $10.000 en ensamblaje, su COGS es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "$10.000"
+        },
+        {
+         "key": "b",
+         "text": "$40.000"
+        },
+        {
+         "key": "c",
+         "text": "$50.000"
+        },
+        {
+         "key": "d",
+         "text": "$30.000"
+        }
+       ],
+       "answer": "c",
+       "explanation": "40.000 + 10.000.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un fondo público chileno de apoyo a emprendimientos en etapa temprana es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Semilla Inicia de CORFO"
+        },
+        {
+         "key": "b",
+         "text": "El SII"
+        },
+        {
+         "key": "c",
+         "text": "La CMF"
+        },
+        {
+         "key": "d",
+         "text": "El Banco Central"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Semilla Inicia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Definir qué pasa con la participación de un fundador que abandona el proyecto se regula en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El pitch"
+        },
+        {
+         "key": "b",
+         "text": "El acuerdo de socios"
+        },
+        {
+         "key": "c",
+         "text": "El Business Model Canvas"
+        },
+        {
+         "key": "d",
+         "text": "La patente"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Acuerdo de socios.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué los ingresos recurrentes suelen valorarse más que las ventas únicas.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque son predecibles: la empresa sabe cuánto ingresará cada mes y puede planificar y crecer sobre esa base. Además, cada cliente sigue aportando mientras se mantiene, en vez de tener que conseguir una venta nueva cada vez."
       }
      ]
     }
@@ -13670,6 +18480,191 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Es una variable asociada a la exposición y al resultado, que no está en el camino causal y distorsiona la asociación. Por ejemplo, al estudiar si tomar café causa cáncer pulmonar, el tabaco es confundente: los que toman más café fuman más, y el tabaco causa el cáncer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Estadística Descriptiva e Inferencial",
+   "cards": [
+    {
+     "front": "¿Qué diferencia hay entre estadística descriptiva e inferencial?",
+     "back": "La descriptiva resume los datos observados; la inferencial saca conclusiones sobre la población a partir de una muestra."
+    },
+    {
+     "front": "¿Qué mide la varianza?",
+     "back": "El promedio de los cuadrados de las desviaciones respecto de la media; su raíz es la desviación estándar."
+    },
+    {
+     "front": "¿Qué es un percentil?",
+     "back": "El valor bajo el cual queda un porcentaje dado de los datos; la mediana es el percentil 50."
+    },
+    {
+     "front": "¿Qué es el rango intercuartílico?",
+     "back": "La diferencia entre el tercer y el primer cuartil; mide la dispersión del 50% central."
+    },
+    {
+     "front": "¿Qué es la distribución normal estándar?",
+     "back": "Una normal con media 0 y desviación 1; z = (x − μ)/σ lleva cualquier normal a ella."
+    },
+    {
+     "front": "¿Qué es el error estándar de la media?",
+     "back": "σ/√n: la desviación de la media muestral, que disminuye al aumentar la muestra."
+    },
+    {
+     "front": "¿Cómo se construye un intervalo de confianza del 95% para la media con σ conocida?",
+     "back": "x̄ ± 1,96·σ/√n."
+    },
+    {
+     "front": "¿Qué es la hipótesis nula?",
+     "back": "La afirmación de \"no efecto\" o \"no diferencia\" que se intenta rechazar con los datos."
+    },
+    {
+     "front": "¿Qué son los errores tipo I y tipo II?",
+     "back": "Tipo I: rechazar la hipótesis nula siendo verdadera; tipo II: no rechazarla siendo falsa."
+    },
+    {
+     "front": "¿Cuándo se usa la distribución t de Student?",
+     "back": "Para inferir sobre una media cuando la desviación poblacional es desconocida y la muestra es pequeña."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Estadística Descriptiva e Inferencial",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una resistencia nominal tiene media 100 Ω y desviación 2 Ω. Una de 104 Ω tiene un z de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1"
+        },
+        {
+         "key": "b",
+         "text": "2"
+        },
+        {
+         "key": "c",
+         "text": "4"
+        },
+        {
+         "key": "d",
+         "text": "52"
+        }
+       ],
+       "answer": "b",
+       "explanation": "(104 − 100)/2 = 2.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Si se cuadruplica el tamaño de la muestra, el error estándar de la media:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se reduce a la mitad"
+        },
+        {
+         "key": "b",
+         "text": "Se reduce a la cuarta parte"
+        },
+        {
+         "key": "c",
+         "text": "Se duplica"
+        },
+        {
+         "key": "d",
+         "text": "No cambia"
+        }
+       ],
+       "answer": "a",
+       "explanation": "σ/√(4n) = (σ/√n)/2.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Condenar a un inocente, si la hipótesis nula es \"es inocente\", es un error:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Tipo I"
+        },
+        {
+         "key": "b",
+         "text": "Tipo II"
+        },
+        {
+         "key": "c",
+         "text": "De muestreo"
+        },
+        {
+         "key": "d",
+         "text": "De medición"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Rechazar una nula verdadera.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Con n = 100, media 50 y σ = 10, el intervalo de confianza del 95% para la media es cerca de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "50 ± 1,96"
+        },
+        {
+         "key": "b",
+         "text": "50 ± 19,6"
+        },
+        {
+         "key": "c",
+         "text": "50 ± 0,196"
+        },
+        {
+         "key": "d",
+         "text": "50 ± 10"
+        }
+       ],
+       "answer": "a",
+       "explanation": "1,96 × 10/√100 = 1,96.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué significa, en términos prácticos, un intervalo de confianza del 95%.",
+       "options": null,
+       "answer": null,
+       "explanation": "Que el método usado, si se repitiera con muchas muestras, produciría intervalos que contienen la media verdadera en el 95% de los casos. No significa que haya 95% de probabilidad de que la media esté en este intervalo en particular."
       }
      ]
     }
@@ -14130,6 +19125,561 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Formulación y Evaluación de Proyectos e Ingeniería Económica",
+   "cards": [
+    {
+     "front": "¿Qué etapas tiene la evaluación de un proyecto?",
+     "back": "Idea, perfil, prefactibilidad, factibilidad, y luego decisión de inversión y ejecución."
+    },
+    {
+     "front": "¿Qué estudios componen la formulación de un proyecto?",
+     "back": "Estudio de mercado, técnico, organizacional-legal y financiero."
+    },
+    {
+     "front": "¿Qué es el flujo de caja de un proyecto?",
+     "back": "La proyección de ingresos y egresos efectivos de cada período, incluida la inversión, que sirve de base para calcular el VAN."
+    },
+    {
+     "front": "¿Qué es el VAN?",
+     "back": "El valor actual neto: los flujos futuros descontados a la tasa exigida, menos la inversión inicial."
+    },
+    {
+     "front": "¿Qué es la TIR?",
+     "back": "La tasa de descuento que hace cero el VAN."
+    },
+    {
+     "front": "¿Qué es el interés compuesto?",
+     "back": "Los intereses se suman al capital y generan a su vez intereses: F = P(1 + i)ⁿ."
+    },
+    {
+     "front": "¿Qué es una anualidad?",
+     "back": "Una serie de pagos iguales y periódicos; su valor presente es A·[1 − (1 + i)⁻ⁿ]/i."
+    },
+    {
+     "front": "¿Qué es la depreciación y por qué importa en el flujo?",
+     "back": "La pérdida contable de valor de un activo; no es salida de dinero, pero reduce el impuesto a pagar."
+    },
+    {
+     "front": "¿Qué es el capital de trabajo?",
+     "back": "Los recursos necesarios para operar el proyecto mientras llegan los ingresos, como inventario y cuentas por cobrar."
+    },
+    {
+     "front": "¿Qué es la tasa de descuento de un proyecto?",
+     "back": "La rentabilidad mínima exigida, que refleja el costo del capital y el riesgo del proyecto."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Formulación y Evaluación de Proyectos e Ingeniería Económica",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "$1.000.000 al 10% anual compuesto durante 2 años se convierten en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "$1.100.000"
+        },
+        {
+         "key": "b",
+         "text": "$1.200.000"
+        },
+        {
+         "key": "c",
+         "text": "$1.210.000"
+        },
+        {
+         "key": "d",
+         "text": "$1.000.000"
+        }
+       ],
+       "answer": "c",
+       "explanation": "1.000.000 × 1,1² = 1.210.000.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un proyecto con VAN de −$500.000 a la tasa exigida:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se acepta"
+        },
+        {
+         "key": "b",
+         "text": "Se rechaza"
+        },
+        {
+         "key": "c",
+         "text": "Tiene TIR mayor que la tasa"
+        },
+        {
+         "key": "d",
+         "text": "No se puede evaluar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Destruye valor.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La depreciación afecta el flujo de caja porque:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Es una salida de dinero"
+        },
+        {
+         "key": "b",
+         "text": "Reduce el impuesto a pagar"
+        },
+        {
+         "key": "c",
+         "text": "Aumenta las ventas"
+        },
+        {
+         "key": "d",
+         "text": "No lo afecta"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Escudo tributario.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El estudio que determina el tamaño, la localización y la tecnología de un proyecto es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "De mercado"
+        },
+        {
+         "key": "b",
+         "text": "Técnico"
+        },
+        {
+         "key": "c",
+         "text": "Financiero"
+        },
+        {
+         "key": "d",
+         "text": "Legal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Estudio técnico.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué dos proyectos con la misma TIR pueden no ser igual de convenientes.",
+       "options": null,
+       "answer": null,
+       "explanation": "La TIR es un porcentaje y no dice cuánto valor crea cada proyecto. Uno con mayor inversión puede tener la misma TIR y un VAN mucho mayor. Además, difieren en plazo, riesgo y cómo se distribuyen los flujos en el tiempo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Fundamentos Teológicos",
+   "cards": [
+    {
+     "front": "¿Qué es la teología?",
+     "back": "La reflexión racional y sistemática sobre Dios y la fe, a partir de la revelación."
+    },
+    {
+     "front": "¿Qué es la revelación en la tradición católica?",
+     "back": "La manifestación de Dios a la humanidad, transmitida en la Sagrada Escritura y la Tradición, interpretadas por el Magisterio."
+    },
+    {
+     "front": "¿Qué partes tiene la Biblia?",
+     "back": "El Antiguo Testamento, con la historia de Israel, y el Nuevo Testamento, centrado en Jesucristo y la Iglesia primitiva."
+    },
+    {
+     "front": "¿Qué son los Evangelios?",
+     "back": "Los cuatro libros (Mateo, Marcos, Lucas y Juan) que narran la vida, enseñanza, muerte y resurrección de Jesús."
+    },
+    {
+     "front": "¿Qué relación plantea la Iglesia entre fe y razón?",
+     "back": "Que no se oponen: la encíclica Fides et Ratio (1998) las presenta como \"dos alas\" para conocer la verdad."
+    },
+    {
+     "front": "¿Qué es la dignidad de la persona humana en la doctrina social de la Iglesia?",
+     "back": "El valor de todo ser humano por ser creado a imagen de Dios, base de sus derechos."
+    },
+    {
+     "front": "¿Qué es el bien común?",
+     "back": "El conjunto de condiciones sociales que permiten a las personas y los grupos alcanzar su desarrollo pleno."
+    },
+    {
+     "front": "¿Qué es el principio de subsidiariedad?",
+     "back": "Que las instancias mayores no deben asumir lo que las menores pueden hacer, pero sí apoyarlas cuando no pueden."
+    },
+    {
+     "front": "¿Qué propone la encíclica Laudato si' (2015)?",
+     "back": "Una ecología integral: el cuidado de la \"casa común\" une la protección del ambiente con la justicia hacia los pobres."
+    },
+    {
+     "front": "¿Qué es la Doctrina Social de la Iglesia?",
+     "back": "La enseñanza de la Iglesia sobre la vida social, la economía y la política, iniciada con Rerum Novarum (1891)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Fundamentos Teológicos",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La encíclica que describe la fe y la razón como \"dos alas\" es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Rerum Novarum"
+        },
+        {
+         "key": "b",
+         "text": "Fides et Ratio"
+        },
+        {
+         "key": "c",
+         "text": "Laudato si'"
+        },
+        {
+         "key": "d",
+         "text": "Populorum Progressio"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Juan Pablo II, 1998.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La Doctrina Social de la Iglesia comenzó formalmente con:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Laudato si' (2015)"
+        },
+        {
+         "key": "b",
+         "text": "Rerum Novarum (1891)"
+        },
+        {
+         "key": "c",
+         "text": "El Concilio de Trento"
+        },
+        {
+         "key": "d",
+         "text": "Fides et Ratio"
+        }
+       ],
+       "answer": "b",
+       "explanation": "León XIII, 1891.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El principio según el cual el Estado no debe asumir lo que una familia o comunidad puede hacer por sí misma es el de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Solidaridad"
+        },
+        {
+         "key": "b",
+         "text": "Subsidiariedad"
+        },
+        {
+         "key": "c",
+         "text": "Bien común"
+        },
+        {
+         "key": "d",
+         "text": "Destino universal de los bienes"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Subsidiariedad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Los cuatro Evangelios forman parte del:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Antiguo Testamento"
+        },
+        {
+         "key": "b",
+         "text": "Nuevo Testamento"
+        },
+        {
+         "key": "c",
+         "text": "Magisterio"
+        },
+        {
+         "key": "d",
+         "text": "Catecismo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Nuevo Testamento.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué propone la ecología integral de Laudato si' y cómo se relaciona con la ingeniería.",
+       "options": null,
+       "answer": null,
+       "explanation": "Propone que los problemas ambientales y sociales están unidos: cuidar el planeta exige también justicia con los más pobres, que sufren más la degradación. Para un ingeniero implica diseñar tecnologías que reduzcan el daño ambiental, como las energías renovables, y que consideren a las comunidades afectadas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Fundamentos de Computación de Alto Desempeño",
+   "cards": [
+    {
+     "front": "¿Qué es la computación de alto desempeño (HPC)?",
+     "back": "El uso de muchos procesadores trabajando en paralelo para resolver problemas grandes más rápido de lo que podría un solo computador."
+    },
+    {
+     "front": "¿Qué diferencia hay entre concurrencia y paralelismo?",
+     "back": "La concurrencia es manejar varias tareas que avanzan intercaladas; el paralelismo es ejecutarlas literalmente al mismo tiempo en distintos núcleos."
+    },
+    {
+     "front": "¿Qué dice la ley de Amdahl?",
+     "back": "Que la aceleración máxima está limitada por la fracción secuencial del programa: S = 1/((1 − p) + p/n)."
+    },
+    {
+     "front": "¿Qué es el speedup?",
+     "back": "El tiempo de ejecución secuencial dividido por el tiempo en paralelo."
+    },
+    {
+     "front": "¿Qué es la eficiencia paralela?",
+     "back": "El speedup dividido por el número de procesadores."
+    },
+    {
+     "front": "¿Qué diferencia hay entre memoria compartida y distribuida?",
+     "back": "En la compartida todos los núcleos acceden a la misma memoria (OpenMP); en la distribuida cada nodo tiene la suya y se comunican por mensajes (MPI)."
+    },
+    {
+     "front": "¿Qué es una condición de carrera?",
+     "back": "Un error que ocurre cuando varios hilos acceden a un mismo dato y al menos uno lo modifica sin sincronización."
+    },
+    {
+     "front": "¿Por qué las GPU sirven para cómputo paralelo?",
+     "back": "Porque tienen miles de núcleos simples que aplican la misma operación a muchos datos a la vez (modelo SIMD), ideal para matrices."
+    },
+    {
+     "front": "¿Qué es la localidad de memoria?",
+     "back": "La tendencia a acceder a datos cercanos o recién usados; aprovecharla hace que la caché sea efectiva y el programa más rápido."
+    },
+    {
+     "front": "¿Qué es la taxonomía de Flynn?",
+     "back": "Una clasificación de arquitecturas según flujos de instrucciones y datos: SISD, SIMD, MISD y MIMD."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Fundamentos de Computación de Alto Desempeño",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Si el 90% de un programa es paralelizable, el speedup máximo con infinitos procesadores es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "9"
+        },
+        {
+         "key": "b",
+         "text": "10"
+        },
+        {
+         "key": "c",
+         "text": "90"
+        },
+        {
+         "key": "d",
+         "text": "Infinito"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1/(1 − 0,9) = 10.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un programa tarda 100 s en un núcleo y 25 s en 8. Su eficiencia es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "25%"
+        },
+        {
+         "key": "b",
+         "text": "50%"
+        },
+        {
+         "key": "c",
+         "text": "75%"
+        },
+        {
+         "key": "d",
+         "text": "400%"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Speedup 4, dividido por 8.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "MPI se usa principalmente en sistemas de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Memoria compartida"
+        },
+        {
+         "key": "b",
+         "text": "Memoria distribuida"
+        },
+        {
+         "key": "c",
+         "text": "Un solo núcleo"
+        },
+        {
+         "key": "d",
+         "text": "Discos SSD"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Paso de mensajes entre nodos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Dos hilos que incrementan la misma variable sin sincronizar pueden producir:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una condición de carrera"
+        },
+        {
+         "key": "b",
+         "text": "Mejor localidad"
+        },
+        {
+         "key": "c",
+         "text": "Mayor speedup"
+        },
+        {
+         "key": "d",
+         "text": "Un deadlock siempre"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Condición de carrera.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué recorrer una matriz por filas es más rápido que por columnas en C.",
+       "options": null,
+       "answer": null,
+       "explanation": "En C las matrices se guardan por filas, así que recorrer por filas lee posiciones contiguas que ya están en la caché. Por columnas salta en memoria y provoca muchas fallas de caché."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Fundamentos de Derecho Privado",
    "cards": [
     {
@@ -14351,6 +19901,376 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Los absolutamente incapaces (dementes, impúberes, sordos o sordomudos que no pueden darse a entender claramente) no pueden actuar por sí mismos: sus actos tienen nulidad absoluta y no producen ni obligaciones naturales. Los relativamente incapaces (menores adultos y disipadores interdictos) pueden actuar autorizados o representados; si actúan sin cumplir esas formalidades, el acto tiene nulidad relativa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Fundamentos de Inteligencia Artificial",
+   "cards": [
+    {
+     "front": "¿Qué es un agente inteligente?",
+     "back": "Un sistema que percibe su entorno mediante sensores y actúa sobre él para lograr objetivos."
+    },
+    {
+     "front": "¿Qué es la prueba de Turing?",
+     "back": "Una prueba propuesta por Alan Turing en 1950: una máquina la pasa si un evaluador no puede distinguirla de un humano en una conversación escrita."
+    },
+    {
+     "front": "¿Qué diferencia hay entre búsqueda no informada e informada?",
+     "back": "La no informada (BFS, DFS) no usa conocimiento del problema; la informada usa una heurística que estima la distancia a la meta."
+    },
+    {
+     "front": "¿Qué es el algoritmo A*?",
+     "back": "Una búsqueda que expande el nodo con menor f(n) = g(n) + h(n): costo recorrido más costo estimado a la meta."
+    },
+    {
+     "front": "¿Cuándo es admisible una heurística?",
+     "back": "Cuando nunca sobreestima el costo real hasta la meta; así A* encuentra la solución óptima."
+    },
+    {
+     "front": "¿Qué es minimax?",
+     "back": "Un algoritmo para juegos de dos jugadores que elige la jugada que maximiza la ganancia suponiendo que el rival minimiza."
+    },
+    {
+     "front": "¿Qué hace la poda alfa-beta?",
+     "back": "Descarta ramas de minimax que no pueden cambiar la decisión, sin alterar el resultado."
+    },
+    {
+     "front": "¿Qué es un problema de satisfacción de restricciones?",
+     "back": "Asignar valores a variables respetando restricciones, como un sudoku o un horario."
+    },
+    {
+     "front": "¿Qué es una red bayesiana?",
+     "back": "Un grafo que representa variables y sus dependencias probabilísticas, útil para razonar con incertidumbre."
+    },
+    {
+     "front": "¿Qué diferencia hay entre IA simbólica y aprendizaje automático?",
+     "back": "La simbólica usa reglas y lógica escritas por humanos; el aprendizaje automático extrae patrones a partir de datos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Fundamentos de Inteligencia Artificial",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En A*, f(n) = g(n) + h(n), donde h(n) es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El costo ya recorrido"
+        },
+        {
+         "key": "b",
+         "text": "La estimación del costo hasta la meta"
+        },
+        {
+         "key": "c",
+         "text": "La profundidad del nodo"
+        },
+        {
+         "key": "d",
+         "text": "El número de hijos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Heurística hacia la meta.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En un mapa, la distancia en línea recta hasta el destino es una heurística:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Admisible"
+        },
+        {
+         "key": "b",
+         "text": "No admisible"
+        },
+        {
+         "key": "c",
+         "text": "Aleatoria"
+        },
+        {
+         "key": "d",
+         "text": "Inútil"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ningún camino real es más corto que la línea recta.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para jugar al gato (tres en raya) de forma óptima se puede usar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "k-means"
+        },
+        {
+         "key": "b",
+         "text": "Minimax"
+        },
+        {
+         "key": "c",
+         "text": "Regresión lineal"
+        },
+        {
+         "key": "d",
+         "text": "DNS"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Minimax recorre el árbol del juego.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Resolver un sudoku es un ejemplo de problema de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Satisfacción de restricciones"
+        },
+        {
+         "key": "b",
+         "text": "Clustering"
+        },
+        {
+         "key": "c",
+         "text": "Regresión"
+        },
+        {
+         "key": "d",
+         "text": "Visión artificial"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Satisfacción de restricciones.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué una heurística que sobreestima puede hacer que A* entregue una ruta que no es la más corta.",
+       "options": null,
+       "answer": null,
+       "explanation": "Si h exagera el costo de un camino que en verdad es bueno, A* lo deja de lado y puede llegar a la meta antes por otro camino más caro, sin volver a revisar el descartado."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Fundamentos de Telecomunicaciones",
+   "cards": [
+    {
+     "front": "¿Qué elementos tiene un sistema de comunicación?",
+     "back": "Fuente, transmisor, canal, receptor y destino; el canal agrega ruido y atenuación."
+    },
+    {
+     "front": "¿Qué es la modulación?",
+     "back": "Modificar una portadora (amplitud, frecuencia o fase) según la señal de información para transmitirla."
+    },
+    {
+     "front": "¿Qué diferencia hay entre AM y FM?",
+     "back": "En AM varía la amplitud de la portadora; en FM, su frecuencia. La FM es más resistente al ruido."
+    },
+    {
+     "front": "¿Qué es el ancho de banda de un canal?",
+     "back": "El rango de frecuencias que puede transmitir; limita la velocidad de datos."
+    },
+    {
+     "front": "¿Qué dice el teorema de Shannon-Hartley?",
+     "back": "La capacidad máxima de un canal es C = B·log₂(1 + S/N)."
+    },
+    {
+     "front": "¿Qué es la relación señal a ruido (SNR)?",
+     "back": "La razón entre la potencia de la señal y la del ruido, normalmente en decibeles."
+    },
+    {
+     "front": "¿Cómo se convierte una razón de potencias a decibeles?",
+     "back": "dB = 10·log₁₀(P₂/P₁); duplicar la potencia son unos 3 dB."
+    },
+    {
+     "front": "¿Qué es la modulación QAM?",
+     "back": "Una modulación digital que varía amplitud y fase a la vez; 16-QAM transmite 4 bits por símbolo."
+    },
+    {
+     "front": "¿Qué es la multiplexación?",
+     "back": "Compartir un canal entre varias señales, por tiempo (TDM), frecuencia (FDM) o código (CDMA)."
+    },
+    {
+     "front": "¿Qué es la atenuación en espacio libre?",
+     "back": "La pérdida de potencia de una onda de radio con la distancia, que crece con el cuadrado de la distancia y de la frecuencia."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Fundamentos de Telecomunicaciones",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una señal de 1 W que se amplifica a 100 W gana:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 dB"
+        },
+        {
+         "key": "b",
+         "text": "20 dB"
+        },
+        {
+         "key": "c",
+         "text": "100 dB"
+        },
+        {
+         "key": "d",
+         "text": "2 dB"
+        }
+       ],
+       "answer": "b",
+       "explanation": "10·log(100) = 20 dB.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un canal de 1 MHz con S/N = 15 tiene capacidad máxima de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 Mbps"
+        },
+        {
+         "key": "b",
+         "text": "4 Mbps"
+        },
+        {
+         "key": "c",
+         "text": "15 Mbps"
+        },
+        {
+         "key": "d",
+         "text": "16 Mbps"
+        }
+       ],
+       "answer": "b",
+       "explanation": "10⁶ × log₂(16) = 4 Mbps.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "64-QAM transmite por símbolo:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4 bits"
+        },
+        {
+         "key": "b",
+         "text": "6 bits"
+        },
+        {
+         "key": "c",
+         "text": "8 bits"
+        },
+        {
+         "key": "d",
+         "text": "64 bits"
+        }
+       ],
+       "answer": "b",
+       "explanation": "2⁶ = 64.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La radio FM es más resistente al ruido que la AM porque:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Usa menos potencia"
+        },
+        {
+         "key": "b",
+         "text": "La información está en la frecuencia, no en la amplitud"
+        },
+        {
+         "key": "c",
+         "text": "Usa cables"
+        },
+        {
+         "key": "d",
+         "text": "Tiene menor ancho de banda"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El ruido afecta sobre todo la amplitud.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué duplicar la distancia a una antena reduce la potencia recibida en unos 6 dB.",
+       "options": null,
+       "answer": null,
+       "explanation": "En espacio libre la potencia cae con el cuadrado de la distancia. Al duplicarla, la potencia queda en 1/4, y 10·log(1/4) ≈ −6 dB."
       }
      ]
     }
@@ -15345,6 +21265,376 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Física Experimental",
+   "cards": [
+    {
+     "front": "¿Qué es la incertidumbre de una medición?",
+     "back": "El rango dentro del cual se espera que esté el valor verdadero; toda medición se informa como valor ± incertidumbre."
+    },
+    {
+     "front": "¿Qué diferencia hay entre error sistemático y aleatorio?",
+     "back": "El sistemático desplaza siempre en el mismo sentido (instrumento mal calibrado); el aleatorio varía al azar entre mediciones y se reduce promediando."
+    },
+    {
+     "front": "¿Qué diferencia hay entre exactitud y precisión?",
+     "back": "La exactitud es cercanía al valor verdadero; la precisión es cuán parecidas son entre sí las mediciones repetidas."
+    },
+    {
+     "front": "¿Cuál es la incertidumbre de lectura de un instrumento analógico?",
+     "back": "Por convención, la mitad de su menor división."
+    },
+    {
+     "front": "¿Cómo se calcula el promedio de N mediciones y su error?",
+     "back": "El promedio es la suma dividida por N; su incertidumbre es la desviación estándar dividida por √N."
+    },
+    {
+     "front": "¿Cómo se propaga la incertidumbre en una suma?",
+     "back": "En forma aproximada, las incertidumbres absolutas se suman (o, si son independientes, se suman en cuadratura)."
+    },
+    {
+     "front": "¿Cómo se propaga la incertidumbre en un producto o cociente?",
+     "back": "Se suman las incertidumbres relativas (o en cuadratura si son independientes)."
+    },
+    {
+     "front": "¿Qué es el error porcentual?",
+     "back": "|valor medido − valor aceptado| / valor aceptado × 100%."
+    },
+    {
+     "front": "¿Para qué sirve linealizar un gráfico?",
+     "back": "Para transformar una relación no lineal en una recta (por ejemplo, graficar y contra x²) y obtener parámetros de su pendiente."
+    },
+    {
+     "front": "¿Qué es el método de mínimos cuadrados?",
+     "back": "El ajuste de la recta que minimiza la suma de los cuadrados de las diferencias entre los datos y la recta."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Física Experimental",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una regla graduada en milímetros tiene una incertidumbre de lectura de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 mm"
+        },
+        {
+         "key": "b",
+         "text": "0,5 mm"
+        },
+        {
+         "key": "c",
+         "text": "0,1 mm"
+        },
+        {
+         "key": "d",
+         "text": "5 mm"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La mitad de la menor división (1 mm).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una balanza que siempre marca 2 g de más produce un error:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Aleatorio"
+        },
+        {
+         "key": "b",
+         "text": "Sistemático"
+        },
+        {
+         "key": "c",
+         "text": "De redondeo"
+        },
+        {
+         "key": "d",
+         "text": "Porcentual nulo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Desplaza siempre en el mismo sentido.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Se mide g = 9,6 m/s² y el valor aceptado es 9,8 m/s². El error porcentual es aproximadamente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,2%"
+        },
+        {
+         "key": "b",
+         "text": "2%"
+        },
+        {
+         "key": "c",
+         "text": "4%"
+        },
+        {
+         "key": "d",
+         "text": "20%"
+        }
+       ],
+       "answer": "b",
+       "explanation": "0,2/9,8 × 100 ≈ 2%.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para obtener g de un péndulo con T = 2π√(L/g), conviene graficar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "T contra L"
+        },
+        {
+         "key": "b",
+         "text": "T² contra L"
+        },
+        {
+         "key": "c",
+         "text": "T contra √g"
+        },
+        {
+         "key": "d",
+         "text": "L contra g"
+        }
+       ],
+       "answer": "b",
+       "explanation": "T² = (4π²/g)·L es una recta de pendiente 4π²/g.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica la diferencia entre exactitud y precisión con un ejemplo de tiro al blanco.",
+       "options": null,
+       "answer": null,
+       "explanation": "Tiros agrupados lejos del centro son precisos pero no exactos; tiros dispersos alrededor del centro son exactos en promedio pero poco precisos; tiros agrupados en el centro son exactos y precisos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Física General",
+   "cards": [
+    {
+     "front": "¿Cuáles son las unidades base del SI para longitud, masa y tiempo?",
+     "back": "Metro (m), kilogramo (kg) y segundo (s)."
+    },
+    {
+     "front": "¿Qué diferencia hay entre una magnitud escalar y una vectorial?",
+     "back": "La escalar tiene solo magnitud (masa, temperatura); la vectorial tiene magnitud, dirección y sentido (velocidad, fuerza)."
+    },
+    {
+     "front": "¿Qué es la velocidad media?",
+     "back": "El desplazamiento dividido por el tiempo empleado: v = Δx/Δt."
+    },
+    {
+     "front": "¿Qué ecuación da la posición en un movimiento con aceleración constante?",
+     "back": "x = x₀ + v₀t + ½at²."
+    },
+    {
+     "front": "¿Qué relaciona v² = v₀² + 2aΔx?",
+     "back": "Velocidad, aceleración y desplazamiento en un movimiento con aceleración constante, sin usar el tiempo."
+    },
+    {
+     "front": "¿Cuánto vale la aceleración de gravedad cerca de la superficie terrestre?",
+     "back": "Aproximadamente 9,8 m/s², dirigida hacia el centro de la Tierra."
+    },
+    {
+     "front": "¿Qué dice la primera ley de Newton?",
+     "back": "Un cuerpo permanece en reposo o en movimiento rectilíneo uniforme si la fuerza neta sobre él es cero (inercia)."
+    },
+    {
+     "front": "¿Qué dice la segunda ley de Newton?",
+     "back": "La fuerza neta sobre un cuerpo es igual a su masa por su aceleración: F = ma."
+    },
+    {
+     "front": "¿Qué dice la tercera ley de Newton?",
+     "back": "Si un cuerpo ejerce una fuerza sobre otro, este ejerce sobre el primero una fuerza igual y opuesta."
+    },
+    {
+     "front": "¿Qué es un proyectil y cómo se analiza su movimiento?",
+     "back": "Un cuerpo lanzado que solo sufre la gravedad; se separa en un movimiento horizontal uniforme y uno vertical uniformemente acelerado."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Física General",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un auto parte del reposo y acelera a 2 m/s² durante 5 s. Su velocidad final es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "5 m/s"
+        },
+        {
+         "key": "b",
+         "text": "10 m/s"
+        },
+        {
+         "key": "c",
+         "text": "20 m/s"
+        },
+        {
+         "key": "d",
+         "text": "25 m/s"
+        }
+       ],
+       "answer": "b",
+       "explanation": "v = at = 2 × 5 = 10 m/s.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El mismo auto, en esos 5 s, recorre:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 m"
+        },
+        {
+         "key": "b",
+         "text": "20 m"
+        },
+        {
+         "key": "c",
+         "text": "25 m"
+        },
+        {
+         "key": "d",
+         "text": "50 m"
+        }
+       ],
+       "answer": "c",
+       "explanation": "x = ½at² = ½ × 2 × 25 = 25 m.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Se aplica una fuerza neta de 12 N a una masa de 4 kg. Su aceleración es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3 m/s²"
+        },
+        {
+         "key": "b",
+         "text": "8 m/s²"
+        },
+        {
+         "key": "c",
+         "text": "16 m/s²"
+        },
+        {
+         "key": "d",
+         "text": "48 m/s²"
+        }
+       ],
+       "answer": "a",
+       "explanation": "a = F/m = 12/4 = 3 m/s².",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una piedra se deja caer desde el reposo. Tras 2 s su rapidez es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "5 m/s"
+        },
+        {
+         "key": "b",
+         "text": "10 m/s"
+        },
+        {
+         "key": "c",
+         "text": "20 m/s"
+        },
+        {
+         "key": "d",
+         "text": "40 m/s"
+        }
+       ],
+       "answer": "c",
+       "explanation": "v = gt = 10 × 2 = 20 m/s.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica con la tercera ley de Newton por qué un cohete puede acelerar en el vacío.",
+       "options": null,
+       "answer": null,
+       "explanation": "El cohete expulsa gases hacia atrás con gran fuerza; por la tercera ley, los gases empujan al cohete con una fuerza igual y opuesta hacia adelante. No necesita aire contra el cual empujar."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Genética y Biología Molecular Humana",
    "cards": [
     {
@@ -15608,6 +21898,191 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Gestión de la Transformación Digital",
+   "cards": [
+    {
+     "front": "¿Qué es la transformación digital?",
+     "back": "El cambio de los procesos, productos, modelos de negocio y cultura de una organización usando tecnologías digitales, no solo la compra de tecnología."
+    },
+    {
+     "front": "¿Qué diferencia hay entre digitización, digitalización y transformación digital?",
+     "back": "Digitizar es pasar información de papel a formato digital; digitalizar es automatizar procesos con tecnología; transformar es cambiar el modelo de negocio."
+    },
+    {
+     "front": "¿Qué es la madurez digital?",
+     "back": "El grado en que una organización integra lo digital en su estrategia, procesos, personas y cultura."
+    },
+    {
+     "front": "¿Por qué fracasan muchas transformaciones digitales?",
+     "back": "Sobre todo por resistencia al cambio, falta de liderazgo y de una estrategia clara, más que por problemas técnicos."
+    },
+    {
+     "front": "¿Qué es la gestión del cambio?",
+     "back": "El proceso de preparar, acompañar y apoyar a las personas para que adopten nuevas formas de trabajar."
+    },
+    {
+     "front": "¿Qué es el modelo de Kotter?",
+     "back": "Ocho pasos para liderar el cambio: urgencia, coalición, visión, comunicación, empoderamiento, victorias tempranas, consolidar y anclar en la cultura."
+    },
+    {
+     "front": "¿Qué es una arquitectura empresarial?",
+     "back": "La descripción integrada de negocio, datos, aplicaciones y tecnología de una organización, para alinear TI con la estrategia."
+    },
+    {
+     "front": "¿Qué es un KPI?",
+     "back": "Un indicador clave de desempeño que mide el avance hacia un objetivo, como el tiempo de atención o la tasa de adopción."
+    },
+    {
+     "front": "¿Qué es la experiencia del cliente (CX) en lo digital?",
+     "back": "La percepción completa del cliente en todos sus puntos de contacto con la empresa; suele ser el motor de la transformación."
+    },
+    {
+     "front": "¿Qué es la deuda técnica en un proceso de transformación?",
+     "back": "El costo futuro de mantener sistemas antiguos o soluciones rápidas que frenan los cambios."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Gestión de la Transformación Digital",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Escanear las fichas en papel para guardarlas como PDF es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Digitización"
+        },
+        {
+         "key": "b",
+         "text": "Transformación digital"
+        },
+        {
+         "key": "c",
+         "text": "Arquitectura empresarial"
+        },
+        {
+         "key": "d",
+         "text": "Gestión del cambio"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Solo cambia el formato.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La causa más frecuente del fracaso de una transformación digital es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Falta de servidores"
+        },
+        {
+         "key": "b",
+         "text": "Resistencia al cambio y falta de liderazgo"
+        },
+        {
+         "key": "c",
+         "text": "Lenguaje de programación equivocado"
+        },
+        {
+         "key": "d",
+         "text": "Exceso de datos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El factor humano y la estrategia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El primer paso del modelo de Kotter es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Crear sentido de urgencia"
+        },
+        {
+         "key": "b",
+         "text": "Consolidar mejoras"
+        },
+        {
+         "key": "c",
+         "text": "Contratar consultores"
+        },
+        {
+         "key": "d",
+         "text": "Comprar software"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Crear urgencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "\"Porcentaje de trámites hechos en línea\" es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Arquitectura"
+        },
+        {
+         "key": "b",
+         "text": "KPI"
+        },
+        {
+         "key": "c",
+         "text": "Deuda técnica"
+        },
+        {
+         "key": "d",
+         "text": "Prototipo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Mide avance hacia un objetivo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica la diferencia entre digitalizar un proceso y transformar el negocio, con un ejemplo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Digitalizar es hacer el mismo proceso con tecnología, como pedir hora médica por formulario web en vez de teléfono. Transformar es cambiar cómo se crea valor, como un servicio de telemedicina que atiende pacientes en todo el país sin que vayan al centro."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Gestión en Salud",
    "cards": [
     {
@@ -15829,6 +22304,191 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Cada barrera de seguridad tiene fallas (agujeros) y el error llega al paciente solo si se alinean. Por ejemplo, un médico prescribe una dosis diez veces mayor, el químico farmacéutico no revisa la receta, la enfermera no verifica la dosis y el paciente no pregunta: el error pasa todas las barreras."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Gestión y Estrategia Empresarial",
+   "cards": [
+    {
+     "front": "¿Qué es la estrategia empresarial?",
+     "back": "El conjunto de decisiones sobre dónde y cómo competirá una empresa para lograr sus objetivos de largo plazo."
+    },
+    {
+     "front": "¿Qué diferencia hay entre misión y visión?",
+     "back": "La misión dice qué hace la empresa y para quién; la visión, qué quiere llegar a ser en el futuro."
+    },
+    {
+     "front": "¿Qué es un análisis FODA?",
+     "back": "La evaluación de fortalezas y debilidades internas, y de oportunidades y amenazas externas."
+    },
+    {
+     "front": "¿Qué son las cinco fuerzas de Porter?",
+     "back": "Rivalidad entre competidores, amenaza de nuevos entrantes, amenaza de sustitutos, poder de los proveedores y poder de los clientes."
+    },
+    {
+     "front": "¿Cuáles son las estrategias genéricas de Porter?",
+     "back": "Liderazgo en costos, diferenciación y enfoque en un segmento."
+    },
+    {
+     "front": "¿Qué es una ventaja competitiva?",
+     "back": "Una característica que permite a la empresa desempeñarse mejor que sus competidores de forma sostenida."
+    },
+    {
+     "front": "¿Qué es la cadena de valor?",
+     "back": "Las actividades primarias y de apoyo con que una empresa crea valor para el cliente."
+    },
+    {
+     "front": "¿Qué es un análisis PESTEL?",
+     "back": "El examen de los factores políticos, económicos, sociales, tecnológicos, ecológicos y legales del entorno."
+    },
+    {
+     "front": "¿Qué son los objetivos SMART?",
+     "back": "Objetivos específicos, medibles, alcanzables, relevantes y con plazo definido."
+    },
+    {
+     "front": "¿Qué es el Balanced Scorecard?",
+     "back": "Un sistema de gestión que mide el desempeño en cuatro perspectivas: financiera, clientes, procesos internos y aprendizaje."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Gestión y Estrategia Empresarial",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una nueva regulación que obliga a usar componentes certificados es, para una empresa, un factor:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Interno"
+        },
+        {
+         "key": "b",
+         "text": "Externo"
+        },
+        {
+         "key": "c",
+         "text": "Financiero propio"
+        },
+        {
+         "key": "d",
+         "text": "De la cadena de valor"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Viene del entorno.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Vender lo mismo que la competencia pero al menor precio del mercado es la estrategia de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Diferenciación"
+        },
+        {
+         "key": "b",
+         "text": "Liderazgo en costos"
+        },
+        {
+         "key": "c",
+         "text": "Enfoque"
+        },
+        {
+         "key": "d",
+         "text": "Integración"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Liderazgo en costos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "\"Aumentar las ventas en 15% durante 2027\" es un objetivo:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Vago"
+        },
+        {
+         "key": "b",
+         "text": "SMART"
+        },
+        {
+         "key": "c",
+         "text": "De visión"
+        },
+        {
+         "key": "d",
+         "text": "Sin plazo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Específico, medible y con plazo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La facilidad con que aparecen nuevos competidores en un mercado es una de las:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cinco fuerzas de Porter"
+        },
+        {
+         "key": "b",
+         "text": "Perspectivas del Balanced Scorecard"
+        },
+        {
+         "key": "c",
+         "text": "Estrategias genéricas"
+        },
+        {
+         "key": "d",
+         "text": "Actividades de apoyo"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Amenaza de nuevos entrantes.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Haz un FODA breve, con un elemento de cada tipo, para una empresa chilena que instala paneles solares.",
+       "options": null,
+       "answer": null,
+       "explanation": "Por ejemplo: fortaleza, técnicos certificados; debilidad, poco capital de trabajo; oportunidad, alta radiación solar en el norte y metas de descarbonización; amenaza, competidores importadores con precios bajos."
       }
      ]
     }
@@ -16080,6 +22740,191 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Citar es copiar las palabras exactas del autor entre comillas; parafrasear es expresar su idea con palabras propias. En ambos casos hay que indicar la fuente, porque la idea no es nuestra."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Herramientas de Aprendizaje Automático",
+   "cards": [
+    {
+     "front": "¿Qué es scikit-learn?",
+     "back": "Una biblioteca de Python con modelos clásicos de aprendizaje automático y herramientas de preprocesamiento y evaluación."
+    },
+    {
+     "front": "¿Qué hacen fit y predict en scikit-learn?",
+     "back": "fit entrena el modelo con datos; predict genera predicciones para datos nuevos."
+    },
+    {
+     "front": "¿Para qué sirve train_test_split?",
+     "back": "Para separar los datos en entrenamiento y prueba al azar."
+    },
+    {
+     "front": "¿Qué son TensorFlow y PyTorch?",
+     "back": "Frameworks para construir y entrenar redes neuronales, con cálculo automático de gradientes y uso de GPU."
+    },
+    {
+     "front": "¿Qué es una época de entrenamiento?",
+     "back": "Una pasada completa por todos los datos de entrenamiento."
+    },
+    {
+     "front": "¿Qué es el tamaño de lote (batch size)?",
+     "back": "El número de ejemplos que se procesan antes de actualizar los pesos."
+    },
+    {
+     "front": "¿Qué es la tasa de aprendizaje?",
+     "back": "El tamaño del paso con que se actualizan los pesos; si es muy alta diverge y si es muy baja aprende lento."
+    },
+    {
+     "front": "¿Qué es una matriz de confusión?",
+     "back": "Una tabla que cruza las clases reales con las predichas y muestra verdaderos y falsos positivos y negativos."
+    },
+    {
+     "front": "¿Qué es TinyML?",
+     "back": "Ejecutar modelos de aprendizaje automático en microcontroladores de bajo consumo, por ejemplo con TensorFlow Lite."
+    },
+    {
+     "front": "¿Qué es un pipeline en scikit-learn?",
+     "back": "Una cadena de preprocesamiento y modelo que se entrena y aplica como un solo objeto, evitando fugas de datos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Herramientas de Aprendizaje Automático",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En scikit-learn, el método que entrena un modelo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "predict"
+        },
+        {
+         "key": "b",
+         "text": "fit"
+        },
+        {
+         "key": "c",
+         "text": "score"
+        },
+        {
+         "key": "d",
+         "text": "transform"
+        }
+       ],
+       "answer": "b",
+       "explanation": "fit.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Con 10.000 ejemplos y batch size 100, una época tiene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 actualizaciones"
+        },
+        {
+         "key": "b",
+         "text": "100 actualizaciones"
+        },
+        {
+         "key": "c",
+         "text": "1.000 actualizaciones"
+        },
+        {
+         "key": "d",
+         "text": "10.000 actualizaciones"
+        }
+       ],
+       "answer": "b",
+       "explanation": "10.000/100.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si la pérdida de entrenamiento sube y oscila sin control, conviene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Aumentar la tasa de aprendizaje"
+        },
+        {
+         "key": "b",
+         "text": "Reducir la tasa de aprendizaje"
+        },
+        {
+         "key": "c",
+         "text": "Quitar el conjunto de prueba"
+        },
+        {
+         "key": "d",
+         "text": "Usar más épocas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Pasos muy grandes hacen diverger.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Ejecutar un modelo de detección de palabras en un microcontrolador es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Big data"
+        },
+        {
+         "key": "b",
+         "text": "TinyML"
+        },
+        {
+         "key": "c",
+         "text": "Data warehouse"
+        },
+        {
+         "key": "d",
+         "text": "Computación cuántica"
+        }
+       ],
+       "answer": "b",
+       "explanation": "TinyML.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué el escalado de variables debe ajustarse solo con los datos de entrenamiento.",
+       "options": null,
+       "answer": null,
+       "explanation": "Si se calculan la media y la desviación con todos los datos, información del conjunto de prueba se filtra al entrenamiento y la evaluación resulta optimista. Se ajusta con entrenamiento y se aplica la misma transformación a prueba, por ejemplo dentro de un pipeline."
       }
      ]
     }
@@ -16339,6 +23184,931 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Una recopilación junta normas dictadas en distintos momentos, sin reemplazar las anteriores ni ordenarlas en un sistema único. Un código regula una materia completa en un solo cuerpo, ordenado en artículos numerados, con un lenguaje general y abstracto, y deroga las fuentes anteriores sobre esa materia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Infraestructura TI",
+   "cards": [
+    {
+     "front": "¿Qué es la infraestructura TI?",
+     "back": "El conjunto de hardware, software, redes y servicios que permiten operar los sistemas de información de una organización."
+    },
+    {
+     "front": "¿Cuáles son las capas del modelo TCP/IP?",
+     "back": "Acceso a la red, internet, transporte y aplicación."
+    },
+    {
+     "front": "¿Qué diferencia hay entre TCP y UDP?",
+     "back": "TCP garantiza entrega ordenada y confiable con conexión; UDP envía sin garantías, pero con menor latencia."
+    },
+    {
+     "front": "¿Qué hace el DNS?",
+     "back": "Traduce nombres de dominio legibles (como unab.cl) a direcciones IP."
+    },
+    {
+     "front": "¿Qué es la virtualización?",
+     "back": "Ejecutar varias máquinas virtuales aisladas sobre un mismo hardware físico mediante un hipervisor."
+    },
+    {
+     "front": "¿Qué diferencia hay entre una máquina virtual y un contenedor?",
+     "back": "La VM incluye un sistema operativo completo; el contenedor comparte el kernel del anfitrión y solo empaqueta la aplicación y sus dependencias, por eso es más liviano."
+    },
+    {
+     "front": "¿Qué son IaaS, PaaS y SaaS?",
+     "back": "Modelos de nube: infraestructura como servicio (servidores), plataforma como servicio (entorno para desplegar) y software como servicio (aplicación lista)."
+    },
+    {
+     "front": "¿Qué es RAID 1?",
+     "back": "Un esquema de discos en espejo: los datos se duplican en dos discos para tolerar la falla de uno."
+    },
+    {
+     "front": "¿Qué es la alta disponibilidad?",
+     "back": "Diseñar sistemas con redundancia para que sigan funcionando ante la falla de un componente."
+    },
+    {
+     "front": "¿Qué son RPO y RTO?",
+     "back": "El RPO es cuántos datos se puede perder (tiempo desde el último respaldo); el RTO es cuánto puede tardar en restablecerse el servicio."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Infraestructura TI",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una videollamada en tiempo real prefiere normalmente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "TCP"
+        },
+        {
+         "key": "b",
+         "text": "UDP"
+        },
+        {
+         "key": "c",
+         "text": "FTP"
+        },
+        {
+         "key": "d",
+         "text": "SMTP"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Prioriza baja latencia sobre retransmisión.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Gmail, usado directamente por el usuario final, es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "IaaS"
+        },
+        {
+         "key": "b",
+         "text": "PaaS"
+        },
+        {
+         "key": "c",
+         "text": "SaaS"
+        },
+        {
+         "key": "d",
+         "text": "On-premise"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Software como servicio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si una empresa respalda cada 24 horas, su RPO es de hasta:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 hora"
+        },
+        {
+         "key": "b",
+         "text": "24 horas"
+        },
+        {
+         "key": "c",
+         "text": "1 semana"
+        },
+        {
+         "key": "d",
+         "text": "0"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se puede perder lo ocurrido desde el último respaldo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Comparados con las máquinas virtuales, los contenedores:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Incluyen su propio kernel"
+        },
+        {
+         "key": "b",
+         "text": "Son más livianos y parten más rápido"
+        },
+        {
+         "key": "c",
+         "text": "No pueden ejecutarse en Linux"
+        },
+        {
+         "key": "d",
+         "text": "Requieren un hipervisor tipo 1"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Comparten el kernel del anfitrión.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué ocurre cuando escribes una dirección web en el navegador hasta que llega la respuesta.",
+       "options": null,
+       "answer": null,
+       "explanation": "El navegador consulta al DNS la IP del dominio, abre una conexión TCP (y TLS si es HTTPS) con el servidor, envía una petición HTTP, el servidor la procesa y responde, y el navegador interpreta el HTML y pide los demás recursos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Ingeniería Ambiental",
+   "cards": [
+    {
+     "front": "¿Qué estudia la ingeniería ambiental?",
+     "back": "La prevención y el control de la contaminación del aire, el agua y el suelo, y la gestión de residuos y recursos."
+    },
+    {
+     "front": "¿Qué es una evaluación de impacto ambiental?",
+     "back": "El análisis previo de los efectos que un proyecto tendrá sobre el ambiente; en Chile se hace en el SEIA."
+    },
+    {
+     "front": "¿Qué es el análisis de ciclo de vida (ACV)?",
+     "back": "La evaluación de los impactos ambientales de un producto desde la extracción de materias primas hasta su disposición final."
+    },
+    {
+     "front": "¿Qué es la huella de carbono?",
+     "back": "La cantidad de gases de efecto invernadero emitidos por una actividad o producto, expresada en CO₂ equivalente."
+    },
+    {
+     "front": "¿Qué son los residuos de aparatos eléctricos y electrónicos (RAEE)?",
+     "back": "Equipos electrónicos desechados; contienen metales valiosos y sustancias peligrosas, como plomo o mercurio, y son producto prioritario de la Ley REP."
+    },
+    {
+     "front": "¿Qué etapas tiene el tratamiento de aguas servidas?",
+     "back": "Pretratamiento, tratamiento primario (sedimentación), secundario (biológico) y, a veces, terciario (desinfección o remoción de nutrientes)."
+    },
+    {
+     "front": "¿Qué es la DBO?",
+     "back": "La demanda bioquímica de oxígeno: el oxígeno que consumen los microorganismos al degradar la materia orgánica del agua; indica su carga contaminante."
+    },
+    {
+     "front": "¿Qué es la jerarquía de gestión de residuos?",
+     "back": "Prevenir, reutilizar, reciclar, valorizar energéticamente y, como último recurso, eliminar."
+    },
+    {
+     "front": "¿Qué metas fija la Ley Marco de Cambio Climático (Ley 21.455)?",
+     "back": "La carbono neutralidad de Chile a más tardar en 2050."
+    },
+    {
+     "front": "¿Qué es la eficiencia energética?",
+     "back": "Obtener el mismo servicio usando menos energía, por ejemplo con motores de alta eficiencia o iluminación LED."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ingeniería Ambiental",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Evaluar el impacto de un teléfono desde la minería de sus metales hasta su reciclaje es un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Análisis de ciclo de vida"
+        },
+        {
+         "key": "b",
+         "text": "Balance de masa simple"
+        },
+        {
+         "key": "c",
+         "text": "Estudio de mercado"
+        },
+        {
+         "key": "d",
+         "text": "Ensayo de laboratorio"
+        }
+       ],
+       "answer": "a",
+       "explanation": "De la cuna a la tumba.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En la jerarquía de residuos, la opción preferente es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Reciclar"
+        },
+        {
+         "key": "b",
+         "text": "Prevenir"
+        },
+        {
+         "key": "c",
+         "text": "Incinerar"
+        },
+        {
+         "key": "d",
+         "text": "Llevar a relleno sanitario"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Prevenir.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un agua con DBO alta tiene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Mucha materia orgánica degradable"
+        },
+        {
+         "key": "b",
+         "text": "Mucho oxígeno disuelto"
+        },
+        {
+         "key": "c",
+         "text": "Pocas bacterias"
+        },
+        {
+         "key": "d",
+         "text": "pH neutro garantizado"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Consume oxígeno al degradarse.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La ley chilena que fija la meta de carbono neutralidad al 2050 es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 19.300"
+        },
+        {
+         "key": "b",
+         "text": "Ley 21.455"
+        },
+        {
+         "key": "c",
+         "text": "Ley 20.920"
+        },
+        {
+         "key": "d",
+         "text": "Ley 20.571"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley 21.455.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué los RAEE no deben ir a un relleno sanitario común.",
+       "options": null,
+       "answer": null,
+       "explanation": "Contienen sustancias peligrosas, como plomo, mercurio o cadmio, que pueden filtrarse al suelo y las napas. Además contienen metales valiosos, como cobre y oro, que se pueden recuperar reciclándolos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Ingeniería de Datos",
+   "cards": [
+    {
+     "front": "¿Qué hace un ingeniero de datos?",
+     "back": "Diseña y mantiene la infraestructura y los flujos que recogen, transforman y dejan disponibles los datos para análisis."
+    },
+    {
+     "front": "¿Qué es un pipeline de datos?",
+     "back": "Una secuencia automatizada de pasos que mueve datos desde sus fuentes hasta su destino, transformándolos en el camino."
+    },
+    {
+     "front": "¿Qué diferencia hay entre ETL y ELT?",
+     "back": "En ETL se extrae, transforma y luego carga; en ELT se carga primero en el destino y se transforma ahí."
+    },
+    {
+     "front": "¿Qué es un data warehouse?",
+     "back": "Un almacén de datos estructurados e integrados, optimizado para consultas analíticas."
+    },
+    {
+     "front": "¿Qué es un data lake?",
+     "back": "Un repositorio que guarda grandes volúmenes de datos en su formato original, estructurados o no."
+    },
+    {
+     "front": "¿Qué diferencia hay entre procesamiento por lotes y en streaming?",
+     "back": "Por lotes procesa conjuntos de datos cada cierto tiempo; en streaming procesa los datos a medida que llegan."
+    },
+    {
+     "front": "¿Qué es una serie de tiempo en datos de sensores?",
+     "back": "Una secuencia de mediciones con marca de tiempo; se guarda en bases especializadas como InfluxDB."
+    },
+    {
+     "front": "¿Qué es MQTT?",
+     "back": "Un protocolo liviano de publicación y suscripción, muy usado para enviar datos de sensores IoT a un servidor (broker)."
+    },
+    {
+     "front": "¿Qué es la calidad de datos?",
+     "back": "El grado en que los datos son completos, exactos, consistentes y oportunos para su uso."
+    },
+    {
+     "front": "¿Qué es un esquema estrella?",
+     "back": "Un modelo de data warehouse con una tabla de hechos central rodeada de tablas de dimensiones."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ingeniería de Datos",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Procesar las lecturas de 1.000 sensores a medida que llegan para detectar fallas al instante es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Procesamiento por lotes"
+        },
+        {
+         "key": "b",
+         "text": "Procesamiento en streaming"
+        },
+        {
+         "key": "c",
+         "text": "Un data warehouse"
+        },
+        {
+         "key": "d",
+         "text": "Un respaldo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Streaming.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El protocolo liviano de publicación y suscripción típico de IoT es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "FTP"
+        },
+        {
+         "key": "b",
+         "text": "MQTT"
+        },
+        {
+         "key": "c",
+         "text": "SMTP"
+        },
+        {
+         "key": "d",
+         "text": "POP3"
+        }
+       ],
+       "answer": "b",
+       "explanation": "MQTT.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Guardar imágenes, registros y archivos CSV en bruto para uso futuro corresponde a un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Data lake"
+        },
+        {
+         "key": "b",
+         "text": "Esquema estrella"
+        },
+        {
+         "key": "c",
+         "text": "Índice"
+        },
+        {
+         "key": "d",
+         "text": "Formulario"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Data lake.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "En un esquema estrella, la tabla con las mediciones numéricas es la de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dimensiones"
+        },
+        {
+         "key": "b",
+         "text": "Hechos"
+        },
+        {
+         "key": "c",
+         "text": "Usuarios"
+        },
+        {
+         "key": "d",
+         "text": "Metadatos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Tabla de hechos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Nombra tres problemas de calidad de datos típicos de sensores y cómo tratarlos.",
+       "options": null,
+       "answer": null,
+       "explanation": "Por ejemplo: datos faltantes por cortes de comunicación (marcarlos o interpolar), valores fuera de rango por fallas del sensor (filtrar con límites físicos) y marcas de tiempo desordenadas o duplicadas (ordenar y deduplicar)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Ingeniería de Software I",
+   "cards": [
+    {
+     "front": "¿Qué es la ingeniería de software?",
+     "back": "La aplicación de métodos sistemáticos y medibles al desarrollo, operación y mantenimiento del software."
+    },
+    {
+     "front": "¿Qué etapas tiene el ciclo de vida del software?",
+     "back": "Requisitos, diseño, implementación, pruebas, despliegue y mantenimiento."
+    },
+    {
+     "front": "¿Qué es el modelo en cascada?",
+     "back": "Un proceso secuencial en que cada etapa termina antes de comenzar la siguiente; funciona cuando los requisitos son estables."
+    },
+    {
+     "front": "¿Qué propone el Manifiesto Ágil?",
+     "back": "Valorar individuos e interacciones, software funcionando, colaboración con el cliente y respuesta al cambio."
+    },
+    {
+     "front": "¿Qué es Scrum?",
+     "back": "Un marco ágil que trabaja en sprints de duración fija, con roles de Product Owner, Scrum Master y equipo de desarrollo."
+    },
+    {
+     "front": "¿Qué es el product backlog?",
+     "back": "La lista priorizada de todo lo que se quiere construir en el producto, mantenida por el Product Owner."
+    },
+    {
+     "front": "¿Qué es una historia de usuario?",
+     "back": "Un requisito escrito desde el punto de vista del usuario: \"Como [rol] quiero [acción] para [beneficio]\"."
+    },
+    {
+     "front": "¿Qué son los criterios de aceptación?",
+     "back": "Las condiciones verificables que debe cumplir una historia para considerarse terminada."
+    },
+    {
+     "front": "¿Qué es un diagrama de casos de uso?",
+     "back": "Un diagrama UML que muestra los actores y las funciones que el sistema les ofrece."
+    },
+    {
+     "front": "¿Qué es el control de versiones?",
+     "back": "Registrar los cambios del código en el tiempo con una herramienta como Git, para colaborar y poder volver atrás."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ingeniería de Software I",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En Scrum, quien prioriza el product backlog es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Scrum Master"
+        },
+        {
+         "key": "b",
+         "text": "Product Owner"
+        },
+        {
+         "key": "c",
+         "text": "Equipo de desarrollo"
+        },
+        {
+         "key": "d",
+         "text": "Cliente final"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Product Owner.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "\"Como alumno quiero ver mis notas para saber si apruebo\" es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un caso de prueba"
+        },
+        {
+         "key": "b",
+         "text": "Una historia de usuario"
+        },
+        {
+         "key": "c",
+         "text": "Un diagrama de clases"
+        },
+        {
+         "key": "d",
+         "text": "Un sprint"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Rol, acción y beneficio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El modelo en cascada es más adecuado cuando:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Los requisitos cambian a diario"
+        },
+        {
+         "key": "b",
+         "text": "Los requisitos son estables y conocidos"
+        },
+        {
+         "key": "c",
+         "text": "No hay cliente"
+        },
+        {
+         "key": "d",
+         "text": "El equipo es de una persona"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Requisitos estables.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una herramienta de control de versiones es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Jira"
+        },
+        {
+         "key": "b",
+         "text": "Git"
+        },
+        {
+         "key": "c",
+         "text": "Figma"
+        },
+        {
+         "key": "d",
+         "text": "Excel"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Git.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Escribe dos criterios de aceptación para la historia \"Como usuario quiero recuperar mi contraseña\".",
+       "options": null,
+       "answer": null,
+       "explanation": "Por ejemplo: al ingresar un correo registrado, se envía un enlace de recuperación que vence en una hora; al ingresar un correo no registrado, se muestra el mismo mensaje genérico para no revelar qué cuentas existen; la nueva contraseña debe cumplir la política de largo mínimo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Ingeniería de Software II",
+   "cards": [
+    {
+     "front": "¿Qué es la arquitectura de software?",
+     "back": "La estructura de alto nivel de un sistema: sus componentes, sus relaciones y las decisiones que las justifican."
+    },
+    {
+     "front": "¿Qué diferencia hay entre un monolito y microservicios?",
+     "back": "El monolito se despliega como una sola unidad; los microservicios son servicios pequeños e independientes que se comunican por red."
+    },
+    {
+     "front": "¿Qué es la arquitectura en capas?",
+     "back": "Separar el sistema en presentación, lógica de negocio y acceso a datos, donde cada capa usa solo la de abajo."
+    },
+    {
+     "front": "¿Qué es un patrón de diseño?",
+     "back": "Una solución reutilizable y probada a un problema común de diseño, como Singleton, Observer o Factory."
+    },
+    {
+     "front": "¿Qué dice el principio de responsabilidad única (la S de SOLID)?",
+     "back": "Que una clase debe tener una sola razón para cambiar."
+    },
+    {
+     "front": "¿Qué es la inyección de dependencias?",
+     "back": "Entregar a un objeto las dependencias que necesita desde fuera, en vez de que él las cree, para facilitar pruebas y cambios."
+    },
+    {
+     "front": "¿Qué diferencia hay entre prueba unitaria, de integración y de sistema?",
+     "back": "La unitaria prueba una pieza aislada; la de integración, cómo colaboran varias; la de sistema, el sistema completo."
+    },
+    {
+     "front": "¿Qué es TDD?",
+     "back": "Desarrollo guiado por pruebas: escribir primero la prueba que falla, luego el código mínimo que la pasa y después refactorizar."
+    },
+    {
+     "front": "¿Qué es la integración continua (CI)?",
+     "back": "Integrar el código al repositorio principal varias veces al día, con compilación y pruebas automáticas en cada cambio."
+    },
+    {
+     "front": "¿Qué es la refactorización?",
+     "back": "Mejorar la estructura interna del código sin cambiar su comportamiento observable."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ingeniería de Software II",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El patrón que notifica a varios objetos cuando otro cambia de estado es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Singleton"
+        },
+        {
+         "key": "b",
+         "text": "Observer"
+        },
+        {
+         "key": "c",
+         "text": "Factory"
+        },
+        {
+         "key": "d",
+         "text": "Adapter"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Observer.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En TDD, el primer paso es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Escribir el código"
+        },
+        {
+         "key": "b",
+         "text": "Escribir una prueba que falla"
+        },
+        {
+         "key": "c",
+         "text": "Refactorizar"
+        },
+        {
+         "key": "d",
+         "text": "Desplegar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Rojo, verde, refactor.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una ventaja de los microservicios frente al monolito es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Menos comunicación por red"
+        },
+        {
+         "key": "b",
+         "text": "Desplegar y escalar cada servicio por separado"
+        },
+        {
+         "key": "c",
+         "text": "Depurar es siempre más fácil"
+        },
+        {
+         "key": "d",
+         "text": "No necesitan pruebas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Independencia de despliegue.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Cambiar el nombre de variables y dividir funciones largas sin alterar lo que hace el programa es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Refactorizar"
+        },
+        {
+         "key": "b",
+         "text": "Integrar"
+        },
+        {
+         "key": "c",
+         "text": "Desplegar"
+        },
+        {
+         "key": "d",
+         "text": "Versionar"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Refactorizar.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica cómo la inyección de dependencias facilita las pruebas unitarias.",
+       "options": null,
+       "answer": null,
+       "explanation": "Si la clase recibe sus dependencias desde fuera (por ejemplo, el acceso a la base de datos), en la prueba se le puede entregar una versión falsa controlada. Así se prueba solo la lógica de la clase, rápido y sin depender de servicios reales."
       }
      ]
     }
@@ -19774,6 +27544,746 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Introducción a la Ingeniería",
+   "cards": [
+    {
+     "front": "¿Qué hace un ingeniero?",
+     "back": "Aplica conocimientos científicos y técnicos para diseñar soluciones a problemas reales, con restricciones de costo, tiempo, seguridad y efecto en la sociedad."
+    },
+    {
+     "front": "¿Cuáles son las etapas del proceso de diseño en ingeniería?",
+     "back": "Definir el problema, investigar, generar alternativas, elegir una, construir un prototipo, probarlo y mejorarlo en iteraciones."
+    },
+    {
+     "front": "¿Qué es un requisito?",
+     "back": "Una condición que la solución debe cumplir; puede ser funcional (qué hace) o no funcional (cuán rápido, seguro o barato lo hace)."
+    },
+    {
+     "front": "¿Qué es una restricción en un proyecto?",
+     "back": "Un límite que la solución no puede pasar, como el presupuesto, el plazo, la normativa o los materiales disponibles."
+    },
+    {
+     "front": "¿Qué es un prototipo?",
+     "back": "Una versión preliminar de la solución que sirve para probar ideas y detectar problemas antes de construir la versión final."
+    },
+    {
+     "front": "¿Qué es el análisis de órdenes de magnitud (estimación de Fermi)?",
+     "back": "Una estimación rápida con supuestos razonables para saber si un resultado es plausible antes de calcular con detalle."
+    },
+    {
+     "front": "¿Por qué importan las unidades y las cifras significativas?",
+     "back": "Porque un número sin unidad no tiene sentido físico y porque un resultado no puede ser más preciso que los datos de los que proviene."
+    },
+    {
+     "front": "¿Qué es el trabajo en equipo multidisciplinario?",
+     "back": "La colaboración de personas de distintas especialidades, que permite ver un problema desde varios ángulos y repartir tareas según competencias."
+    },
+    {
+     "front": "¿Qué responsabilidad ética tiene un ingeniero?",
+     "back": "Poner la seguridad, la salud y el bienestar de las personas por sobre otros intereses, y actuar con honestidad en lo que firma e informa."
+    },
+    {
+     "front": "¿Qué es la sostenibilidad en ingeniería?",
+     "back": "Diseñar soluciones que satisfagan necesidades presentes sin comprometer las de generaciones futuras, considerando efectos ambientales, sociales y económicos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Introducción a la Ingeniería",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "\"La aplicación debe responder en menos de 2 segundos\" es un requisito:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Funcional"
+        },
+        {
+         "key": "b",
+         "text": "No funcional"
+        },
+        {
+         "key": "c",
+         "text": "Legal"
+        },
+        {
+         "key": "d",
+         "text": "Opcional"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Describe cuán rápido lo hace, no qué hace.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El primer paso del proceso de diseño es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Construir un prototipo"
+        },
+        {
+         "key": "b",
+         "text": "Definir el problema"
+        },
+        {
+         "key": "c",
+         "text": "Comprar materiales"
+        },
+        {
+         "key": "d",
+         "text": "Probar la solución"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Sin un problema bien definido no se puede evaluar ninguna solución.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El presupuesto máximo de un proyecto es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un requisito funcional"
+        },
+        {
+         "key": "b",
+         "text": "Una restricción"
+        },
+        {
+         "key": "c",
+         "text": "Un prototipo"
+        },
+        {
+         "key": "d",
+         "text": "Una hipótesis"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es un límite que la solución no puede pasar.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Ante un conflicto entre las ganancias del cliente y la seguridad del público, el ingeniero debe priorizar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Las ganancias"
+        },
+        {
+         "key": "b",
+         "text": "La seguridad del público"
+        },
+        {
+         "key": "c",
+         "text": "El plazo"
+        },
+        {
+         "key": "d",
+         "text": "Su propio interés"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La seguridad, la salud y el bienestar públicos van primero.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica para qué sirve un prototipo y por qué se trabaja en iteraciones.",
+       "options": null,
+       "answer": null,
+       "explanation": "El prototipo permite probar una idea barata y rápido, y descubrir fallas antes de invertir en la versión final. Se itera porque cada prueba muestra algo que mejorar: diseñar, probar, aprender y corregir hasta cumplir los requisitos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Introducción a la Ingeniería Electrónica",
+   "cards": [
+    {
+     "front": "¿Qué estudia la ingeniería electrónica?",
+     "back": "El diseño y la aplicación de circuitos y sistemas que procesan energía e información mediante el control de corrientes eléctricas."
+    },
+    {
+     "front": "¿Qué es la corriente eléctrica?",
+     "back": "El flujo de carga por unidad de tiempo; se mide en amperes (A)."
+    },
+    {
+     "front": "¿Qué es el voltaje?",
+     "back": "La diferencia de potencial eléctrico entre dos puntos, que impulsa la corriente; se mide en volts (V)."
+    },
+    {
+     "front": "¿Qué dice la ley de Ohm?",
+     "back": "V = I·R: el voltaje en una resistencia es la corriente por su resistencia."
+    },
+    {
+     "front": "¿Cómo se calcula la potencia eléctrica?",
+     "back": "P = V·I, en watts."
+    },
+    {
+     "front": "¿Qué hace un diodo?",
+     "back": "Deja pasar la corriente en un solo sentido."
+    },
+    {
+     "front": "¿Qué hace un transistor?",
+     "back": "Amplifica señales o funciona como interruptor controlado electrónicamente; es la base de los circuitos digitales."
+    },
+    {
+     "front": "¿Para qué sirve un multímetro?",
+     "back": "Para medir voltaje, corriente y resistencia, entre otras magnitudes."
+    },
+    {
+     "front": "¿Cómo se mide la corriente con un multímetro?",
+     "back": "Conectándolo en serie con el circuito, en la escala de corriente."
+    },
+    {
+     "front": "¿Qué áreas de desempeño tiene un ingeniero electrónico?",
+     "back": "Telecomunicaciones, control y automatización, electrónica de potencia y energía, sistemas embebidos e instrumentación."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Introducción a la Ingeniería Electrónica",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Por una resistencia de 100 Ω pasan 0,05 A. El voltaje es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,5 V"
+        },
+        {
+         "key": "b",
+         "text": "5 V"
+        },
+        {
+         "key": "c",
+         "text": "50 V"
+        },
+        {
+         "key": "d",
+         "text": "2.000 V"
+        }
+       ],
+       "answer": "b",
+       "explanation": "V = 0,05 × 100 = 5 V.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un equipo de 12 V consume 2 A. Su potencia es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "6 W"
+        },
+        {
+         "key": "b",
+         "text": "14 W"
+        },
+        {
+         "key": "c",
+         "text": "24 W"
+        },
+        {
+         "key": "d",
+         "text": "10 W"
+        }
+       ],
+       "answer": "c",
+       "explanation": "P = 12 × 2 = 24 W.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para medir voltaje, el multímetro se conecta:",
+       "options": [
+        {
+         "key": "a",
+         "text": "En serie"
+        },
+        {
+         "key": "b",
+         "text": "En paralelo con el componente"
+        },
+        {
+         "key": "c",
+         "text": "Sin circuito"
+        },
+        {
+         "key": "d",
+         "text": "A tierra solamente"
+        }
+       ],
+       "answer": "b",
+       "explanation": "En paralelo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El componente que deja pasar la corriente en un solo sentido es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Resistor"
+        },
+        {
+         "key": "b",
+         "text": "Capacitor"
+        },
+        {
+         "key": "c",
+         "text": "Diodo"
+        },
+        {
+         "key": "d",
+         "text": "Inductor"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Diodo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué un transistor puede funcionar como interruptor.",
+       "options": null,
+       "answer": null,
+       "explanation": "Una corriente o voltaje pequeño en su terminal de control (base o compuerta) determina si conduce mucho (saturación, interruptor cerrado) o casi nada (corte, interruptor abierto). Así una señal débil controla una carga mayor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Introducción a la Programación",
+   "cards": [
+    {
+     "front": "¿Qué es un algoritmo?",
+     "back": "Una secuencia finita y ordenada de pasos no ambiguos que resuelve un problema o realiza una tarea."
+    },
+    {
+     "front": "¿Qué es una variable?",
+     "back": "Un nombre asociado a un valor guardado en memoria, que puede cambiar durante la ejecución del programa."
+    },
+    {
+     "front": "¿Qué diferencia hay entre un lenguaje compilado y uno interpretado?",
+     "back": "El compilado se traduce completo a código de máquina antes de ejecutarse; el interpretado se traduce y ejecuta instrucción por instrucción mientras corre."
+    },
+    {
+     "front": "¿Cuáles son las tres estructuras de control básicas?",
+     "back": "Secuencia, selección (if/else) e iteración (ciclos while y for)."
+    },
+    {
+     "front": "¿Qué diferencia hay entre un ciclo while y un ciclo for?",
+     "back": "El while repite mientras se cumpla una condición; el for recorre una secuencia o un rango conocido de valores."
+    },
+    {
+     "front": "¿Qué es una función?",
+     "back": "Un bloque de código con nombre que recibe parámetros, realiza una tarea y puede devolver un valor; permite reutilizar código."
+    },
+    {
+     "front": "¿Qué es el alcance (scope) de una variable?",
+     "back": "La parte del programa donde la variable existe y puede usarse: local dentro de una función o global en todo el programa."
+    },
+    {
+     "front": "¿Qué es una lista (o arreglo)?",
+     "back": "Una colección ordenada de elementos a los que se accede por su índice, que en la mayoría de los lenguajes parte en 0."
+    },
+    {
+     "front": "¿Qué es la recursión?",
+     "back": "Una técnica en que una función se llama a sí misma con un problema más pequeño, hasta llegar a un caso base que no se llama de nuevo."
+    },
+    {
+     "front": "¿Qué es depurar (debugging)?",
+     "back": "Encontrar y corregir errores en un programa, por ejemplo leyendo mensajes de error, imprimiendo valores o usando un depurador paso a paso."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Introducción a la Programación",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Qué imprime este código en Python? `x = 3` luego `x = x * 2 + 1` luego `print(x)`",
+       "options": [
+        {
+         "key": "a",
+         "text": "3"
+        },
+        {
+         "key": "b",
+         "text": "6"
+        },
+        {
+         "key": "c",
+         "text": "7"
+        },
+        {
+         "key": "d",
+         "text": "9"
+        }
+       ],
+       "answer": "c",
+       "explanation": "3 × 2 + 1 = 7.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un ciclo `for i in range(5)` se ejecuta:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4 veces"
+        },
+        {
+         "key": "b",
+         "text": "5 veces"
+        },
+        {
+         "key": "c",
+         "text": "6 veces"
+        },
+        {
+         "key": "d",
+         "text": "Infinitas veces"
+        }
+       ],
+       "answer": "b",
+       "explanation": "range(5) produce 0, 1, 2, 3 y 4.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "En una lista `a = [10, 20, 30]`, el valor de `a[1]` es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10"
+        },
+        {
+         "key": "b",
+         "text": "20"
+        },
+        {
+         "key": "c",
+         "text": "30"
+        },
+        {
+         "key": "d",
+         "text": "Error"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los índices parten en 0, así que a[1] es el segundo elemento.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una función recursiva sin caso base:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Termina normalmente"
+        },
+        {
+         "key": "b",
+         "text": "Se repite hasta agotar la pila (stack overflow)"
+        },
+        {
+         "key": "c",
+         "text": "Devuelve 0"
+        },
+        {
+         "key": "d",
+         "text": "No compila nunca"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Sin caso base las llamadas no terminan y se desborda la pila.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué ventaja tiene dividir un programa en funciones.",
+       "options": null,
+       "answer": null,
+       "explanation": "Permite reutilizar código sin copiarlo, dar nombre a cada tarea para que el programa se lea mejor, probar cada parte por separado y corregir un error en un solo lugar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Introducción a las Matemáticas",
+   "cards": [
+    {
+     "front": "¿Qué es una función?",
+     "back": "Una regla que asigna a cada elemento del dominio exactamente un elemento del recorrido."
+    },
+    {
+     "front": "¿Qué es el dominio de f(x) = 1/(x − 2)?",
+     "back": "Todos los reales excepto x = 2, donde el denominador se anula."
+    },
+    {
+     "front": "¿Cuál es la fórmula de las raíces de ax² + bx + c = 0?",
+     "back": "x = (−b ± √(b² − 4ac)) / (2a)."
+    },
+    {
+     "front": "¿Qué indica el discriminante b² − 4ac?",
+     "back": "Si es positivo hay dos raíces reales distintas, si es cero una raíz doble y si es negativo no hay raíces reales."
+    },
+    {
+     "front": "¿Qué es la pendiente de una recta?",
+     "back": "La razón entre el cambio vertical y el horizontal: m = (y₂ − y₁)/(x₂ − x₁)."
+    },
+    {
+     "front": "¿Qué dice la propiedad log(a·b)?",
+     "back": "log(a·b) = log(a) + log(b)."
+    },
+    {
+     "front": "¿Qué relación hay entre exponencial y logaritmo?",
+     "back": "Son funciones inversas: si b^y = x, entonces log_b(x) = y."
+    },
+    {
+     "front": "¿Qué valen sen²θ + cos²θ?",
+     "back": "1, para todo ángulo θ (identidad pitagórica)."
+    },
+    {
+     "front": "¿Cómo se convierte de grados a radianes?",
+     "back": "Multiplicando por π/180; por ejemplo, 180° = π radianes."
+    },
+    {
+     "front": "¿Qué significa",
+     "back": "x − 3| < 2? | Que x está a menos de 2 unidades de 3, es decir, 1 < x < 5."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Introducción a las Matemáticas",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Las raíces de x² − 5x + 6 = 0 son:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 y 6"
+        },
+        {
+         "key": "b",
+         "text": "2 y 3"
+        },
+        {
+         "key": "c",
+         "text": "−2 y −3"
+        },
+        {
+         "key": "d",
+         "text": "No tiene raíces reales"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se factoriza como (x − 2)(x − 3).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La pendiente de la recta que pasa por (1, 2) y (3, 8) es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "2"
+        },
+        {
+         "key": "b",
+         "text": "3"
+        },
+        {
+         "key": "c",
+         "text": "6"
+        },
+        {
+         "key": "d",
+         "text": "1/3"
+        }
+       ],
+       "answer": "b",
+       "explanation": "(8 − 2)/(3 − 1) = 6/2 = 3.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "log₂(32) vale:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4"
+        },
+        {
+         "key": "b",
+         "text": "5"
+        },
+        {
+         "key": "c",
+         "text": "6"
+        },
+        {
+         "key": "d",
+         "text": "16"
+        }
+       ],
+       "answer": "b",
+       "explanation": "2⁵ = 32.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La solución de |x − 3| < 2 es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "x < 5"
+        },
+        {
+         "key": "b",
+         "text": "1 < x < 5"
+        },
+        {
+         "key": "c",
+         "text": "x > 1"
+        },
+        {
+         "key": "d",
+         "text": "−1 < x < 5"
+        }
+       ],
+       "answer": "b",
+       "explanation": "−2 < x − 3 < 2, luego 1 < x < 5.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Determina el dominio de f(x) = √(x − 4) y explica por qué.",
+       "options": null,
+       "answer": null,
+       "explanation": "El dominio es x ≥ 4, es decir [4, ∞), porque la raíz cuadrada de un número negativo no es real y se necesita x − 4 ≥ 0."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Introducción al Derecho",
    "cards": [
     {
@@ -20045,6 +28555,931 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Laboratorio de Control Industrial",
+   "cards": [
+    {
+     "front": "¿Qué es el lenguaje Ladder (escalera)?",
+     "back": "Un lenguaje gráfico de programación de PLC basado en diagramas de contactos y bobinas, heredado de la lógica de relés."
+    },
+    {
+     "front": "¿Qué representan un contacto normalmente abierto y uno normalmente cerrado en Ladder?",
+     "back": "El abierto deja pasar cuando la entrada está activa; el cerrado deja pasar cuando está inactiva."
+    },
+    {
+     "front": "¿Qué es un circuito de enclavamiento (autorretención)?",
+     "back": "Un contacto de la propia salida en paralelo con el botón de partida, que la mantiene encendida al soltarlo hasta que se presione el de parada."
+    },
+    {
+     "front": "¿Qué es el ciclo de scan de un PLC?",
+     "back": "Leer entradas, ejecutar el programa y actualizar salidas, en un ciclo que se repite continuamente."
+    },
+    {
+     "front": "¿Qué hacen los temporizadores TON y TOF?",
+     "back": "TON activa la salida después de que la entrada estuvo activa un tiempo; TOF la desactiva un tiempo después de que la entrada se apaga."
+    },
+    {
+     "front": "¿Qué es un contador en un PLC?",
+     "back": "Una instrucción que cuenta flancos de una entrada y activa una salida al llegar a un valor prefijado."
+    },
+    {
+     "front": "¿Qué norma define los lenguajes de programación de PLC?",
+     "back": "La IEC 61131-3: Ladder, bloques de función, texto estructurado, lista de instrucciones y SFC (Grafcet)."
+    },
+    {
+     "front": "¿Qué es un HMI?",
+     "back": "La interfaz hombre-máquina: una pantalla para que el operador vea y controle el proceso."
+    },
+    {
+     "front": "¿Por qué el botón de parada de emergencia se cablea normalmente cerrado?",
+     "back": "Para que un cable cortado detenga la máquina (falla segura) en vez de dejarla sin poder detenerse."
+    },
+    {
+     "front": "¿Qué es la sintonización de un lazo PID en planta?",
+     "back": "Ajustar las ganancias P, I y D observando la respuesta real del proceso, para lograr rapidez sin oscilaciones excesivas."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Laboratorio de Control Industrial",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Para que un motor siga encendido después de soltar el botón de partida se usa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un temporizador TOF"
+        },
+        {
+         "key": "b",
+         "text": "Un contacto de enclavamiento"
+        },
+        {
+         "key": "c",
+         "text": "Un contador"
+        },
+        {
+         "key": "d",
+         "text": "Un contacto NC de partida"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Autorretención.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Para que una bomba parta 5 segundos después de activar un sensor se usa un temporizador:",
+       "options": [
+        {
+         "key": "a",
+         "text": "TON"
+        },
+        {
+         "key": "b",
+         "text": "TOF"
+        },
+        {
+         "key": "c",
+         "text": "Contador ascendente"
+        },
+        {
+         "key": "d",
+         "text": "Ninguno"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Retardo a la conexión.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El orden del ciclo de scan de un PLC es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ejecutar, leer, escribir"
+        },
+        {
+         "key": "b",
+         "text": "Leer entradas, ejecutar programa, actualizar salidas"
+        },
+        {
+         "key": "c",
+         "text": "Escribir, leer, ejecutar"
+        },
+        {
+         "key": "d",
+         "text": "Solo ejecutar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Leer, ejecutar, escribir.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La norma que define los lenguajes de programación de PLC es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "IEC 61131-3"
+        },
+        {
+         "key": "b",
+         "text": "ISO 9001"
+        },
+        {
+         "key": "c",
+         "text": "IEEE 802.11"
+        },
+        {
+         "key": "d",
+         "text": "NCh Elec. 4/2003"
+        }
+       ],
+       "answer": "a",
+       "explanation": "IEC 61131-3.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué la parada de emergencia se cablea con un contacto normalmente cerrado.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque así la señal \"todo bien\" es la presencia de corriente. Si el cable se corta o el contacto falla, el PLC ve lo mismo que al presionar la emergencia y detiene la máquina. Con un contacto normalmente abierto un cable cortado impediría detenerla."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Laboratorio de Electrónica",
+   "cards": [
+    {
+     "front": "¿Qué se verifica antes de energizar un circuito armado?",
+     "back": "Que las conexiones coincidan con el esquema, la polaridad de componentes polarizados y que no haya cortocircuitos entre alimentación y tierra."
+    },
+    {
+     "front": "¿Por qué se limita la corriente de la fuente al probar un circuito nuevo?",
+     "back": "Para que un error de armado no queme componentes."
+    },
+    {
+     "front": "¿Cómo se identifica el cátodo de un diodo?",
+     "back": "Por la franja pintada en su cuerpo."
+    },
+    {
+     "front": "¿Qué indica la franja en un condensador electrolítico?",
+     "back": "El terminal negativo; conectarlo al revés puede hacerlo explotar."
+    },
+    {
+     "front": "¿Cómo se identifican los pines de un circuito integrado DIP?",
+     "back": "Se cuentan en sentido antihorario desde la muesca o el punto, mirando desde arriba."
+    },
+    {
+     "front": "¿Qué es la curva característica de un diodo?",
+     "back": "El gráfico de corriente contra voltaje, que muestra la conducción desde cerca de 0,7 V en directa y casi nula corriente en inversa."
+    },
+    {
+     "front": "¿Cómo se mide la ganancia de un amplificador en el laboratorio?",
+     "back": "Se aplica una sinusoide, se miden las amplitudes de entrada y salida con el osciloscopio y se divide la salida por la entrada."
+    },
+    {
+     "front": "¿Qué es la saturación o recorte de un amplificador?",
+     "back": "Cuando la salida intenta superar el voltaje de alimentación y la onda se aplana en sus picos."
+    },
+    {
+     "front": "¿Qué es la respuesta en frecuencia medida?",
+     "back": "La ganancia del circuito para distintas frecuencias; el ancho de banda se mide donde la ganancia cae 3 dB."
+    },
+    {
+     "front": "¿Qué debe contener un informe de laboratorio?",
+     "back": "Objetivo, montaje y esquema, procedimiento, datos medidos con sus incertidumbres, análisis comparado con la teoría y conclusiones."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Laboratorio de Electrónica",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un amplificador recibe 0,2 V pico y entrega 4 V pico. Su ganancia de voltaje es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,05"
+        },
+        {
+         "key": "b",
+         "text": "4,2"
+        },
+        {
+         "key": "c",
+         "text": "20"
+        },
+        {
+         "key": "d",
+         "text": "80"
+        }
+       ],
+       "answer": "c",
+       "explanation": "4/0,2 = 20.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Al aumentar la entrada, la salida de un amplificador alimentado con ±12 V se ve aplanada en ±11 V. Ocurre:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Saturación"
+        },
+        {
+         "key": "b",
+         "text": "Resonancia"
+        },
+        {
+         "key": "c",
+         "text": "Corte de frecuencia"
+        },
+        {
+         "key": "d",
+         "text": "Oscilación"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La salida no puede superar la alimentación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un condensador electrolítico se conecta:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sin importar la polaridad"
+        },
+        {
+         "key": "b",
+         "text": "Respetando la polaridad"
+        },
+        {
+         "key": "c",
+         "text": "Siempre en serie con un diodo"
+        },
+        {
+         "key": "d",
+         "text": "Solo en alterna"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Respetando la polaridad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El ancho de banda de un amplificador se mide donde la ganancia cae:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 dB"
+        },
+        {
+         "key": "b",
+         "text": "3 dB"
+        },
+        {
+         "key": "c",
+         "text": "10 dB"
+        },
+        {
+         "key": "d",
+         "text": "A cero"
+        }
+       ],
+       "answer": "b",
+       "explanation": "−3 dB, la mitad de la potencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué revisarías si al energizar un circuito la fuente marca su límite de corriente de inmediato.",
+       "options": null,
+       "answer": null,
+       "explanation": "Que hay un cortocircuito o un componente invertido. Revisaría que alimentación y tierra no estén unidas en la protoboard, la polaridad de condensadores, diodos e integrados, y si algún componente se calienta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Laboratorio de Instrumentación de Electrónica",
+   "cards": [
+    {
+     "front": "¿Para qué sirve un osciloscopio?",
+     "back": "Para visualizar cómo varía un voltaje en el tiempo y medir amplitud, frecuencia, período y forma de onda."
+    },
+    {
+     "front": "¿Qué es el trigger de un osciloscopio?",
+     "back": "La condición que fija cuándo comienza el barrido, para que una señal periódica se vea estable."
+    },
+    {
+     "front": "¿Qué diferencia hay entre acoplamiento AC y DC en el osciloscopio?",
+     "back": "En DC se ve la señal completa; en AC se bloquea el componente continuo y se ve solo la parte que varía."
+    },
+    {
+     "front": "¿Qué hace una punta de osciloscopio x10?",
+     "back": "Atenúa la señal diez veces y carga menos al circuito; hay que configurar el osciloscopio para compensar."
+    },
+    {
+     "front": "¿Qué es un generador de funciones?",
+     "back": "Un instrumento que produce señales sinusoidales, cuadradas o triangulares de frecuencia y amplitud ajustables."
+    },
+    {
+     "front": "¿Qué es el valor RMS de una sinusoide?",
+     "back": "El valor eficaz: V_pico/√2, el que produce la misma potencia que un voltaje continuo."
+    },
+    {
+     "front": "¿Qué es una protoboard?",
+     "back": "Una placa de pruebas con conexiones internas por filas y columnas para armar circuitos sin soldar."
+    },
+    {
+     "front": "¿Cómo se lee el código de colores de una resistencia?",
+     "back": "Las dos primeras bandas son dígitos, la tercera el multiplicador (potencia de 10) y la cuarta la tolerancia."
+    },
+    {
+     "front": "¿Qué es el efecto de carga de un instrumento?",
+     "back": "La alteración del circuito al conectar el instrumento; un voltímetro ideal tiene resistencia infinita y un amperímetro ideal, cero."
+    },
+    {
+     "front": "¿Qué es un sensor y qué es un transductor?",
+     "back": "El sensor detecta una magnitud física; el transductor la convierte en otra forma de energía, normalmente una señal eléctrica."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Laboratorio de Instrumentación de Electrónica",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una sinusoide de 10 V pico tiene un valor RMS de aproximadamente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "5 V"
+        },
+        {
+         "key": "b",
+         "text": "7,07 V"
+        },
+        {
+         "key": "c",
+         "text": "10 V"
+        },
+        {
+         "key": "d",
+         "text": "14,1 V"
+        }
+       ],
+       "answer": "b",
+       "explanation": "10/√2 ≈ 7,07 V.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una resistencia café, negro, rojo, dorado vale:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 Ω ± 5%"
+        },
+        {
+         "key": "b",
+         "text": "100 Ω ± 5%"
+        },
+        {
+         "key": "c",
+         "text": "1 kΩ ± 5%"
+        },
+        {
+         "key": "d",
+         "text": "10 kΩ ± 5%"
+        }
+       ],
+       "answer": "c",
+       "explanation": "1, 0 y ×100 = 1.000 Ω.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "En el osciloscopio, una señal de 1 kHz ocupa un período de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 s"
+        },
+        {
+         "key": "b",
+         "text": "1 ms"
+        },
+        {
+         "key": "c",
+         "text": "1 µs"
+        },
+        {
+         "key": "d",
+         "text": "10 ms"
+        }
+       ],
+       "answer": "b",
+       "explanation": "T = 1/f = 1 ms.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para ver solo el rizado de una fuente de 12 V se usa acoplamiento:",
+       "options": [
+        {
+         "key": "a",
+         "text": "DC"
+        },
+        {
+         "key": "b",
+         "text": "AC"
+        },
+        {
+         "key": "c",
+         "text": "GND"
+        },
+        {
+         "key": "d",
+         "text": "Ninguno"
+        }
+       ],
+       "answer": "b",
+       "explanation": "AC bloquea los 12 V continuos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué un voltímetro debe tener una resistencia interna muy alta.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque se conecta en paralelo con el componente. Si su resistencia fuera baja, desviaría corriente y cambiaría el voltaje que se quiere medir. Con resistencia muy alta casi no altera el circuito."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Laboratorio de Robótica",
+   "cards": [
+    {
+     "front": "¿Qué es un grado de libertad en un robot?",
+     "back": "Cada movimiento independiente que puede realizar, normalmente una articulación; un brazo industrial típico tiene seis."
+    },
+    {
+     "front": "¿Qué es la cinemática directa?",
+     "back": "Calcular la posición y orientación del efector final a partir de los ángulos de las articulaciones."
+    },
+    {
+     "front": "¿Qué es la cinemática inversa?",
+     "back": "Calcular los ángulos de las articulaciones necesarios para llevar el efector a una posición deseada; puede tener varias soluciones o ninguna."
+    },
+    {
+     "front": "¿Qué es el espacio de trabajo de un robot?",
+     "back": "El conjunto de posiciones que puede alcanzar su efector final."
+    },
+    {
+     "front": "¿Qué es un encoder?",
+     "back": "Un sensor que mide la posición o velocidad angular de un eje, base del control en lazo cerrado de motores."
+    },
+    {
+     "front": "¿Qué es la odometría?",
+     "back": "Estimar la posición de un robot móvil a partir del giro de sus ruedas; acumula error con el tiempo."
+    },
+    {
+     "front": "¿Qué es un robot de tracción diferencial?",
+     "back": "Un robot móvil con dos ruedas motrices independientes que gira variando la velocidad relativa entre ellas."
+    },
+    {
+     "front": "¿Qué es ROS?",
+     "back": "Robot Operating System: un conjunto de bibliotecas y herramientas para programar robots con nodos que se comunican por mensajes."
+    },
+    {
+     "front": "¿Qué es SLAM?",
+     "back": "Localización y mapeo simultáneos: construir el mapa de un entorno desconocido mientras se estima la posición del robot en él."
+    },
+    {
+     "front": "¿Qué es un LIDAR?",
+     "back": "Un sensor que mide distancias con pulsos láser y genera una nube de puntos del entorno."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Laboratorio de Robótica",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un brazo planar de dos eslabones de 1 m, ambos ángulos en 0°, tiene el efector a una distancia de la base de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0 m"
+        },
+        {
+         "key": "b",
+         "text": "1 m"
+        },
+        {
+         "key": "c",
+         "text": "2 m"
+        },
+        {
+         "key": "d",
+         "text": "1,41 m"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Eslabones alineados: 1 + 1.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Calcular qué ángulos deben tener las articulaciones para tomar una pieza en un punto dado es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cinemática directa"
+        },
+        {
+         "key": "b",
+         "text": "Cinemática inversa"
+        },
+        {
+         "key": "c",
+         "text": "Odometría"
+        },
+        {
+         "key": "d",
+         "text": "SLAM"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Cinemática inversa.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un robot de tracción diferencial con la rueda izquierda detenida y la derecha avanzando:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Avanza recto"
+        },
+        {
+         "key": "b",
+         "text": "Gira hacia la izquierda"
+        },
+        {
+         "key": "c",
+         "text": "Gira hacia la derecha"
+        },
+        {
+         "key": "d",
+         "text": "Retrocede"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Pivotea sobre la rueda izquierda.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Construir el mapa de un lugar desconocido mientras el robot se ubica en él es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "PID"
+        },
+        {
+         "key": "b",
+         "text": "SLAM"
+        },
+        {
+         "key": "c",
+         "text": "PWM"
+        },
+        {
+         "key": "d",
+         "text": "MPPT"
+        }
+       ],
+       "answer": "b",
+       "explanation": "SLAM.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué la odometría sola no basta para navegar largas distancias.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque los deslizamientos, irregularidades del suelo y errores de medida de las ruedas se acumulan con cada paso. Sin una referencia externa (LIDAR, cámara, GPS o marcas) el error de posición crece sin límite."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Laboratorio de Telecomunicaciones",
+   "cards": [
+    {
+     "front": "¿Para qué sirve un analizador de espectro?",
+     "back": "Para ver la potencia de una señal en función de la frecuencia: portadoras, armónicos, ancho de banda e interferencias."
+    },
+    {
+     "front": "¿Qué es dBm?",
+     "back": "Una unidad de potencia absoluta en decibeles referida a 1 mW: 0 dBm = 1 mW y 30 dBm = 1 W."
+    },
+    {
+     "front": "¿Qué es la ROE (VSWR)?",
+     "back": "La relación de onda estacionaria: mide cuánto se refleja la potencia por desadaptación entre línea y antena; idealmente 1."
+    },
+    {
+     "front": "¿Qué impedancia característica tienen los cables coaxiales de radiofrecuencia más comunes?",
+     "back": "50 Ω en comunicaciones y 75 Ω en televisión."
+    },
+    {
+     "front": "¿Qué es un diagrama de constelación?",
+     "back": "La representación de los símbolos de una modulación digital en el plano I/Q; su dispersión muestra el ruido y la distorsión."
+    },
+    {
+     "front": "¿Qué es el BER?",
+     "back": "La tasa de error de bit: bits erróneos divididos por bits transmitidos."
+    },
+    {
+     "front": "¿Qué es un diagrama de ojo?",
+     "back": "La superposición de muchos períodos de una señal digital; un ojo abierto indica poco ruido e interferencia."
+    },
+    {
+     "front": "¿Qué mide un OTDR?",
+     "back": "La atenuación a lo largo de una fibra óptica y la ubicación de empalmes, conectores o cortes, mediante pulsos reflejados."
+    },
+    {
+     "front": "¿Qué es una antena dipolo de media onda?",
+     "back": "Una antena de dos conductores con largo total de media longitud de onda, con impedancia cercana a 73 Ω."
+    },
+    {
+     "front": "¿Cómo se calcula la longitud de onda?",
+     "back": "λ = c/f; a 300 MHz es 1 m."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Laboratorio de Telecomunicaciones",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "20 dBm equivalen a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "20 mW"
+        },
+        {
+         "key": "b",
+         "text": "100 mW"
+        },
+        {
+         "key": "c",
+         "text": "1 W"
+        },
+        {
+         "key": "d",
+         "text": "2 W"
+        }
+       ],
+       "answer": "b",
+       "explanation": "10^(20/10) = 100 mW.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un dipolo de media onda para 150 MHz mide aproximadamente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,5 m"
+        },
+        {
+         "key": "b",
+         "text": "1 m"
+        },
+        {
+         "key": "c",
+         "text": "2 m"
+        },
+        {
+         "key": "d",
+         "text": "15 cm"
+        }
+       ],
+       "answer": "b",
+       "explanation": "λ = 3×10⁸/1,5×10⁸ = 2 m; λ/2 = 1 m.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un VSWR de 1:1 indica:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Toda la potencia se refleja"
+        },
+        {
+         "key": "b",
+         "text": "Adaptación perfecta"
+        },
+        {
+         "key": "c",
+         "text": "Cable cortado"
+        },
+        {
+         "key": "d",
+         "text": "Antena en cortocircuito"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Sin reflexión.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para localizar un corte en un tendido de fibra óptica se usa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un multímetro"
+        },
+        {
+         "key": "b",
+         "text": "Un OTDR"
+        },
+        {
+         "key": "c",
+         "text": "Un osciloscopio de audio"
+        },
+        {
+         "key": "d",
+         "text": "Un analizador lógico"
+        }
+       ],
+       "answer": "b",
+       "explanation": "OTDR.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué indica un diagrama de ojo cerrado.",
+       "options": null,
+       "answer": null,
+       "explanation": "Que el ruido, la interferencia entre símbolos o las fluctuaciones de tiempo son tan grandes que el receptor no puede distinguir bien un 1 de un 0, y la tasa de error de bit será alta."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Litigación Oral",
    "cards": [
     {
@@ -20262,6 +29697,191 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "La apertura presenta la teoría del caso y anuncia lo que la prueba demostrará. La clausura argumenta sobre la prueba ya rendida, la conecta con la teoría del caso y pide una decisión concreta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Mecánica",
+   "cards": [
+    {
+     "front": "¿Qué es el trabajo de una fuerza constante?",
+     "back": "W = F·d·cos θ, con θ el ángulo entre la fuerza y el desplazamiento; se mide en joules."
+    },
+    {
+     "front": "¿Qué es la energía cinética?",
+     "back": "K = ½mv²."
+    },
+    {
+     "front": "¿Qué dice el teorema trabajo-energía?",
+     "back": "El trabajo neto sobre un cuerpo es igual a su cambio de energía cinética."
+    },
+    {
+     "front": "¿Qué es la energía potencial gravitatoria?",
+     "back": "U = mgh, medida respecto de un nivel de referencia."
+    },
+    {
+     "front": "¿Cuándo se conserva la energía mecánica?",
+     "back": "Cuando solo actúan fuerzas conservativas (gravedad, resorte ideal): K + U se mantiene constante."
+    },
+    {
+     "front": "¿Qué es el momentum lineal?",
+     "back": "p = mv; se conserva en un sistema si la fuerza externa neta es cero."
+    },
+    {
+     "front": "¿Qué diferencia hay entre un choque elástico e inelástico?",
+     "back": "En ambos se conserva el momentum; en el elástico también se conserva la energía cinética, en el inelástico no."
+    },
+    {
+     "front": "¿Qué es el torque?",
+     "back": "τ = r·F·sen θ: la tendencia de una fuerza a hacer girar un cuerpo en torno a un eje."
+    },
+    {
+     "front": "¿Qué condiciones cumple un cuerpo en equilibrio estático?",
+     "back": "La fuerza neta y el torque neto sobre él son cero."
+    },
+    {
+     "front": "¿Qué es la fuerza de roce cinético?",
+     "back": "f = μₖN: se opone al deslizamiento y es proporcional a la fuerza normal."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Mecánica",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un cuerpo de 2 kg se suelta desde 5 m de altura sin roce. Llega al suelo con rapidez:",
+       "options": [
+        {
+         "key": "a",
+         "text": "5 m/s"
+        },
+        {
+         "key": "b",
+         "text": "10 m/s"
+        },
+        {
+         "key": "c",
+         "text": "50 m/s"
+        },
+        {
+         "key": "d",
+         "text": "100 m/s"
+        }
+       ],
+       "answer": "b",
+       "explanation": "mgh = ½mv², v = √(2·10·5) = 10 m/s.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un carro de 3 kg a 4 m/s choca y queda pegado a otro de 1 kg en reposo. La rapidez final es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 m/s"
+        },
+        {
+         "key": "b",
+         "text": "3 m/s"
+        },
+        {
+         "key": "c",
+         "text": "4 m/s"
+        },
+        {
+         "key": "d",
+         "text": "12 m/s"
+        }
+       ],
+       "answer": "b",
+       "explanation": "3·4 = 4·v, v = 3 m/s.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una fuerza de 20 N empuja una caja 3 m en la misma dirección. El trabajo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "6,7 J"
+        },
+        {
+         "key": "b",
+         "text": "23 J"
+        },
+        {
+         "key": "c",
+         "text": "60 J"
+        },
+        {
+         "key": "d",
+         "text": "120 J"
+        }
+       ],
+       "answer": "c",
+       "explanation": "W = 20 × 3 = 60 J.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un choque en que los cuerpos quedan pegados es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Elástico"
+        },
+        {
+         "key": "b",
+         "text": "Perfectamente inelástico"
+        },
+        {
+         "key": "c",
+         "text": "Sin conservación de momentum"
+        },
+        {
+         "key": "d",
+         "text": "Imposible"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Perfectamente inelástico.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué es más fácil abrir una puerta empujando lejos de las bisagras.",
+       "options": null,
+       "answer": null,
+       "explanation": "El torque es fuerza por brazo (τ = rF). Con un brazo mayor se logra el mismo torque con menos fuerza."
       }
      ]
     }
@@ -21429,6 +31049,746 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Los betalactámicos actúan inhibiendo la síntesis del peptidoglicán de la pared celular. Los micoplasmas no tienen pared, así que el antibiótico no tiene dónde actuar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Minería de Datos",
+   "cards": [
+    {
+     "front": "¿Qué es la minería de datos?",
+     "back": "El proceso de descubrir patrones útiles y no evidentes en grandes volúmenes de datos."
+    },
+    {
+     "front": "¿Cuáles son las fases de CRISP-DM?",
+     "back": "Comprensión del negocio, comprensión de los datos, preparación, modelado, evaluación y despliegue."
+    },
+    {
+     "front": "¿Qué diferencia hay entre aprendizaje supervisado y no supervisado?",
+     "back": "El supervisado aprende de datos con etiqueta (clasificación, regresión); el no supervisado busca estructura sin etiquetas (clustering)."
+    },
+    {
+     "front": "¿Qué hace k-means?",
+     "back": "Agrupa los datos en k clusters asignando cada punto al centroide más cercano y recalculando los centroides hasta que se estabilizan."
+    },
+    {
+     "front": "¿Qué son las reglas de asociación?",
+     "back": "Reglas del tipo \"si compra A, compra B\", medidas con soporte, confianza y lift; se usan en análisis de canasta."
+    },
+    {
+     "front": "¿Qué es el soporte de una regla A → B?",
+     "back": "La proporción de transacciones que contienen A y B a la vez."
+    },
+    {
+     "front": "¿Qué es la confianza de A → B?",
+     "back": "La proporción de transacciones con A que también contienen B."
+    },
+    {
+     "front": "¿Qué es un árbol de decisión?",
+     "back": "Un modelo que divide los datos con preguntas sobre los atributos hasta llegar a hojas con una predicción."
+    },
+    {
+     "front": "¿Qué es el preprocesamiento de datos?",
+     "back": "Limpiar, completar valores faltantes, eliminar duplicados, normalizar y transformar los datos antes de modelar."
+    },
+    {
+     "front": "¿Qué es un outlier?",
+     "back": "Un dato atípico que se aleja mucho del resto; puede ser un error o un caso real importante."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Minería de Datos",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En 100 boletas, 20 tienen pan y mantequilla, y 40 tienen pan. La confianza de pan → mantequilla es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "20%"
+        },
+        {
+         "key": "b",
+         "text": "40%"
+        },
+        {
+         "key": "c",
+         "text": "50%"
+        },
+        {
+         "key": "d",
+         "text": "80%"
+        }
+       ],
+       "answer": "c",
+       "explanation": "20/40 = 50%.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Segmentar clientes sin categorías previas es un problema de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Clasificación"
+        },
+        {
+         "key": "b",
+         "text": "Regresión"
+        },
+        {
+         "key": "c",
+         "text": "Clustering"
+        },
+        {
+         "key": "d",
+         "text": "Series de tiempo"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Clustering (no supervisado).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La fase de CRISP-DM en que se limpian y transforman los datos es la de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Comprensión del negocio"
+        },
+        {
+         "key": "b",
+         "text": "Preparación de los datos"
+        },
+        {
+         "key": "c",
+         "text": "Evaluación"
+        },
+        {
+         "key": "d",
+         "text": "Despliegue"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Preparación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "k-means necesita que se defina de antemano:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Las etiquetas de cada dato"
+        },
+        {
+         "key": "b",
+         "text": "El número de clusters"
+        },
+        {
+         "key": "c",
+         "text": "Un árbol de decisión"
+        },
+        {
+         "key": "d",
+         "text": "El soporte mínimo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El valor de k.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué conviene normalizar las variables antes de aplicar k-means.",
+       "options": null,
+       "answer": null,
+       "explanation": "k-means usa distancias. Si una variable tiene una escala mucho mayor (por ejemplo, ingresos en pesos frente a edad en años), dominará la distancia y los clusters dependerán casi solo de ella. Normalizar da a cada variable un peso comparable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Modelación y Análisis de Sistemas",
+   "cards": [
+    {
+     "front": "¿Qué es un sistema lineal e invariante en el tiempo (LTI)?",
+     "back": "Uno que cumple superposición (linealidad) y cuya respuesta no depende de cuándo se aplica la entrada."
+    },
+    {
+     "front": "¿Qué es la función de transferencia?",
+     "back": "La razón entre la transformada de Laplace de la salida y la de la entrada, con condiciones iniciales nulas: G(s) = Y(s)/U(s)."
+    },
+    {
+     "front": "¿Qué son los polos de un sistema?",
+     "back": "Las raíces del denominador de la función de transferencia; determinan la estabilidad y la forma de la respuesta."
+    },
+    {
+     "front": "¿Cuándo es estable un sistema continuo LTI?",
+     "back": "Cuando todos sus polos tienen parte real negativa."
+    },
+    {
+     "front": "¿Qué es la respuesta al impulso?",
+     "back": "La salida del sistema ante un impulso unitario; su transformada es la función de transferencia."
+    },
+    {
+     "front": "¿Qué es un sistema de primer orden y su constante de tiempo?",
+     "back": "G(s) = K/(τs + 1); τ es el tiempo en que alcanza el 63% del valor final ante un escalón."
+    },
+    {
+     "front": "¿Qué parámetros definen un sistema de segundo orden?",
+     "back": "La frecuencia natural ωₙ y el factor de amortiguamiento ζ: G(s) = ωₙ²/(s² + 2ζωₙs + ωₙ²)."
+    },
+    {
+     "front": "¿Qué dice el teorema del valor final?",
+     "back": "lím t→∞ y(t) = lím s→0 s·Y(s), si el sistema es estable."
+    },
+    {
+     "front": "¿Qué es un diagrama de Bode?",
+     "back": "Gráficos de la magnitud (en dB) y la fase de la respuesta en frecuencia en función de log(ω)."
+    },
+    {
+     "front": "¿Qué es el modelo en variables de estado?",
+     "back": "ẋ = Ax + Bu, y = Cx + Du: describe el sistema con ecuaciones de primer orden en forma matricial."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Modelación y Análisis de Sistemas",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "G(s) = 5/(s + 2) tiene un polo en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "s = 5"
+        },
+        {
+         "key": "b",
+         "text": "s = −2"
+        },
+        {
+         "key": "c",
+         "text": "s = 2"
+        },
+        {
+         "key": "d",
+         "text": "s = 0"
+        }
+       ],
+       "answer": "b",
+       "explanation": "s + 2 = 0.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El valor final de la salida de G(s) = 4/(s + 2) ante un escalón unitario es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1"
+        },
+        {
+         "key": "b",
+         "text": "2"
+        },
+        {
+         "key": "c",
+         "text": "4"
+        },
+        {
+         "key": "d",
+         "text": "Infinito"
+        }
+       ],
+       "answer": "b",
+       "explanation": "lím s→0 s·(1/s)·4/(s + 2) = 2.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un sistema con polos en −1 y +3 es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Estable"
+        },
+        {
+         "key": "b",
+         "text": "Inestable"
+        },
+        {
+         "key": "c",
+         "text": "Marginalmente estable"
+        },
+        {
+         "key": "d",
+         "text": "De primer orden"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Polo con parte real positiva.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un sistema de segundo orden con ζ = 0,2:",
+       "options": [
+        {
+         "key": "a",
+         "text": "No oscila"
+        },
+        {
+         "key": "b",
+         "text": "Oscila con sobrepaso"
+        },
+        {
+         "key": "c",
+         "text": "Es inestable"
+        },
+        {
+         "key": "d",
+         "text": "Es de primer orden"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Subamortiguado.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué representa la constante de tiempo de un sistema de primer orden.",
+       "options": null,
+       "answer": null,
+       "explanation": "Indica la rapidez de respuesta: es el tiempo que tarda en alcanzar el 63% de su valor final ante un escalón. Tras unas 4 a 5 constantes de tiempo se considera que llegó al régimen permanente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Máquinas y Accionamientos Eléctricos",
+   "cards": [
+    {
+     "front": "¿Qué hace un transformador?",
+     "back": "Cambia el nivel de voltaje alterno manteniendo la potencia (menos pérdidas): V₁/V₂ = N₁/N₂."
+    },
+    {
+     "front": "¿Cómo funciona un motor de corriente continua?",
+     "back": "La corriente en la armadura dentro de un campo magnético produce un torque; el conmutador invierte la corriente para mantener el giro."
+    },
+    {
+     "front": "¿Cómo se controla la velocidad de un motor DC?",
+     "back": "Variando el voltaje de armadura, normalmente con un convertidor PWM."
+    },
+    {
+     "front": "¿Qué es el campo magnético giratorio?",
+     "back": "El campo que producen tres bobinas desfasadas 120° alimentadas con corriente trifásica; hace girar el rotor de los motores de inducción."
+    },
+    {
+     "front": "¿Cuál es la velocidad sincrónica de un motor de inducción?",
+     "back": "n_s = 120·f/p (rpm), con f la frecuencia y p el número de polos."
+    },
+    {
+     "front": "¿Qué es el deslizamiento?",
+     "back": "s = (n_s − n)/n_s: la diferencia relativa entre la velocidad sincrónica y la del rotor; sin deslizamiento no habría torque."
+    },
+    {
+     "front": "¿Qué es un variador de frecuencia (VFD)?",
+     "back": "Un convertidor que controla la velocidad de un motor de inducción variando la frecuencia y el voltaje de alimentación."
+    },
+    {
+     "front": "¿Por qué se usa un arranque estrella-triángulo?",
+     "back": "Para reducir la corriente de partida de un motor trifásico, arrancando en estrella y pasando luego a triángulo."
+    },
+    {
+     "front": "¿Qué es un motor paso a paso?",
+     "back": "Un motor que gira en pasos angulares fijos según pulsos, útil para posicionar sin sensor, como en impresoras 3D."
+    },
+    {
+     "front": "¿Qué es un servomotor?",
+     "back": "Un motor con sensor de posición y control en lazo cerrado que lleva el eje a un ángulo o velocidad indicados."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Máquinas y Accionamientos Eléctricos",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un transformador de 220 V a 12 V con 1.100 vueltas en el primario tiene en el secundario:",
+       "options": [
+        {
+         "key": "a",
+         "text": "6 vueltas"
+        },
+        {
+         "key": "b",
+         "text": "60 vueltas"
+        },
+        {
+         "key": "c",
+         "text": "120 vueltas"
+        },
+        {
+         "key": "d",
+         "text": "20.167 vueltas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1.100 × 12/220 = 60.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un motor de inducción de 4 polos a 50 Hz tiene una velocidad sincrónica de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "750 rpm"
+        },
+        {
+         "key": "b",
+         "text": "1.500 rpm"
+        },
+        {
+         "key": "c",
+         "text": "3.000 rpm"
+        },
+        {
+         "key": "d",
+         "text": "50 rpm"
+        }
+       ],
+       "answer": "b",
+       "explanation": "120 × 50/4 = 1.500 rpm.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si ese motor gira a 1.440 rpm, su deslizamiento es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "2%"
+        },
+        {
+         "key": "b",
+         "text": "4%"
+        },
+        {
+         "key": "c",
+         "text": "6%"
+        },
+        {
+         "key": "d",
+         "text": "60%"
+        }
+       ],
+       "answer": "b",
+       "explanation": "(1.500 − 1.440)/1.500 = 0,04.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para variar la velocidad de un motor de inducción de forma eficiente se usa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una resistencia en serie"
+        },
+        {
+         "key": "b",
+         "text": "Un variador de frecuencia"
+        },
+        {
+         "key": "c",
+         "text": "Un fusible"
+        },
+        {
+         "key": "d",
+         "text": "Un condensador fijo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Variador de frecuencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué un motor de inducción nunca gira exactamente a la velocidad sincrónica.",
+       "options": null,
+       "answer": null,
+       "explanation": "El torque nace de las corrientes inducidas en el rotor, que requieren que el campo giratorio corte sus conductores. Si el rotor girara igual que el campo, no habría movimiento relativo, ni corriente inducida, ni torque."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Métodos Cuantitativos",
+   "cards": [
+    {
+     "front": "¿Qué diferencia hay entre población y muestra?",
+     "back": "La población es el conjunto completo de interés; la muestra es el subconjunto que se observa para inferir sobre ella."
+    },
+    {
+     "front": "¿Qué miden la media, la mediana y la moda?",
+     "back": "El promedio, el valor central de los datos ordenados y el valor más frecuente."
+    },
+    {
+     "front": "¿Qué mide la desviación estándar?",
+     "back": "Cuánto se dispersan los datos en torno a la media."
+    },
+    {
+     "front": "¿Qué es una variable aleatoria?",
+     "back": "Una función que asigna un número a cada resultado de un experimento aleatorio."
+    },
+    {
+     "front": "¿Qué modela la distribución binomial?",
+     "back": "El número de éxitos en n ensayos independientes, cada uno con probabilidad p de éxito."
+    },
+    {
+     "front": "¿Qué propiedad tiene la distribución normal?",
+     "back": "Es simétrica en torno a la media; cerca del 68% de los datos está a una desviación estándar y el 95% a dos."
+    },
+    {
+     "front": "¿Qué dice el teorema central del límite?",
+     "back": "Que la media de muestras grandes se distribuye aproximadamente normal, aunque la población no lo sea."
+    },
+    {
+     "front": "¿Qué es un intervalo de confianza del 95%?",
+     "back": "Un rango construido con un método que, repetido muchas veces, contiene el parámetro verdadero en el 95% de los casos."
+    },
+    {
+     "front": "¿Qué es un valor p?",
+     "back": "La probabilidad de obtener un resultado tan extremo como el observado si la hipótesis nula fuera cierta."
+    },
+    {
+     "front": "¿Qué mide el coeficiente de correlación r?",
+     "back": "La fuerza y dirección de la relación lineal entre dos variables, entre −1 y 1; no implica causalidad."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Métodos Cuantitativos",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La mediana de 3, 9, 1, 7, 5 es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3"
+        },
+        {
+         "key": "b",
+         "text": "5"
+        },
+        {
+         "key": "c",
+         "text": "7"
+        },
+        {
+         "key": "d",
+         "text": "25"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ordenados: 1, 3, 5, 7, 9.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En una normal con media 100 y desviación 15, ¿qué porcentaje aproximado está entre 70 y 130?",
+       "options": [
+        {
+         "key": "a",
+         "text": "68%"
+        },
+        {
+         "key": "b",
+         "text": "95%"
+        },
+        {
+         "key": "c",
+         "text": "99,7%"
+        },
+        {
+         "key": "d",
+         "text": "50%"
+        }
+       ],
+       "answer": "b",
+       "explanation": "70 y 130 están a dos desviaciones de la media.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Con un nivel de significancia de 0,05, un valor p de 0,01 lleva a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Rechazar la hipótesis nula"
+        },
+        {
+         "key": "b",
+         "text": "Aceptar la hipótesis nula como verdadera"
+        },
+        {
+         "key": "c",
+         "text": "Repetir el experimento obligatoriamente"
+        },
+        {
+         "key": "d",
+         "text": "Nada"
+        }
+       ],
+       "answer": "a",
+       "explanation": "p < 0,05.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Se lanza una moneda 4 veces. La probabilidad de obtener exactamente 2 caras es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1/4"
+        },
+        {
+         "key": "b",
+         "text": "3/8"
+        },
+        {
+         "key": "c",
+         "text": "1/2"
+        },
+        {
+         "key": "d",
+         "text": "1/16"
+        }
+       ],
+       "answer": "b",
+       "explanation": "C(4,2)/2⁴ = 6/16 = 3/8.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué una correlación alta entre dos variables no prueba que una cause la otra.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque ambas pueden depender de una tercera variable (confusora), la relación puede ir en sentido inverso o puede ser casualidad. La causalidad se establece con experimentos controlados o diseños que descarten esas explicaciones."
       }
      ]
     }
@@ -23235,6 +33595,191 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Optimización",
+   "cards": [
+    {
+     "front": "¿Qué elementos tiene un problema de optimización?",
+     "back": "Variables de decisión, una función objetivo que se maximiza o minimiza y restricciones."
+    },
+    {
+     "front": "¿Qué es la programación lineal?",
+     "back": "Optimizar una función objetivo lineal sujeta a restricciones lineales."
+    },
+    {
+     "front": "¿Qué es la región factible?",
+     "back": "El conjunto de soluciones que cumplen todas las restricciones."
+    },
+    {
+     "front": "¿Dónde está el óptimo de un problema lineal acotado?",
+     "back": "En un vértice (punto extremo) de la región factible."
+    },
+    {
+     "front": "¿Qué hace el método simplex?",
+     "back": "Recorre vértices adyacentes de la región factible mejorando la función objetivo hasta llegar al óptimo."
+    },
+    {
+     "front": "¿Qué es el precio sombra (variable dual)?",
+     "back": "Cuánto mejora el valor óptimo si se relaja en una unidad una restricción."
+    },
+    {
+     "front": "¿Qué es la programación entera?",
+     "back": "Programación lineal con variables que deben ser enteras; se resuelve con métodos como ramificación y acotamiento."
+    },
+    {
+     "front": "¿Qué es un problema infactible y uno no acotado?",
+     "back": "Infactible: ninguna solución cumple todas las restricciones; no acotado: la función objetivo puede mejorar sin límite."
+    },
+    {
+     "front": "¿Qué es un mínimo local frente a uno global?",
+     "back": "El local es el menor valor en un vecindario; el global, el menor en todo el dominio. En problemas convexos coinciden."
+    },
+    {
+     "front": "¿Qué son las condiciones de Karush-Kuhn-Tucker (KKT)?",
+     "back": "Las condiciones necesarias de optimalidad para problemas no lineales con restricciones de desigualdad."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Optimización",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Maximizar z = 3x + 2y con x + y ≤ 4, x ≤ 3, x, y ≥ 0. El óptimo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "(0, 4) con z = 8"
+        },
+        {
+         "key": "b",
+         "text": "(3, 1) con z = 11"
+        },
+        {
+         "key": "c",
+         "text": "(3, 0) con z = 9"
+        },
+        {
+         "key": "d",
+         "text": "(4, 0) con z = 12"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Vértices: (0,0)→0, (3,0)→9, (3,1)→11, (0,4)→8; (4,0) no cumple x ≤ 3.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En programación lineal acotada y factible, el óptimo se encuentra:",
+       "options": [
+        {
+         "key": "a",
+         "text": "En el centro de la región"
+        },
+        {
+         "key": "b",
+         "text": "En un vértice"
+        },
+        {
+         "key": "c",
+         "text": "Fuera de la región"
+        },
+        {
+         "key": "d",
+         "text": "En cualquier punto"
+        }
+       ],
+       "answer": "b",
+       "explanation": "En un vértice.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si al relajar una restricción en una unidad el óptimo sube 5, el precio sombra de esa restricción es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0"
+        },
+        {
+         "key": "b",
+         "text": "1"
+        },
+        {
+         "key": "c",
+         "text": "5"
+        },
+        {
+         "key": "d",
+         "text": "−5"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Precio sombra 5.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Decidir cuántos camiones comprar requiere programación:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Lineal continua"
+        },
+        {
+         "key": "b",
+         "text": "Entera"
+        },
+        {
+         "key": "c",
+         "text": "Dinámica"
+        },
+        {
+         "key": "d",
+         "text": "Funcional"
+        }
+       ],
+       "answer": "b",
+       "explanation": "No se compran fracciones de camión.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué en un problema convexo un mínimo local es también global.",
+       "options": null,
+       "answer": null,
+       "explanation": "En una función convexa sobre un conjunto convexo, el segmento entre dos puntos queda sobre la función. Si hubiera un punto mejor que un mínimo local, el segmento hacia él tendría puntos mejores tan cerca como se quiera del mínimo local, lo que contradice que sea local."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Otorrinolaringología",
    "cards": [
     {
@@ -23456,6 +34001,191 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Si los síntomas duran más de 10 días sin mejorar, si empeoran después de una mejoría inicial (doble empeoramiento) o si al inicio hay fiebre alta con secreción purulenta y dolor facial por 3 o 4 días."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Paradigmas de Programación",
+   "cards": [
+    {
+     "front": "¿Qué es un paradigma de programación?",
+     "back": "Un estilo de organizar programas y pensar soluciones: imperativo, orientado a objetos, funcional o lógico, entre otros."
+    },
+    {
+     "front": "¿Qué caracteriza a la programación imperativa?",
+     "back": "Describe paso a paso cómo cambiar el estado del programa mediante instrucciones y asignaciones."
+    },
+    {
+     "front": "¿Qué son la clase y el objeto en la orientación a objetos?",
+     "back": "La clase es un molde que define atributos y métodos; el objeto es una instancia concreta de esa clase."
+    },
+    {
+     "front": "¿Qué es el encapsulamiento?",
+     "back": "Ocultar el estado interno de un objeto y exponer solo una interfaz pública para manipularlo."
+    },
+    {
+     "front": "¿Qué es la herencia?",
+     "back": "El mecanismo por el que una clase reutiliza y extiende los atributos y métodos de otra."
+    },
+    {
+     "front": "¿Qué es el polimorfismo?",
+     "back": "La capacidad de tratar objetos de distintas clases a través de una misma interfaz, donde cada uno responde a su manera."
+    },
+    {
+     "front": "¿Qué es una función pura?",
+     "back": "Una que, con los mismos argumentos, siempre devuelve el mismo resultado y no tiene efectos secundarios."
+    },
+    {
+     "front": "¿Qué es una función de orden superior?",
+     "back": "Una función que recibe funciones como argumentos o devuelve una función, como map, filter y reduce."
+    },
+    {
+     "front": "¿Qué es la inmutabilidad?",
+     "back": "No modificar los datos una vez creados; para cambiar algo se crea una copia nueva."
+    },
+    {
+     "front": "¿Qué caracteriza a la programación lógica?",
+     "back": "Se declaran hechos y reglas, y el sistema deduce respuestas a consultas, como en Prolog."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Paradigmas de Programación",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una función que además de calcular modifica una variable global:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Es pura"
+        },
+        {
+         "key": "b",
+         "text": "Tiene efectos secundarios"
+        },
+        {
+         "key": "c",
+         "text": "Es de orden superior"
+        },
+        {
+         "key": "d",
+         "text": "Es recursiva"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Modificar estado externo es un efecto secundario.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "`[1, 2, 3].map(x => x * 2)` devuelve:",
+       "options": [
+        {
+         "key": "a",
+         "text": "[1, 2, 3]"
+        },
+        {
+         "key": "b",
+         "text": "[2, 4, 6]"
+        },
+        {
+         "key": "c",
+         "text": "12"
+        },
+        {
+         "key": "d",
+         "text": "[3, 4, 5]"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Aplica la función a cada elemento.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Que Perro y Gato respondan cada uno a su manera al método hablar() es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Encapsulamiento"
+        },
+        {
+         "key": "b",
+         "text": "Polimorfismo"
+        },
+        {
+         "key": "c",
+         "text": "Inmutabilidad"
+        },
+        {
+         "key": "d",
+         "text": "Composición"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Misma interfaz, distinta respuesta.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El lenguaje Prolog pertenece al paradigma:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Imperativo"
+        },
+        {
+         "key": "b",
+         "text": "Funcional"
+        },
+        {
+         "key": "c",
+         "text": "Lógico"
+        },
+        {
+         "key": "d",
+         "text": "Orientado a objetos"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Programación lógica.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué la inmutabilidad facilita la programación concurrente.",
+       "options": null,
+       "answer": null,
+       "explanation": "Si los datos no cambian, varios hilos pueden leerlos al mismo tiempo sin riesgo de que uno vea un estado a medio modificar por otro. Se evitan condiciones de carrera y la necesidad de bloqueos."
       }
      ]
     }
@@ -24354,6 +35084,191 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Portafolio de Proyectos",
+   "cards": [
+    {
+     "front": "¿Qué diferencia hay entre proyecto, programa y portafolio?",
+     "back": "El proyecto es un esfuerzo temporal con un resultado único; el programa agrupa proyectos relacionados; el portafolio reúne proyectos y programas para lograr objetivos estratégicos."
+    },
+    {
+     "front": "¿Qué es la gestión de portafolio?",
+     "back": "Seleccionar, priorizar y equilibrar los proyectos de una organización según su aporte a la estrategia y los recursos disponibles."
+    },
+    {
+     "front": "¿Qué es la triple restricción?",
+     "back": "Alcance, tiempo y costo: cambiar uno afecta a los otros y a la calidad."
+    },
+    {
+     "front": "¿Qué es el PMBOK?",
+     "back": "La guía del PMI con buenas prácticas de dirección de proyectos."
+    },
+    {
+     "front": "¿Qué es una EDT (WBS)?",
+     "back": "La estructura de desglose del trabajo: la descomposición jerárquica del alcance en entregables y paquetes de trabajo."
+    },
+    {
+     "front": "¿Qué es la ruta crítica?",
+     "back": "La secuencia más larga de actividades dependientes; cualquier retraso en ella retrasa todo el proyecto."
+    },
+    {
+     "front": "¿Qué es la holgura de una actividad?",
+     "back": "Cuánto puede retrasarse sin retrasar el proyecto; en la ruta crítica es cero."
+    },
+    {
+     "front": "¿Qué es un diagrama de Gantt?",
+     "back": "Un cronograma de barras que muestra las actividades en el tiempo y sus dependencias."
+    },
+    {
+     "front": "¿Qué es el valor ganado?",
+     "back": "Una técnica que compara lo planificado, lo realizado y lo gastado para medir avance y desviaciones de costo y plazo."
+    },
+    {
+     "front": "¿Qué es una matriz de riesgos?",
+     "back": "Una tabla que clasifica riesgos según probabilidad e impacto para decidir cuáles atender primero."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Portafolio de Proyectos",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un proyecto tiene las actividades A (3 días) → B (4 días) y, en paralelo, C (5 días); ambas ramas terminan en D (2 días). La duración mínima es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "7 días"
+        },
+        {
+         "key": "b",
+         "text": "9 días"
+        },
+        {
+         "key": "c",
+         "text": "14 días"
+        },
+        {
+         "key": "d",
+         "text": "5 días"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ruta A-B-D = 9; ruta C-D = 7.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En ese proyecto, la holgura de C es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0 días"
+        },
+        {
+         "key": "b",
+         "text": "2 días"
+        },
+        {
+         "key": "c",
+         "text": "5 días"
+        },
+        {
+         "key": "d",
+         "text": "7 días"
+        }
+       ],
+       "answer": "b",
+       "explanation": "A+B = 7 frente a C = 5.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Elegir entre diez proyectos posibles cuáles financiar según la estrategia es gestión de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Proyecto"
+        },
+        {
+         "key": "b",
+         "text": "Portafolio"
+        },
+        {
+         "key": "c",
+         "text": "Calidad"
+        },
+        {
+         "key": "d",
+         "text": "Adquisiciones"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Portafolio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Si se amplía el alcance sin más plazo ni presupuesto, por la triple restricción lo más probable es que:",
+       "options": [
+        {
+         "key": "a",
+         "text": "No pase nada"
+        },
+        {
+         "key": "b",
+         "text": "Se afecte la calidad o se incumplan plazo y costo"
+        },
+        {
+         "key": "c",
+         "text": "Baje el costo"
+        },
+        {
+         "key": "d",
+         "text": "Mejore la calidad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los tres lados están ligados.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué es la ruta crítica y por qué importa vigilarla.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es la cadena más larga de actividades dependientes y fija la duración del proyecto. Como sus actividades no tienen holgura, cualquier atraso en ellas atrasa el término, así que concentran el seguimiento."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Principios Fundamentales del Derecho Penal y de la Pena",
    "cards": [
     {
@@ -24798,6 +35713,746 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Discusión (demanda, contestación, réplica y dúplica), conciliación obligatoria, prueba (auto de prueba y término probatorio), observaciones a la prueba, citación para oír sentencia y sentencia definitiva."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Procesamiento de Señales e Imágenes",
+   "cards": [
+    {
+     "front": "¿Qué dice el teorema de muestreo de Nyquist-Shannon?",
+     "back": "Para reconstruir una señal, la frecuencia de muestreo debe ser mayor que el doble de su frecuencia máxima."
+    },
+    {
+     "front": "¿Qué es el aliasing?",
+     "back": "La distorsión que aparece al muestrear por debajo de la frecuencia de Nyquist: frecuencias altas se confunden con bajas."
+    },
+    {
+     "front": "¿Qué hace la transformada de Fourier?",
+     "back": "Descompone una señal en sus componentes de frecuencia."
+    },
+    {
+     "front": "¿Qué es la FFT?",
+     "back": "La transformada rápida de Fourier: un algoritmo que calcula la DFT en O(N log N) en vez de O(N²)."
+    },
+    {
+     "front": "¿Qué es la convolución?",
+     "back": "La operación que da la salida de un sistema LTI: la entrada convolucionada con la respuesta al impulso."
+    },
+    {
+     "front": "¿Qué diferencia hay entre filtros pasa bajos, pasa altos y pasa banda?",
+     "back": "Dejan pasar, respectivamente, las frecuencias bajas, las altas, o un rango intermedio."
+    },
+    {
+     "front": "¿Qué diferencia hay entre filtros FIR e IIR?",
+     "back": "El FIR tiene respuesta al impulso finita, sin realimentación y siempre estable; el IIR usa realimentación, es más eficiente pero puede ser inestable."
+    },
+    {
+     "front": "¿Qué es una imagen digital?",
+     "back": "Una matriz de píxeles; en escala de grises cada píxel es una intensidad y en color tiene tres canales (RGB)."
+    },
+    {
+     "front": "¿Qué hace un filtro de media en una imagen?",
+     "back": "Reemplaza cada píxel por el promedio de sus vecinos; suaviza y reduce ruido, pero difumina bordes."
+    },
+    {
+     "front": "¿Qué hace el operador de Sobel?",
+     "back": "Aproxima el gradiente de la imagen para detectar bordes."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Procesamiento de Señales e Imágenes",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Para muestrear audio con componentes hasta 20 kHz se necesita una frecuencia de muestreo mayor que:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 kHz"
+        },
+        {
+         "key": "b",
+         "text": "20 kHz"
+        },
+        {
+         "key": "c",
+         "text": "40 kHz"
+        },
+        {
+         "key": "d",
+         "text": "100 kHz"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Más del doble de 20 kHz.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una señal de 7 kHz muestreada a 10 kHz aparece como una de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3 kHz"
+        },
+        {
+         "key": "b",
+         "text": "7 kHz"
+        },
+        {
+         "key": "c",
+         "text": "10 kHz"
+        },
+        {
+         "key": "d",
+         "text": "17 kHz"
+        }
+       ],
+       "answer": "a",
+       "explanation": "|7 − 10| = 3 kHz, por aliasing.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para eliminar el zumbido de 50 Hz de la red en una señal se usa un filtro:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Pasa altos de 1 kHz"
+        },
+        {
+         "key": "b",
+         "text": "Rechaza banda (notch) en 50 Hz"
+        },
+        {
+         "key": "c",
+         "text": "Pasa bajos de 10 Hz"
+        },
+        {
+         "key": "d",
+         "text": "Ninguno"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Notch.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para reducir el ruido de \"sal y pimienta\" en una imagen conviene el filtro de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Mediana"
+        },
+        {
+         "key": "b",
+         "text": "Sobel"
+        },
+        {
+         "key": "c",
+         "text": "Pasa altos"
+        },
+        {
+         "key": "d",
+         "text": "Laplaciano"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La mediana descarta valores extremos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué un filtro FIR siempre es estable.",
+       "options": null,
+       "answer": null,
+       "explanation": "Su salida depende solo de un número finito de entradas presentes y pasadas, sin realimentar salidas. Una entrada acotada produce una suma finita de términos acotados, así que la salida es acotada. No tiene polos fuera del origen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Programación Básica de Dispositivos Electrónicos",
+   "cards": [
+    {
+     "front": "¿Qué es un microcontrolador?",
+     "back": "Un circuito integrado con procesador, memoria y periféricos de entrada y salida en un solo chip, como el de un Arduino."
+    },
+    {
+     "front": "¿Qué hacen las funciones setup() y loop() en Arduino?",
+     "back": "setup() se ejecuta una vez al encender, para configurar; loop() se repite indefinidamente con el programa principal."
+    },
+    {
+     "front": "¿Qué hace pinMode(pin, OUTPUT)?",
+     "back": "Configura un pin digital como salida, para encender o apagar algo con digitalWrite."
+    },
+    {
+     "front": "¿Qué diferencia hay entre una señal digital y una analógica?",
+     "back": "La digital toma solo dos valores (alto o bajo); la analógica puede tomar infinitos valores en un rango."
+    },
+    {
+     "front": "¿Qué devuelve analogRead en un Arduino Uno?",
+     "back": "Un valor entre 0 y 1023, que corresponde a 0 V y 5 V con un conversor de 10 bits."
+    },
+    {
+     "front": "¿Qué es PWM?",
+     "back": "Modulación por ancho de pulso: una señal digital que alterna rápido entre alto y bajo, cuyo ciclo de trabajo simula un voltaje promedio."
+    },
+    {
+     "front": "¿Por qué un LED necesita una resistencia en serie?",
+     "back": "Para limitar la corriente; sin ella el LED o el pin pueden dañarse."
+    },
+    {
+     "front": "¿Qué es una resistencia pull-up?",
+     "back": "Una resistencia que mantiene una entrada en nivel alto cuando el botón no está presionado, evitando lecturas al aire."
+    },
+    {
+     "front": "¿Qué es el rebote (bounce) de un botón?",
+     "back": "Las oscilaciones mecánicas al presionarlo, que generan varias lecturas; se corrige con un retardo o lógica antirrebote."
+    },
+    {
+     "front": "¿Para qué sirve la comunicación serial?",
+     "back": "Para enviar y recibir datos entre el microcontrolador y el computador u otros dispositivos, por ejemplo con Serial.println."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Programación Básica de Dispositivos Electrónicos",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Si analogRead devuelve 512 en un Arduino Uno a 5 V, el voltaje es cerca de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 V"
+        },
+        {
+         "key": "b",
+         "text": "2,5 V"
+        },
+        {
+         "key": "c",
+         "text": "5 V"
+        },
+        {
+         "key": "d",
+         "text": "512 V"
+        }
+       ],
+       "answer": "b",
+       "explanation": "512/1023 × 5 ≈ 2,5 V.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Para variar el brillo de un LED se usa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "digitalRead"
+        },
+        {
+         "key": "b",
+         "text": "analogWrite con PWM"
+        },
+        {
+         "key": "c",
+         "text": "Serial.begin"
+        },
+        {
+         "key": "d",
+         "text": "delay solamente"
+        }
+       ],
+       "answer": "b",
+       "explanation": "PWM simula un voltaje promedio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un LED rojo (2 V, 20 mA) en un pin de 5 V necesita una resistencia de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "15 Ω"
+        },
+        {
+         "key": "b",
+         "text": "150 Ω"
+        },
+        {
+         "key": "c",
+         "text": "1.500 Ω"
+        },
+        {
+         "key": "d",
+         "text": "No necesita"
+        }
+       ],
+       "answer": "b",
+       "explanation": "R = (5 − 2)/0,02 = 150 Ω.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La función que se repite indefinidamente en Arduino es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "setup()"
+        },
+        {
+         "key": "b",
+         "text": "main()"
+        },
+        {
+         "key": "c",
+         "text": "loop()"
+        },
+        {
+         "key": "d",
+         "text": "repeat()"
+        }
+       ],
+       "answer": "c",
+       "explanation": "loop().",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué problema causa el rebote de un botón y una forma de evitarlo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Al presionar, el contacto oscila unos milisegundos y el programa puede contar varias pulsaciones. Se evita ignorando cambios durante un tiempo corto (por ejemplo, 50 ms) tras detectar uno, o con un filtro RC por hardware."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Programación en Lenguajes de Alto Nivel",
+   "cards": [
+    {
+     "front": "¿Qué es un lenguaje de alto nivel?",
+     "back": "Un lenguaje cercano al lenguaje humano, que abstrae los detalles del hardware, como Python, Java o C++."
+    },
+    {
+     "front": "¿Qué diferencia hay entre tipado estático y dinámico?",
+     "back": "En el estático el tipo de cada variable se fija al compilar (Java, C); en el dinámico se determina al ejecutar (Python)."
+    },
+    {
+     "front": "¿Qué es una clase en Python?",
+     "back": "Una plantilla para crear objetos con atributos y métodos; se define con class y su constructor es __init__."
+    },
+    {
+     "front": "¿Qué es una excepción?",
+     "back": "Un evento que interrumpe el flujo normal por un error; se maneja con try y except."
+    },
+    {
+     "front": "¿Qué es un diccionario en Python?",
+     "back": "Una colección de pares clave-valor con búsqueda rápida por clave, como {\"V\": 5}."
+    },
+    {
+     "front": "¿Qué es una list comprehension?",
+     "back": "Una forma compacta de crear listas: [x**2 for x in range(5)]."
+    },
+    {
+     "front": "¿Para qué sirve NumPy?",
+     "back": "Para trabajar con arreglos numéricos y operaciones vectorizadas de forma eficiente."
+    },
+    {
+     "front": "¿Para qué sirve matplotlib?",
+     "back": "Para generar gráficos en Python, como señales en función del tiempo."
+    },
+    {
+     "front": "¿Qué es un módulo?",
+     "back": "Un archivo con código reutilizable que se incorpora con import."
+    },
+    {
+     "front": "¿Cómo se lee un archivo de texto en Python?",
+     "back": "with open(\"datos.txt\") as f: contenido = f.read(); el with cierra el archivo al terminar."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Programación en Lenguajes de Alto Nivel",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "`[x * 2 for x in range(3)]` produce:",
+       "options": [
+        {
+         "key": "a",
+         "text": "[0, 2, 4]"
+        },
+        {
+         "key": "b",
+         "text": "[2, 4, 6]"
+        },
+        {
+         "key": "c",
+         "text": "[0, 1, 2]"
+        },
+        {
+         "key": "d",
+         "text": "6"
+        }
+       ],
+       "answer": "a",
+       "explanation": "range(3) es 0, 1, 2.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Dado `r = {\"R1\": 100, \"R2\": 220}`, `r[\"R2\"]` vale:",
+       "options": [
+        {
+         "key": "a",
+         "text": "100"
+        },
+        {
+         "key": "b",
+         "text": "220"
+        },
+        {
+         "key": "c",
+         "text": "\"R2\""
+        },
+        {
+         "key": "d",
+         "text": "Error"
+        }
+       ],
+       "answer": "b",
+       "explanation": "220.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para capturar una división por cero sin que el programa se caiga se usa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "if/else"
+        },
+        {
+         "key": "b",
+         "text": "try/except"
+        },
+        {
+         "key": "c",
+         "text": "import"
+        },
+        {
+         "key": "d",
+         "text": "return"
+        }
+       ],
+       "answer": "b",
+       "explanation": "try/except.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La biblioteca más usada para operaciones con arreglos numéricos en Python es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "NumPy"
+        },
+        {
+         "key": "b",
+         "text": "Flask"
+        },
+        {
+         "key": "c",
+         "text": "Django"
+        },
+        {
+         "key": "d",
+         "text": "Requests"
+        }
+       ],
+       "answer": "a",
+       "explanation": "NumPy.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Escribe una función en Python que reciba voltaje y corriente y devuelva la resistencia, controlando que la corriente no sea cero.",
+       "options": null,
+       "answer": null,
+       "explanation": "Por ejemplo: def resistencia(v, i): if i == 0: raise ValueError(\"La corriente no puede ser cero\") y luego return v / i."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Proyectos y Normativa Electrónica",
+   "cards": [
+    {
+     "front": "¿Qué organismo fiscaliza las instalaciones eléctricas en Chile?",
+     "back": "La Superintendencia de Electricidad y Combustibles (SEC)."
+    },
+    {
+     "front": "¿Qué regula el Pliego Técnico Normativo RIC de la SEC?",
+     "back": "Las exigencias de diseño y ejecución de las instalaciones de consumo eléctrico, que reemplazaron a la antigua NCh Elec. 4/2003."
+    },
+    {
+     "front": "¿Qué es la declaración TE1?",
+     "back": "La comunicación de una instalación eléctrica interior a la SEC, firmada por un instalador autorizado."
+    },
+    {
+     "front": "¿Qué es la compatibilidad electromagnética (EMC)?",
+     "back": "La capacidad de un equipo de funcionar sin causar ni sufrir interferencias electromagnéticas inaceptables."
+    },
+    {
+     "front": "¿Qué es la puesta a tierra y para qué sirve?",
+     "back": "La conexión de las partes metálicas a tierra, que protege a las personas de descargas ante una falla de aislamiento."
+    },
+    {
+     "front": "¿Qué hace un interruptor diferencial?",
+     "back": "Desconecta el circuito cuando detecta una fuga de corriente a tierra, típicamente de 30 mA, protegiendo a las personas."
+    },
+    {
+     "front": "¿Qué hace un disyuntor termomagnético?",
+     "back": "Protege los conductores contra sobrecargas (parte térmica) y cortocircuitos (parte magnética)."
+    },
+    {
+     "front": "¿Qué es la certificación de productos eléctricos en Chile?",
+     "back": "La exigencia de que ciertos productos tengan un sello de certificación SEC antes de venderse."
+    },
+    {
+     "front": "¿Qué regula la Subtel?",
+     "back": "Las telecomunicaciones, incluida la homologación de equipos que emiten radiofrecuencia."
+    },
+    {
+     "front": "¿Qué es la directiva RoHS?",
+     "back": "Una norma europea que restringe sustancias peligrosas como plomo y mercurio en equipos electrónicos, adoptada como referencia internacional."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Proyectos y Normativa Electrónica",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El organismo que fiscaliza las instalaciones eléctricas en Chile es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Subtel"
+        },
+        {
+         "key": "b",
+         "text": "SEC"
+        },
+        {
+         "key": "c",
+         "text": "CNE"
+        },
+        {
+         "key": "d",
+         "text": "SMA"
+        }
+       ],
+       "answer": "b",
+       "explanation": "SEC.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La protección que actúa ante una fuga de corriente a tierra de 30 mA es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Disyuntor termomagnético"
+        },
+        {
+         "key": "b",
+         "text": "Interruptor diferencial"
+        },
+        {
+         "key": "c",
+         "text": "Fusible"
+        },
+        {
+         "key": "d",
+         "text": "Pararrayos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Diferencial.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un cortocircuito en un enchufe lo despeja principalmente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El diferencial"
+        },
+        {
+         "key": "b",
+         "text": "La parte magnética del disyuntor"
+        },
+        {
+         "key": "c",
+         "text": "La puesta a tierra"
+        },
+        {
+         "key": "d",
+         "text": "El medidor"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Disparo magnético instantáneo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un equipo inalámbrico que se venderá en Chile debe homologarse ante:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La SEC"
+        },
+        {
+         "key": "b",
+         "text": "La Subtel"
+        },
+        {
+         "key": "c",
+         "text": "El SII"
+        },
+        {
+         "key": "d",
+         "text": "El INAPI"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Subtel.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué una carcasa metálica debe conectarse a tierra.",
+       "options": null,
+       "answer": null,
+       "explanation": "Si un cable interno toca la carcasa, la corriente se va a tierra por el conductor de protección en vez de pasar por la persona que la toque. Esa fuga además hace actuar al diferencial o al disyuntor y corta el circuito."
       }
      ]
     }
@@ -25278,6 +36933,191 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Química",
+   "cards": [
+    {
+     "front": "¿Qué partículas forman el átomo?",
+     "back": "Protones y neutrones en el núcleo, y electrones alrededor."
+    },
+    {
+     "front": "¿Qué indica el número atómico?",
+     "back": "El número de protones del átomo, que define el elemento."
+    },
+    {
+     "front": "¿Qué es la configuración electrónica?",
+     "back": "La distribución de los electrones en niveles y subniveles de energía, como 1s² 2s² 2p⁶."
+    },
+    {
+     "front": "¿Qué diferencia hay entre enlace iónico y covalente?",
+     "back": "En el iónico un átomo cede electrones a otro (NaCl); en el covalente comparten electrones (H₂O)."
+    },
+    {
+     "front": "¿Qué es un enlace metálico y qué propiedad explica?",
+     "back": "Un mar de electrones compartidos entre cationes metálicos; explica la conductividad eléctrica de los metales."
+    },
+    {
+     "front": "¿Qué es un semiconductor desde la química?",
+     "back": "Un material, como el silicio, cuya conductividad está entre la de un metal y un aislante y aumenta con la temperatura o el dopaje."
+    },
+    {
+     "front": "¿Qué es el dopaje tipo n y tipo p?",
+     "back": "Agregar al silicio átomos con un electrón de más (fósforo, tipo n) o de menos (boro, tipo p)."
+    },
+    {
+     "front": "¿Qué es una reacción de oxidación-reducción?",
+     "back": "Una transferencia de electrones: la especie que los pierde se oxida y la que los gana se reduce."
+    },
+    {
+     "front": "¿Cómo funciona una pila galvánica?",
+     "back": "Una reacción redox espontánea genera corriente: el ánodo se oxida y el cátodo se reduce."
+    },
+    {
+     "front": "¿Qué es la electrólisis?",
+     "back": "Usar corriente eléctrica para forzar una reacción redox no espontánea, como separar el agua en hidrógeno y oxígeno."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Química",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El silicio dopado con fósforo es un semiconductor:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Tipo n"
+        },
+        {
+         "key": "b",
+         "text": "Tipo p"
+        },
+        {
+         "key": "c",
+         "text": "Intrínseco"
+        },
+        {
+         "key": "d",
+         "text": "Aislante"
+        }
+       ],
+       "answer": "a",
+       "explanation": "El fósforo aporta un electrón extra.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El cloruro de sodio (NaCl) tiene enlace:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Covalente"
+        },
+        {
+         "key": "b",
+         "text": "Iónico"
+        },
+        {
+         "key": "c",
+         "text": "Metálico"
+        },
+        {
+         "key": "d",
+         "text": "De hidrógeno"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Iónico.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "En una pila, el electrodo donde ocurre la oxidación es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cátodo"
+        },
+        {
+         "key": "b",
+         "text": "Ánodo"
+        },
+        {
+         "key": "c",
+         "text": "Puente salino"
+        },
+        {
+         "key": "d",
+         "text": "Electrolito"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ánodo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un átomo con número atómico 6 es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Oxígeno"
+        },
+        {
+         "key": "b",
+         "text": "Carbono"
+        },
+        {
+         "key": "c",
+         "text": "Nitrógeno"
+        },
+        {
+         "key": "d",
+         "text": "Silicio"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Carbono.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué los metales conducen la electricidad.",
+       "options": null,
+       "answer": null,
+       "explanation": "En el enlace metálico los electrones de valencia no pertenecen a un átomo en particular, sino que se mueven libremente por toda la red. Al aplicar un voltaje, esos electrones se desplazan y forman la corriente."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Química General y Orgánica",
    "cards": [
     {
@@ -25531,6 +37371,191 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Se multiplica por el número de Avogadro: $0{,}5\\ \\mathrm{mol} \\times 6{,}022\\cdot10^{23}\\ \\mathrm{mol^{-1}} = 3{,}011\\cdot10^{23}$ moléculas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Química y Ambiente",
+   "cards": [
+    {
+     "front": "¿Qué es un mol?",
+     "back": "La cantidad de sustancia que contiene 6,022 × 10²³ entidades (número de Avogadro)."
+    },
+    {
+     "front": "¿Cómo se calcula el número de moles?",
+     "back": "n = masa / masa molar."
+    },
+    {
+     "front": "¿Qué es la molaridad?",
+     "back": "Los moles de soluto por litro de solución (mol/L)."
+    },
+    {
+     "front": "¿Qué es el pH?",
+     "back": "−log[H⁺]; menor que 7 es ácido, 7 es neutro y mayor que 7 es básico a 25 °C."
+    },
+    {
+     "front": "¿Qué es una reacción redox?",
+     "back": "Una reacción en que una especie se oxida (pierde electrones) y otra se reduce (gana electrones)."
+    },
+    {
+     "front": "¿Qué dice la ley de los gases ideales?",
+     "back": "PV = nRT, con R = 0,082 atm·L/(mol·K)."
+    },
+    {
+     "front": "¿Qué es el efecto invernadero?",
+     "back": "La retención de calor en la atmósfera por gases como CO₂, CH₄ y vapor de agua, que absorben la radiación infrarroja emitida por la Tierra."
+    },
+    {
+     "front": "¿Qué causa la lluvia ácida?",
+     "back": "Los óxidos de azufre y nitrógeno emitidos por la combustión, que forman ácido sulfúrico y nítrico en la atmósfera."
+    },
+    {
+     "front": "¿Qué daña la capa de ozono?",
+     "back": "Los clorofluorocarbonos (CFC), que liberan cloro en la estratósfera; el Protocolo de Montreal los restringió."
+    },
+    {
+     "front": "¿Qué es el MP2,5?",
+     "back": "Material particulado de diámetro menor a 2,5 micrómetros, que penetra profundamente en los pulmones y es un contaminante crítico en ciudades del sur de Chile."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Química y Ambiente",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Cuántos moles hay en 36 g de agua (masa molar 18 g/mol)?",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,5"
+        },
+        {
+         "key": "b",
+         "text": "1"
+        },
+        {
+         "key": "c",
+         "text": "2"
+        },
+        {
+         "key": "d",
+         "text": "18"
+        }
+       ],
+       "answer": "c",
+       "explanation": "36/18 = 2 mol.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una solución con [H⁺] = 10⁻³ M tiene pH:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3 y es ácida"
+        },
+        {
+         "key": "b",
+         "text": "3 y es básica"
+        },
+        {
+         "key": "c",
+         "text": "11 y es básica"
+        },
+        {
+         "key": "d",
+         "text": "7 y es neutra"
+        }
+       ],
+       "answer": "a",
+       "explanation": "pH = −log(10⁻³) = 3, ácido.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Se disuelven 0,5 mol de NaCl en 250 mL de solución. La molaridad es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,125 M"
+        },
+        {
+         "key": "b",
+         "text": "0,5 M"
+        },
+        {
+         "key": "c",
+         "text": "2 M"
+        },
+        {
+         "key": "d",
+         "text": "125 M"
+        }
+       ],
+       "answer": "c",
+       "explanation": "0,5 mol / 0,25 L = 2 M.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El principal gas de efecto invernadero emitido por la quema de combustibles fósiles es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "O₂"
+        },
+        {
+         "key": "b",
+         "text": "N₂"
+        },
+        {
+         "key": "c",
+         "text": "CO₂"
+        },
+        {
+         "key": "d",
+         "text": "Ar"
+        }
+       ],
+       "answer": "c",
+       "explanation": "CO₂.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué la calefacción a leña empeora la calidad del aire en ciudades como Temuco o Coyhaique.",
+       "options": null,
+       "answer": null,
+       "explanation": "La combustión de leña, sobre todo húmeda, emite mucho material particulado fino (MP2,5). En invierno el aire frío y la inversión térmica impiden que se disperse, así que se acumula cerca del suelo y supera las normas de calidad."
       }
      ]
     }
@@ -26015,6 +38040,191 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Redes de Datos Industriales",
+   "cards": [
+    {
+     "front": "¿Qué es una red industrial?",
+     "back": "Una red de comunicación que conecta sensores, actuadores, PLC y sistemas de supervisión en una planta, con exigencias de tiempo real y robustez."
+    },
+    {
+     "front": "¿Qué niveles tiene la pirámide de automatización?",
+     "back": "Campo (sensores y actuadores), control (PLC), supervisión (SCADA), gestión de planta (MES) y gestión empresarial (ERP)."
+    },
+    {
+     "front": "¿Qué es un PLC?",
+     "back": "Un controlador lógico programable: un computador industrial robusto que ejecuta en ciclos la lógica de control de un proceso."
+    },
+    {
+     "front": "¿Qué es SCADA?",
+     "back": "Un sistema de supervisión, control y adquisición de datos que permite monitorear y operar un proceso desde una interfaz central."
+    },
+    {
+     "front": "¿Qué es Modbus?",
+     "back": "Un protocolo industrial abierto de tipo maestro-esclavo, en versiones serial (RTU sobre RS-485) y TCP sobre Ethernet."
+    },
+    {
+     "front": "¿Qué es RS-485?",
+     "back": "Un estándar de transmisión serial diferencial que soporta varios dispositivos en un bus y distancias de hasta unos 1.200 m."
+    },
+    {
+     "front": "¿Qué es Profibus y Profinet?",
+     "back": "Profibus es un bus de campo serial muy usado en automatización; Profinet es su sucesor sobre Ethernet industrial."
+    },
+    {
+     "front": "¿Qué es el lazo de corriente 4-20 mA?",
+     "back": "Una señal analógica en que 4 mA representa el mínimo y 20 mA el máximo; 0 mA indica cable cortado."
+    },
+    {
+     "front": "¿Qué es el determinismo en una red industrial?",
+     "back": "La garantía de que los mensajes llegan en un tiempo máximo conocido, clave para el control en tiempo real."
+    },
+    {
+     "front": "¿Qué es OPC UA?",
+     "back": "Un estándar de comunicación industrial independiente del fabricante, con modelo de datos y seguridad integrados, base de la industria 4.0."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Redes de Datos Industriales",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un transmisor 4-20 mA de 0 a 100 °C marca 12 mA. La temperatura es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "25 °C"
+        },
+        {
+         "key": "b",
+         "text": "50 °C"
+        },
+        {
+         "key": "c",
+         "text": "60 °C"
+        },
+        {
+         "key": "d",
+         "text": "75 °C"
+        }
+       ],
+       "answer": "b",
+       "explanation": "(12 − 4)/16 = 50%.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El sistema desde el que un operador supervisa toda la planta en pantallas es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "PLC"
+        },
+        {
+         "key": "b",
+         "text": "SCADA"
+        },
+        {
+         "key": "c",
+         "text": "RS-485"
+        },
+        {
+         "key": "d",
+         "text": "ERP"
+        }
+       ],
+       "answer": "b",
+       "explanation": "SCADA.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Modbus RTU se transmite comúnmente sobre:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Wi-Fi"
+        },
+        {
+         "key": "b",
+         "text": "RS-485"
+        },
+        {
+         "key": "c",
+         "text": "USB"
+        },
+        {
+         "key": "d",
+         "text": "Bluetooth"
+        }
+       ],
+       "answer": "b",
+       "explanation": "RS-485.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Que la señal 4-20 mA comience en 4 mA y no en 0 permite:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ahorrar energía"
+        },
+        {
+         "key": "b",
+         "text": "Detectar un cable cortado"
+        },
+        {
+         "key": "c",
+         "text": "Aumentar la velocidad"
+        },
+        {
+         "key": "d",
+         "text": "Usar menos cables"
+        }
+       ],
+       "answer": "b",
+       "explanation": "0 mA indica falla.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué el determinismo es más importante en una red industrial que en una red de oficina.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque en una planta un mensaje de control que llega tarde puede provocar una falla, un producto defectuoso o un accidente, por ejemplo al detener una máquina. En una oficina un retraso solo hace más lenta una descarga."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Responsabilidad Extracontractual",
    "cards": [
     {
@@ -26232,6 +38442,191 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Un hecho voluntario (conducir); culpa (exceso de velocidad, infringiendo la ley de tránsito); un daño (lesiones, gastos médicos, sueldo perdido y daño moral); causalidad (las lesiones se deben al choque); y capacidad del conductor. Si concurren todos, debe indemnizar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Responsabilidad Social",
+   "cards": [
+    {
+     "front": "¿Qué es la responsabilidad social?",
+     "back": "El compromiso de personas y organizaciones de hacerse cargo de los efectos de sus decisiones sobre la sociedad y el medio ambiente."
+    },
+    {
+     "front": "¿Qué es la responsabilidad social empresarial (RSE)?",
+     "back": "La gestión de una empresa que, además de cumplir la ley y ganar dinero, considera a trabajadores, comunidad, clientes y entorno."
+    },
+    {
+     "front": "¿Qué son los grupos de interés (stakeholders)?",
+     "back": "Todos los que afectan o son afectados por una organización: trabajadores, clientes, proveedores, comunidad, Estado y accionistas."
+    },
+    {
+     "front": "¿Qué es la triple línea de resultados?",
+     "back": "Medir el desempeño en tres dimensiones: económica, social y ambiental."
+    },
+    {
+     "front": "¿Qué son los Objetivos de Desarrollo Sostenible (ODS)?",
+     "back": "Los 17 objetivos de la Agenda 2030 de Naciones Unidas, como fin de la pobreza, educación de calidad y acción por el clima."
+    },
+    {
+     "front": "¿Qué es la norma ISO 26000?",
+     "back": "Una guía internacional, no certificable, sobre responsabilidad social de las organizaciones."
+    },
+    {
+     "front": "¿Qué es un reporte de sostenibilidad?",
+     "back": "Un informe público sobre el desempeño económico, social y ambiental de una organización, por ejemplo bajo los estándares GRI."
+    },
+    {
+     "front": "¿Qué es el greenwashing?",
+     "back": "Presentar una imagen ambiental mejor de la real, con mensajes engañosos o exagerados."
+    },
+    {
+     "front": "¿Qué responsabilidad social tiene un ingeniero informático?",
+     "back": "Considerar privacidad, accesibilidad, seguridad, sesgos y efectos sociales de los sistemas que construye."
+    },
+    {
+     "front": "¿Qué es la brecha digital?",
+     "back": "La desigualdad en el acceso a internet, dispositivos y habilidades digitales entre grupos de personas o territorios."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Responsabilidad Social",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Los Objetivos de Desarrollo Sostenible de la ONU son:",
+       "options": [
+        {
+         "key": "a",
+         "text": "8"
+        },
+        {
+         "key": "b",
+         "text": "12"
+        },
+        {
+         "key": "c",
+         "text": "17"
+        },
+        {
+         "key": "d",
+         "text": "25"
+        }
+       ],
+       "answer": "c",
+       "explanation": "17.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una empresa que anuncia un producto \"100% ecológico\" sin pruebas hace:",
+       "options": [
+        {
+         "key": "a",
+         "text": "RSE"
+        },
+        {
+         "key": "b",
+         "text": "Greenwashing"
+        },
+        {
+         "key": "c",
+         "text": "Reporte GRI"
+        },
+        {
+         "key": "d",
+         "text": "Economía circular"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Greenwashing.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La triple línea de resultados mide las dimensiones:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Técnica, legal y comercial"
+        },
+        {
+         "key": "b",
+         "text": "Económica, social y ambiental"
+        },
+        {
+         "key": "c",
+         "text": "Local, nacional e internacional"
+        },
+        {
+         "key": "d",
+         "text": "Corto, mediano y largo plazo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Económica, social y ambiental.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La ISO 26000:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Es certificable"
+        },
+        {
+         "key": "b",
+         "text": "Es una guía no certificable"
+        },
+        {
+         "key": "c",
+         "text": "Es una ley chilena"
+        },
+        {
+         "key": "d",
+         "text": "Regula la contabilidad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Guía no certificable.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Da un ejemplo de cómo un sistema informático puede tener un efecto social negativo y cómo evitarlo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Por ejemplo, un modelo que selecciona postulantes a un empleo entrenado con datos históricos sesgados puede discriminar a mujeres. Se evita auditando los datos y los resultados por grupo, explicando las decisiones y manteniendo revisión humana."
       }
      ]
     }
@@ -27142,6 +39537,191 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Seminario de Licenciatura en Ingeniería",
+   "cards": [
+    {
+     "front": "¿Qué es una pregunta de investigación?",
+     "back": "La pregunta precisa que el trabajo busca responder; delimita qué se estudiará y cómo se sabrá si se respondió."
+    },
+    {
+     "front": "¿Qué es un estado del arte?",
+     "back": "La revisión crítica de lo que ya se sabe y se ha hecho sobre el tema, para ubicar el aporte del trabajo."
+    },
+    {
+     "front": "¿Dónde se buscan fuentes científicas en ingeniería?",
+     "back": "En bases como IEEE Xplore, ACM Digital Library, Scopus y Google Scholar."
+    },
+    {
+     "front": "¿Qué diferencia hay entre objetivo general y objetivos específicos?",
+     "back": "El general dice qué se quiere lograr en conjunto; los específicos son los pasos concretos y medibles para lograrlo."
+    },
+    {
+     "front": "¿Qué es una hipótesis?",
+     "back": "Una afirmación tentativa y comprobable sobre el resultado esperado."
+    },
+    {
+     "front": "¿Qué es la metodología de un trabajo?",
+     "back": "La descripción de cómo se obtendrán y analizarán los datos, con detalle suficiente para que otro pueda repetirlo."
+    },
+    {
+     "front": "¿Qué es el plagio?",
+     "back": "Presentar ideas, textos o datos ajenos como propios sin citarlos; es una falta grave de integridad académica."
+    },
+    {
+     "front": "¿Qué es una cita y una referencia?",
+     "back": "La cita marca en el texto la idea tomada de otro; la referencia da los datos completos de la fuente al final, en un formato como IEEE o APA."
+    },
+    {
+     "front": "¿Qué contiene un resumen (abstract)?",
+     "back": "En pocas líneas: problema, objetivo, método, resultados principales y conclusión."
+    },
+    {
+     "front": "¿Qué es la validez de un resultado?",
+     "back": "El grado en que el resultado mide realmente lo que dice medir y puede generalizarse."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Seminario de Licenciatura en Ingeniería",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "\"Comparar el tiempo de respuesta de dos bases de datos con 1 millón de registros\" es mejor como:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Objetivo general vago"
+        },
+        {
+         "key": "b",
+         "text": "Objetivo específico medible"
+        },
+        {
+         "key": "c",
+         "text": "Referencia"
+        },
+        {
+         "key": "d",
+         "text": "Resumen"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Concreto y medible.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La revisión de trabajos previos sobre el tema se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Metodología"
+        },
+        {
+         "key": "b",
+         "text": "Estado del arte"
+        },
+        {
+         "key": "c",
+         "text": "Hipótesis"
+        },
+        {
+         "key": "d",
+         "text": "Conclusión"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Estado del arte.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Copiar un párrafo de un paper sin citarlo, aunque se cambien algunas palabras, es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Parafraseo correcto"
+        },
+        {
+         "key": "b",
+         "text": "Plagio"
+        },
+        {
+         "key": "c",
+         "text": "Cita textual"
+        },
+        {
+         "key": "d",
+         "text": "Estado del arte"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Sigue siendo idea ajena sin atribución.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una base de datos científica especializada en ingeniería eléctrica y computación es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "IEEE Xplore"
+        },
+        {
+         "key": "b",
+         "text": "PubMed"
+        },
+        {
+         "key": "c",
+         "text": "SciELO Salud"
+        },
+        {
+         "key": "d",
+         "text": "Wikipedia"
+        }
+       ],
+       "answer": "a",
+       "explanation": "IEEE Xplore.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué la metodología debe describirse con detalle.",
+       "options": null,
+       "answer": null,
+       "explanation": "Para que otra persona pueda repetir el trabajo y verificar los resultados, y para que el lector juzgue si las conclusiones se sostienen en cómo se obtuvieron los datos."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Semiología",
    "cards": [
     {
@@ -27375,6 +39955,1116 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Las dos dan matidez. En la neumonía el frémito vocal está aumentado y se oyen crepitaciones y a veces soplo tubario, porque el pulmón condensado transmite mejor. En el derrame el frémito y el murmullo vesicular están disminuidos o abolidos, porque el líquido aísla."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Sistemas y Ecuaciones Diferenciales Lineales",
+   "cards": [
+    {
+     "front": "¿Qué es una ecuación diferencial ordinaria?",
+     "back": "Una ecuación que relaciona una función de una variable con sus derivadas."
+    },
+    {
+     "front": "¿Qué es el orden de una ecuación diferencial?",
+     "back": "El orden de la derivada más alta que aparece en ella."
+    },
+    {
+     "front": "¿Cómo se resuelve y' = ky?",
+     "back": "y = Ce^(kx): crecimiento exponencial si k > 0 y decaimiento si k < 0."
+    },
+    {
+     "front": "¿Qué es una ecuación de variables separables?",
+     "back": "Una de la forma dy/dx = g(x)h(y), que se resuelve integrando dy/h(y) = g(x)dx."
+    },
+    {
+     "front": "¿Cómo se resuelve una lineal de primer orden y' + p(x)y = q(x)?",
+     "back": "Multiplicando por el factor integrante μ = e^(∫p dx) y luego integrando (μy)' = μq."
+    },
+    {
+     "front": "¿Qué es la ecuación característica de ay'' + by' + cy = 0?",
+     "back": "ar² + br + c = 0; sus raíces determinan la forma de la solución."
+    },
+    {
+     "front": "¿Qué solución tiene si las raíces son complejas α ± βi?",
+     "back": "y = e^(αx)(C₁cos βx + C₂sen βx), una oscilación."
+    },
+    {
+     "front": "¿Qué estructura tiene la solución de una ecuación lineal no homogénea?",
+     "back": "La solución general de la homogénea más una solución particular."
+    },
+    {
+     "front": "¿Cómo se resuelve el sistema X' = AX?",
+     "back": "Con los valores y vectores propios de A: X = C₁e^(λ₁t)v₁ + C₂e^(λ₂t)v₂ si son distintos."
+    },
+    {
+     "front": "¿Para qué sirve la transformada de Laplace?",
+     "back": "Para convertir una ecuación diferencial lineal con condiciones iniciales en una ecuación algebraica más fácil de resolver."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Sistemas y Ecuaciones Diferenciales Lineales",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La solución de y' = 3y con y(0) = 2 es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "y = 3e^(2x)"
+        },
+        {
+         "key": "b",
+         "text": "y = 2e^(3x)"
+        },
+        {
+         "key": "c",
+         "text": "y = 2 + 3x"
+        },
+        {
+         "key": "d",
+         "text": "y = e^(6x)"
+        }
+       ],
+       "answer": "b",
+       "explanation": "y = Ce^(3x) y C = 2.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La ecuación característica de y'' − 5y' + 6y = 0 tiene raíces:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 y 6"
+        },
+        {
+         "key": "b",
+         "text": "2 y 3"
+        },
+        {
+         "key": "c",
+         "text": "−2 y −3"
+        },
+        {
+         "key": "d",
+         "text": "5 y 6"
+        }
+       ],
+       "answer": "b",
+       "explanation": "r² − 5r + 6 = (r − 2)(r − 3).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La ecuación y'' + 4y = 0 tiene soluciones de la forma:",
+       "options": [
+        {
+         "key": "a",
+         "text": "C₁e^(2x) + C₂e^(−2x)"
+        },
+        {
+         "key": "b",
+         "text": "C₁cos 2x + C₂sen 2x"
+        },
+        {
+         "key": "c",
+         "text": "C₁ + C₂x"
+        },
+        {
+         "key": "d",
+         "text": "e^(4x)"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Raíces ±2i, oscilación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Para resolver y' + 2y = eˣ conviene usar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Factor integrante"
+        },
+        {
+         "key": "b",
+         "text": "Ecuación característica"
+        },
+        {
+         "key": "c",
+         "text": "Separación de variables"
+        },
+        {
+         "key": "d",
+         "text": "Valores propios"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Es lineal de primer orden con μ = e^(2x).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica qué representan los valores propios de A en el sistema X' = AX en cuanto a estabilidad.",
+       "options": null,
+       "answer": null,
+       "explanation": "Determinan cómo evoluciona cada componente: si todos los valores propios tienen parte real negativa, las soluciones decaen y el origen es estable; si alguno tiene parte real positiva, crecen y es inestable; la parte imaginaria indica oscilación."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Taller de Innovación",
+   "cards": [
+    {
+     "front": "¿Qué es innovar en ingeniería electrónica?",
+     "back": "Crear o mejorar productos, procesos o servicios basados en electrónica que resuelvan un problema real y generen valor."
+    },
+    {
+     "front": "¿Qué es el design thinking?",
+     "back": "Una metodología centrada en las personas: empatizar, definir, idear, prototipar y testear."
+    },
+    {
+     "front": "¿Qué es un prototipo funcional?",
+     "back": "Una versión que ya realiza la función principal, aunque sin la forma ni la robustez del producto final."
+    },
+    {
+     "front": "¿Qué es una prueba de concepto?",
+     "back": "Una demostración mínima de que una idea técnica es factible."
+    },
+    {
+     "front": "¿Qué es la propuesta de valor?",
+     "back": "La razón por la que un cliente preferiría tu solución sobre las alternativas."
+    },
+    {
+     "front": "¿Qué es un MVP?",
+     "back": "El producto mínimo viable: la versión más simple con la que se puede aprender de clientes reales."
+    },
+    {
+     "front": "¿Qué es la innovación abierta?",
+     "back": "Innovar combinando ideas y capacidades internas con las de universidades, startups, proveedores o clientes."
+    },
+    {
+     "front": "¿Qué es un pitch?",
+     "back": "Una presentación breve y convincente del problema, la solución, el mercado y el equipo."
+    },
+    {
+     "front": "¿Qué es la validación de problema?",
+     "back": "Confirmar con potenciales usuarios que el problema existe y les importa, antes de construir la solución."
+    },
+    {
+     "front": "¿Qué es la iteración?",
+     "back": "Repetir ciclos de construir, probar y mejorar a partir de lo aprendido."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Taller de Innovación",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Armar en una protoboard un circuito que demuestra que un sensor detecta fugas de gas es una:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Prueba de concepto"
+        },
+        {
+         "key": "b",
+         "text": "Producción en serie"
+        },
+        {
+         "key": "c",
+         "text": "Patente"
+        },
+        {
+         "key": "d",
+         "text": "Venta"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Demuestra factibilidad técnica.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Entrevistar a agricultores para saber si les preocupa la medición de humedad del suelo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Validar el problema"
+        },
+        {
+         "key": "b",
+         "text": "Prototipar"
+        },
+        {
+         "key": "c",
+         "text": "Escalar"
+        },
+        {
+         "key": "d",
+         "text": "Certificar"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Validación de problema.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La etapa de design thinking en que se construye algo tangible para probar es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Empatizar"
+        },
+        {
+         "key": "b",
+         "text": "Definir"
+        },
+        {
+         "key": "c",
+         "text": "Prototipar"
+        },
+        {
+         "key": "d",
+         "text": "Idear"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Prototipar.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Desarrollar un producto junto a una universidad y una startup es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Innovación cerrada"
+        },
+        {
+         "key": "b",
+         "text": "Innovación abierta"
+        },
+        {
+         "key": "c",
+         "text": "Integración vertical"
+        },
+        {
+         "key": "d",
+         "text": "Monopolio"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Innovación abierta.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica la diferencia entre una prueba de concepto y un MVP.",
+       "options": null,
+       "answer": null,
+       "explanation": "La prueba de concepto demuestra que algo es técnicamente posible y suele quedarse en el laboratorio. El MVP es un producto que usuarios reales pueden usar, para aprender si lo valoran y pagarían por él."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Taller de Innovación y Emprendimiento I",
+   "cards": [
+    {
+     "front": "¿Qué es innovar?",
+     "back": "Introducir algo nuevo o mejorado (producto, servicio, proceso o modelo de negocio) que genera valor real para alguien."
+    },
+    {
+     "front": "¿Qué es el design thinking?",
+     "back": "Una metodología centrada en las personas con cinco etapas: empatizar, definir, idear, prototipar y testear."
+    },
+    {
+     "front": "¿Qué se hace en la etapa de empatizar?",
+     "back": "Observar y entrevistar a los usuarios para entender sus necesidades, problemas y contexto reales."
+    },
+    {
+     "front": "¿Qué es un \"user persona\"?",
+     "back": "Un perfil ficticio, basado en datos de usuarios reales, que representa a un grupo de clientes con necesidades parecidas."
+    },
+    {
+     "front": "¿Qué es una lluvia de ideas efectiva?",
+     "back": "Una sesión en que se generan muchas ideas sin juzgarlas, se construye sobre las de otros y luego se seleccionan."
+    },
+    {
+     "front": "¿Qué diferencia hay entre innovación incremental y disruptiva?",
+     "back": "La incremental mejora algo existente; la disruptiva crea un mercado nuevo o desplaza a los productos establecidos."
+    },
+    {
+     "front": "¿Qué es un mapa de empatía?",
+     "back": "Una herramienta que registra lo que el usuario dice, piensa, hace y siente, para descubrir necesidades no evidentes."
+    },
+    {
+     "front": "¿Qué es una pregunta \"¿Cómo podríamos...?\"",
+     "back": "Una forma de enunciar el problema como oportunidad abierta para orientar la generación de ideas."
+    },
+    {
+     "front": "¿Por qué se prototipa barato y rápido?",
+     "back": "Porque permite aprender del usuario antes de invertir mucho; un error temprano cuesta poco."
+    },
+    {
+     "front": "¿Qué es testear con usuarios?",
+     "back": "Mostrar el prototipo a usuarios reales, observar cómo lo usan y recoger retroalimentación para mejorarlo."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Taller de Innovación y Emprendimiento I",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La primera etapa del design thinking es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Idear"
+        },
+        {
+         "key": "b",
+         "text": "Empatizar"
+        },
+        {
+         "key": "c",
+         "text": "Prototipar"
+        },
+        {
+         "key": "d",
+         "text": "Vender"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Empatizar.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Agregar una cámara mejor a un teléfono existente es una innovación:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Disruptiva"
+        },
+        {
+         "key": "b",
+         "text": "Incremental"
+        },
+        {
+         "key": "c",
+         "text": "Radical"
+        },
+        {
+         "key": "d",
+         "text": "Social"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Mejora algo que ya existe.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "En una lluvia de ideas, al principio conviene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Criticar cada idea"
+        },
+        {
+         "key": "b",
+         "text": "Generar muchas ideas sin juzgarlas"
+        },
+        {
+         "key": "c",
+         "text": "Votar de inmediato"
+        },
+        {
+         "key": "d",
+         "text": "Elegir la idea del líder"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La cantidad primero; se filtra después.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un perfil ficticio basado en datos de usuarios reales es un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Prototipo"
+        },
+        {
+         "key": "b",
+         "text": "User persona"
+        },
+        {
+         "key": "c",
+         "text": "Pitch"
+        },
+        {
+         "key": "d",
+         "text": "Canvas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "User persona.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué conviene probar un prototipo con usuarios antes de desarrollar el producto completo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque permite descubrir si la solución resuelve un problema real y cómo la usan las personas, cuando corregir todavía es barato. Desarrollar todo sin probar arriesga invertir en algo que nadie necesita."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Taller de Innovación y Emprendimiento II",
+   "cards": [
+    {
+     "front": "¿Qué es el Business Model Canvas?",
+     "back": "Una plantilla de nueve bloques para describir un modelo de negocio: segmentos, propuesta de valor, canales, relación con clientes, ingresos, recursos, actividades, socios y costos."
+    },
+    {
+     "front": "¿Qué es la propuesta de valor?",
+     "back": "Lo que hace que un cliente elija tu producto: el problema que le resuelve o el beneficio que le da mejor que las alternativas."
+    },
+    {
+     "front": "¿Qué es Lean Startup?",
+     "back": "Un enfoque que construye un producto mínimo, mide cómo responden los clientes y aprende para decidir si perseverar o pivotear."
+    },
+    {
+     "front": "¿Qué es un MVP?",
+     "back": "Producto mínimo viable: la versión más simple que permite validar con clientes reales la hipótesis principal del negocio."
+    },
+    {
+     "front": "¿Qué es pivotear?",
+     "back": "Cambiar un elemento fundamental del modelo de negocio cuando los datos muestran que la hipótesis original no funciona."
+    },
+    {
+     "front": "¿Qué es el ciclo construir-medir-aprender?",
+     "back": "El ciclo de Lean Startup: construir un experimento, medir la respuesta de los clientes y aprender para la siguiente iteración."
+    },
+    {
+     "front": "¿Qué son TAM, SAM y SOM?",
+     "back": "El mercado total, el mercado al que tu modelo puede servir y la parte que realistamente puedes capturar."
+    },
+    {
+     "front": "¿Qué es el product-market fit?",
+     "back": "El punto en que el producto satisface tan bien a un mercado que los clientes lo compran, lo usan y lo recomiendan."
+    },
+    {
+     "front": "¿Qué es un pitch?",
+     "back": "Una presentación breve y persuasiva del emprendimiento: problema, solución, mercado, modelo de negocio, equipo y lo que se pide."
+    },
+    {
+     "front": "¿Qué es CORFO en el ecosistema emprendedor chileno?",
+     "back": "La agencia del Estado que apoya el emprendimiento y la innovación con subsidios y programas como Semilla Inicia."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Taller de Innovación y Emprendimiento II",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El bloque del Business Model Canvas que dice por qué un cliente te elige es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Canales"
+        },
+        {
+         "key": "b",
+         "text": "Propuesta de valor"
+        },
+        {
+         "key": "c",
+         "text": "Socios clave"
+        },
+        {
+         "key": "d",
+         "text": "Estructura de costos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Propuesta de valor.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una página de aterrizaje que mide cuántas personas se inscriben antes de construir la app es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Pitch"
+        },
+        {
+         "key": "b",
+         "text": "MVP"
+        },
+        {
+         "key": "c",
+         "text": "Patente"
+        },
+        {
+         "key": "d",
+         "text": "Plan de marketing"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Valida la demanda con mínimo esfuerzo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Cambiar de vender a personas a vender a empresas porque los datos lo indican es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Escalar"
+        },
+        {
+         "key": "b",
+         "text": "Pivotear"
+        },
+        {
+         "key": "c",
+         "text": "Quebrar"
+        },
+        {
+         "key": "d",
+         "text": "Integrar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Cambio de un elemento fundamental del modelo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La parte del mercado que realistamente puedes capturar es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "TAM"
+        },
+        {
+         "key": "b",
+         "text": "SAM"
+        },
+        {
+         "key": "c",
+         "text": "SOM"
+        },
+        {
+         "key": "d",
+         "text": "ROI"
+        }
+       ],
+       "answer": "c",
+       "explanation": "SOM.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica el ciclo construir-medir-aprender.",
+       "options": null,
+       "answer": null,
+       "explanation": "Se construye el experimento más simple que pruebe una hipótesis, se mide con datos cómo responden los clientes y se aprende si la hipótesis se cumple, para perseverar o pivotear. Luego se repite lo más rápido posible."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Taller de Innovación y Emprendimiento III",
+   "cards": [
+    {
+     "front": "¿Qué es escalar un emprendimiento?",
+     "back": "Hacer crecer los ingresos mucho más rápido que los costos, llevando el modelo validado a más clientes o mercados."
+    },
+    {
+     "front": "¿Qué es el CAC?",
+     "back": "El costo de adquisición de clientes: lo que se gasta en marketing y ventas dividido por los clientes nuevos obtenidos."
+    },
+    {
+     "front": "¿Qué es el LTV?",
+     "back": "El valor de vida del cliente: el ingreso neto que se espera de un cliente durante toda su relación con la empresa."
+    },
+    {
+     "front": "¿Qué relación entre LTV y CAC indica un negocio sano?",
+     "back": "Que el LTV sea varias veces el CAC (una regla habitual es al menos 3 a 1)."
+    },
+    {
+     "front": "¿Qué es la tasa de abandono (churn)?",
+     "back": "El porcentaje de clientes que deja de usar o pagar el producto en un período."
+    },
+    {
+     "front": "¿Qué es una ronda de inversión semilla?",
+     "back": "La primera inversión externa, normalmente de ángeles o fondos tempranos, a cambio de una parte de la propiedad."
+    },
+    {
+     "front": "¿Qué es la dilución?",
+     "back": "La reducción del porcentaje de propiedad de los socios cuando entran nuevos inversionistas."
+    },
+    {
+     "front": "¿Qué es la propiedad intelectual y cómo se protege?",
+     "back": "Las creaciones del intelecto; se protegen con patentes, marcas, derechos de autor o secreto industrial."
+    },
+    {
+     "front": "¿Qué es un punto de equilibrio?",
+     "back": "El nivel de ventas en que los ingresos igualan los costos totales y no hay ganancia ni pérdida."
+    },
+    {
+     "front": "¿Qué es una métrica de vanidad?",
+     "back": "Un número que se ve bien pero no ayuda a decidir, como descargas totales sin saber cuántos usuarios siguen activos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Taller de Innovación y Emprendimiento III",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una startup gasta $1.000.000 en marketing y consigue 200 clientes. Su CAC es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "$200"
+        },
+        {
+         "key": "b",
+         "text": "$5.000"
+        },
+        {
+         "key": "c",
+         "text": "$50.000"
+        },
+        {
+         "key": "d",
+         "text": "$200.000"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1.000.000 / 200 = 5.000.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un cliente paga $10.000 al mes con margen del 50% y se queda 12 meses. Su LTV aproximado es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "$10.000"
+        },
+        {
+         "key": "b",
+         "text": "$60.000"
+        },
+        {
+         "key": "c",
+         "text": "$120.000"
+        },
+        {
+         "key": "d",
+         "text": "$600.000"
+        }
+       ],
+       "answer": "b",
+       "explanation": "10.000 × 0,5 × 12 = 60.000.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si un fondo invierte y recibe el 20% de la empresa, los fundadores que tenían el 100% quedan con:",
+       "options": [
+        {
+         "key": "a",
+         "text": "100%"
+        },
+        {
+         "key": "b",
+         "text": "80%"
+        },
+        {
+         "key": "c",
+         "text": "20%"
+        },
+        {
+         "key": "d",
+         "text": "50%"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Dilución del 20%.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "\"Tenemos 50.000 descargas\" sin datos de uso activo es una:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Métrica de vanidad"
+        },
+        {
+         "key": "b",
+         "text": "Métrica accionable"
+        },
+        {
+         "key": "c",
+         "text": "Tasa de abandono"
+        },
+        {
+         "key": "d",
+         "text": "Proyección de caja"
+        }
+       ],
+       "answer": "a",
+       "explanation": "No sirve para decidir.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué un LTV menor que el CAC es una señal de alerta.",
+       "options": null,
+       "answer": null,
+       "explanation": "Significa que cada cliente cuesta más de lo que deja. Mientras más crezca la empresa, más dinero pierde, así que escalar empeora el problema en vez de resolverlo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Taller de Transferencia Tecnológica",
+   "cards": [
+    {
+     "front": "¿Qué es la transferencia tecnológica?",
+     "back": "El proceso de llevar conocimiento o tecnología desarrollada en universidades o centros de investigación a empresas o a la sociedad, donde se usa."
+    },
+    {
+     "front": "¿Qué son los niveles de madurez tecnológica (TRL)?",
+     "back": "Una escala de 1 a 9 que mide cuán desarrollada está una tecnología, desde el principio básico observado (1) hasta el sistema probado en operación real (9)."
+    },
+    {
+     "front": "¿Qué es una patente?",
+     "back": "Un derecho exclusivo, por lo general de 20 años, para explotar una invención nueva, con nivel inventivo y aplicación industrial, a cambio de hacerla pública."
+    },
+    {
+     "front": "¿Qué organismo otorga patentes en Chile?",
+     "back": "El Instituto Nacional de Propiedad Industrial (INAPI)."
+    },
+    {
+     "front": "¿Qué es una licencia de tecnología?",
+     "back": "Un contrato por el que el dueño permite a otro usar su tecnología a cambio de un pago, por ejemplo regalías."
+    },
+    {
+     "front": "¿Qué es un spin-off universitario?",
+     "back": "Una empresa creada para explotar comercialmente una tecnología desarrollada en una universidad."
+    },
+    {
+     "front": "¿Por qué no conviene publicar una invención antes de patentarla?",
+     "back": "Porque la publicación destruye la novedad y puede impedir obtener la patente."
+    },
+    {
+     "front": "¿Qué es un acuerdo de confidencialidad (NDA)?",
+     "back": "Un contrato que obliga a no revelar la información compartida, usado antes de mostrar una tecnología a posibles socios."
+    },
+    {
+     "front": "¿Qué es una oficina de transferencia tecnológica (OTT)?",
+     "back": "La unidad de una universidad que protege la propiedad intelectual de sus investigaciones y negocia su licencia o venta."
+    },
+    {
+     "front": "¿Qué es el \"valle de la muerte\" en innovación?",
+     "back": "La etapa entre el resultado de investigación y el producto comercial, donde faltan fondos y muchos proyectos se abandonan."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Taller de Transferencia Tecnológica",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un prototipo validado en laboratorio está en un TRL cercano a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1"
+        },
+        {
+         "key": "b",
+         "text": "4"
+        },
+        {
+         "key": "c",
+         "text": "9"
+        },
+        {
+         "key": "d",
+         "text": "12"
+        }
+       ],
+       "answer": "b",
+       "explanation": "TRL 4: validación en laboratorio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En Chile las patentes se solicitan en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "CORFO"
+        },
+        {
+         "key": "b",
+         "text": "INAPI"
+        },
+        {
+         "key": "c",
+         "text": "SII"
+        },
+        {
+         "key": "d",
+         "text": "ANID"
+        }
+       ],
+       "answer": "b",
+       "explanation": "INAPI.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un investigador presenta su invento en un congreso antes de solicitar la patente. El riesgo principal es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Perder la novedad"
+        },
+        {
+         "key": "b",
+         "text": "Pagar más impuestos"
+        },
+        {
+         "key": "c",
+         "text": "Que el invento deje de funcionar"
+        },
+        {
+         "key": "d",
+         "text": "Ninguno"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La divulgación previa destruye la novedad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una empresa creada por académicos para comercializar una tecnología de su universidad es un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Spin-off"
+        },
+        {
+         "key": "b",
+         "text": "Holding"
+        },
+        {
+         "key": "c",
+         "text": "Franquicia"
+        },
+        {
+         "key": "d",
+         "text": "Consorcio público"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Spin-off.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Compara licenciar una tecnología con crear un spin-off: una ventaja de cada camino.",
+       "options": null,
+       "answer": null,
+       "explanation": "Licenciar es más rápido y con menos riesgo: una empresa establecida pone su capacidad productiva y comercial, y la universidad recibe regalías. Un spin-off retiene más valor y control sobre el desarrollo, pero exige financiamiento y capacidad de gestión empresarial."
       }
      ]
     }
@@ -27831,6 +41521,191 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Tópicos Avanzados de Telecomunicaciones",
+   "cards": [
+    {
+     "front": "¿Qué es OFDM?",
+     "back": "Multiplexación por división de frecuencias ortogonales: divide el canal en muchas subportadoras estrechas; la usan Wi-Fi, 4G y 5G."
+    },
+    {
+     "front": "¿Por qué OFDM resiste el multitrayecto?",
+     "back": "Porque cada subportadora tiene símbolos largos y un prefijo cíclico que absorbe los ecos retrasados."
+    },
+    {
+     "front": "¿Qué es MIMO?",
+     "back": "Usar varias antenas en transmisor y receptor para enviar varios flujos en paralelo o mejorar la confiabilidad."
+    },
+    {
+     "front": "¿Qué es el beamforming?",
+     "back": "Ajustar fase y amplitud de un arreglo de antenas para concentrar la energía hacia un usuario."
+    },
+    {
+     "front": "¿Qué tres escenarios de uso define el 5G?",
+     "back": "Banda ancha móvil mejorada (eMBB), comunicaciones ultraconfiables de baja latencia (URLLC) y comunicaciones masivas de máquinas (mMTC)."
+    },
+    {
+     "front": "¿Qué son las ondas milimétricas en 5G?",
+     "back": "Bandas sobre 24 GHz con mucho ancho de banda, pero corto alcance y alta atenuación por obstáculos."
+    },
+    {
+     "front": "¿Qué es una red LPWAN?",
+     "back": "Una red de área amplia y bajo consumo para IoT, como LoRaWAN o NB-IoT, con poca tasa de datos y gran alcance."
+    },
+    {
+     "front": "¿Qué es la fibra óptica monomodo?",
+     "back": "Una fibra con núcleo muy delgado que transmite un solo modo de luz, para grandes distancias y anchos de banda."
+    },
+    {
+     "front": "¿Qué es SDN?",
+     "back": "Redes definidas por software: separa el plano de control del de datos y centraliza el control de la red en software."
+    },
+    {
+     "front": "¿Qué es la radio definida por software (SDR)?",
+     "back": "Un radio cuyo procesamiento de señal (modulación, filtrado) se hace en software en vez de hardware dedicado."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Tópicos Avanzados de Telecomunicaciones",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La técnica de modulación multiportadora usada en Wi-Fi y 4G es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "AM"
+        },
+        {
+         "key": "b",
+         "text": "OFDM"
+        },
+        {
+         "key": "c",
+         "text": "FSK"
+        },
+        {
+         "key": "d",
+         "text": "PCM"
+        }
+       ],
+       "answer": "b",
+       "explanation": "OFDM.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un sistema de sensores de humedad en un campo, alimentados a pila y que envían pocos datos a kilómetros, conviene usar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "5G de ondas milimétricas"
+        },
+        {
+         "key": "b",
+         "text": "LoRaWAN"
+        },
+        {
+         "key": "c",
+         "text": "Wi-Fi 6"
+        },
+        {
+         "key": "d",
+         "text": "Bluetooth"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Bajo consumo y largo alcance.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La cirugía remota requiere sobre todo el escenario 5G de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "eMBB"
+        },
+        {
+         "key": "b",
+         "text": "URLLC"
+        },
+        {
+         "key": "c",
+         "text": "mMTC"
+        },
+        {
+         "key": "d",
+         "text": "Radiodifusión"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Baja latencia y alta confiabilidad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Concentrar la señal de un arreglo de antenas hacia un usuario es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Beamforming"
+        },
+        {
+         "key": "b",
+         "text": "Multiplexación en el tiempo"
+        },
+        {
+         "key": "c",
+         "text": "Aliasing"
+        },
+        {
+         "key": "d",
+         "text": "Ecualización"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Beamforming.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica la ventaja y la desventaja de las ondas milimétricas en 5G.",
+       "options": null,
+       "answer": null,
+       "explanation": "Ventaja: tienen muchísimo ancho de banda disponible, lo que permite velocidades muy altas. Desventaja: se atenúan mucho con la distancia y no atraviesan bien muros ni vegetación, así que requieren muchas antenas pequeñas y cercanas."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Urología",
    "cards": [
     {
@@ -28052,6 +41927,376 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Porque el APE es específico de la próstata pero no del cáncer: también sube en la hiperplasia, la prostatitis, después de un tacto rectal o de una biopsia. El diagnóstico de cáncer requiere una biopsia, habitualmente orientada por resonancia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Visión Artificial",
+   "cards": [
+    {
+     "front": "¿Qué es la visión artificial?",
+     "back": "El campo que permite a los computadores extraer información de imágenes y video, como detectar, clasificar o medir objetos."
+    },
+    {
+     "front": "¿Qué es la umbralización?",
+     "back": "Convertir una imagen en binaria según si cada píxel supera un umbral; el método de Otsu elige el umbral automáticamente."
+    },
+    {
+     "front": "¿Qué es el espacio de color HSV?",
+     "back": "Una representación en tono, saturación y valor, útil para segmentar por color con menos sensibilidad a la iluminación que RGB."
+    },
+    {
+     "front": "¿Qué hace el detector de bordes de Canny?",
+     "back": "Suaviza la imagen, calcula gradientes, adelgaza bordes y usa dos umbrales para quedarse con bordes conectados."
+    },
+    {
+     "front": "¿Qué son las operaciones morfológicas?",
+     "back": "Erosión, dilatación, apertura y cierre: modifican la forma de regiones binarias para eliminar ruido o rellenar huecos."
+    },
+    {
+     "front": "¿Qué es una red neuronal convolucional (CNN)?",
+     "back": "Una red que aplica filtros aprendidos sobre la imagen para extraer características, base de la clasificación de imágenes moderna."
+    },
+    {
+     "front": "¿Qué diferencia hay entre clasificación, detección y segmentación?",
+     "back": "Clasificar dice qué hay en la imagen; detectar dice qué hay y dónde (cajas); segmentar marca a qué objeto pertenece cada píxel."
+    },
+    {
+     "front": "¿Qué es YOLO?",
+     "back": "Una familia de detectores de objetos en tiempo real que predice cajas y clases en una sola pasada de la red."
+    },
+    {
+     "front": "¿Qué es la calibración de una cámara?",
+     "back": "Estimar sus parámetros intrínsecos y la distorsión del lente, para medir en el mundo real a partir de la imagen."
+    },
+    {
+     "front": "¿Qué es el aumento de datos (data augmentation)?",
+     "back": "Generar variaciones de las imágenes de entrenamiento (rotar, recortar, cambiar brillo) para que el modelo generalice mejor."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Visión Artificial",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Para separar manzanas rojas de verdes con iluminación variable conviene segmentar en el espacio:",
+       "options": [
+        {
+         "key": "a",
+         "text": "RGB directo"
+        },
+        {
+         "key": "b",
+         "text": "HSV"
+        },
+        {
+         "key": "c",
+         "text": "Binario"
+        },
+        {
+         "key": "d",
+         "text": "Escala de grises"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El tono se separa de la iluminación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Para eliminar pequeños puntos de ruido en una imagen binaria se usa una:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Apertura morfológica"
+        },
+        {
+         "key": "b",
+         "text": "FFT"
+        },
+        {
+         "key": "c",
+         "text": "Calibración"
+        },
+        {
+         "key": "d",
+         "text": "Umbralización de Otsu"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Erosión seguida de dilatación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Marcar con una caja cada vehículo en una imagen es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Clasificación"
+        },
+        {
+         "key": "b",
+         "text": "Detección"
+        },
+        {
+         "key": "c",
+         "text": "Segmentación semántica"
+        },
+        {
+         "key": "d",
+         "text": "Compresión"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Detección.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Rotar y cambiar el brillo de las fotos de entrenamiento es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sobreajuste"
+        },
+        {
+         "key": "b",
+         "text": "Aumento de datos"
+        },
+        {
+         "key": "c",
+         "text": "Calibración"
+        },
+        {
+         "key": "d",
+         "text": "Etiquetado"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Aumento de datos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué se debe calibrar una cámara antes de medir piezas en milímetros.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque el lente distorsiona la imagen (sobre todo en los bordes) y la relación entre píxeles y milímetros depende de la distancia focal y la posición de la cámara. La calibración corrige la distorsión y da la escala para convertir medidas en píxeles a unidades reales."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Álgebra",
+   "cards": [
+    {
+     "front": "¿Qué es una matriz invertible?",
+     "back": "Una matriz cuadrada A para la que existe A⁻¹ con A·A⁻¹ = I; ocurre si y solo si su determinante es distinto de cero."
+    },
+    {
+     "front": "¿Cómo se calcula el determinante de una matriz 2×2 [[a, b], [c, d]]?",
+     "back": "ad − bc."
+    },
+    {
+     "front": "¿Qué dice la regla de Cramer?",
+     "back": "En un sistema cuadrado con determinante no nulo, cada incógnita es el determinante de la matriz con esa columna reemplazada por los términos independientes, dividido por el determinante original."
+    },
+    {
+     "front": "¿Qué es la eliminación gaussiana?",
+     "back": "Usar operaciones elementales de fila para llevar la matriz aumentada a forma escalonada y resolver el sistema."
+    },
+    {
+     "front": "¿Cuándo un sistema lineal tiene infinitas soluciones?",
+     "back": "Cuando es compatible y el rango de la matriz es menor que el número de incógnitas."
+    },
+    {
+     "front": "¿Qué es un número complejo en forma polar?",
+     "back": "z = r(cos θ + i sen θ) = re^(iθ), con r el módulo y θ el argumento."
+    },
+    {
+     "front": "¿Qué dice la fórmula de De Moivre?",
+     "back": "[r(cos θ + i sen θ)]ⁿ = rⁿ(cos nθ + i sen nθ)."
+    },
+    {
+     "front": "¿Qué es la inducción matemática?",
+     "back": "Probar que una propiedad vale para n = 1 y que, si vale para n, vale para n + 1; entonces vale para todo natural."
+    },
+    {
+     "front": "¿Cuánto vale la suma 1 + 2 + … + n?",
+     "back": "n(n + 1)/2."
+    },
+    {
+     "front": "¿Qué dice el teorema del binomio?",
+     "back": "(a + b)ⁿ = Σ C(n, k)·aⁿ⁻ᵏ·bᵏ, con k de 0 a n."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Álgebra",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 5
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El determinante de [[2, 3], [1, 4]] es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "5"
+        },
+        {
+         "key": "b",
+         "text": "8"
+        },
+        {
+         "key": "c",
+         "text": "11"
+        },
+        {
+         "key": "d",
+         "text": "−5"
+        }
+       ],
+       "answer": "a",
+       "explanation": "2·4 − 3·1 = 5.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El sistema x + y = 2, 2x + 2y = 4 tiene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una solución"
+        },
+        {
+         "key": "b",
+         "text": "Ninguna solución"
+        },
+        {
+         "key": "c",
+         "text": "Infinitas soluciones"
+        },
+        {
+         "key": "d",
+         "text": "Dos soluciones"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La segunda ecuación es el doble de la primera.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "(1 + i)² es igual a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "2"
+        },
+        {
+         "key": "b",
+         "text": "2i"
+        },
+        {
+         "key": "c",
+         "text": "1 + 2i"
+        },
+        {
+         "key": "d",
+         "text": "0"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1 + 2i + i² = 2i.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El coeficiente de x² en (x + 2)⁴ es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "6"
+        },
+        {
+         "key": "b",
+         "text": "12"
+        },
+        {
+         "key": "c",
+         "text": "24"
+        },
+        {
+         "key": "d",
+         "text": "16"
+        }
+       ],
+       "answer": "c",
+       "explanation": "C(4,2)·2² = 6·4 = 24.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Explica por qué una matriz con determinante cero no tiene inversa.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque det(A·A⁻¹) = det(A)·det(A⁻¹) = det(I) = 1. Si det(A) = 0, el producto sería 0 y no podría valer 1. Además, sus columnas son linealmente dependientes y la transformación pierde información que no se puede recuperar."
       }
      ]
     }
