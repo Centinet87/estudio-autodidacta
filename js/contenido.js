@@ -4671,6 +4671,735 @@ window.CONTENIDO = {
    "exams": []
   },
   {
+   "subjectName": "Bases Funcionales I",
+   "cards": [
+    {
+     "front": "¿Qué es la homeostasis?",
+     "back": "La mantención de un medio interno relativamente constante pese a los cambios externos, sobre todo mediante retroalimentación negativa."
+    },
+    {
+     "front": "¿Qué diferencia a la retroalimentación negativa de la positiva?",
+     "back": "La negativa corrige la desviación y estabiliza (como la regulación de la glicemia). La positiva amplifica el cambio hasta un desenlace (como las contracciones del parto con oxitocina)."
+    },
+    {
+     "front": "¿Cuánto vale el potencial de membrana en reposo de una neurona y qué lo determina?",
+     "back": "Cerca de −70 mV. Lo determinan sobre todo la mayor permeabilidad al potasio en reposo y la bomba sodio-potasio."
+    },
+    {
+     "front": "¿Qué produce la fase de despolarización del potencial de acción?",
+     "back": "La apertura de canales de sodio dependientes de voltaje, que dejan entrar sodio."
+    },
+    {
+     "front": "¿Qué produce la repolarización?",
+     "back": "La inactivación de los canales de sodio y la apertura de canales de potasio, que dejan salir potasio."
+    },
+    {
+     "front": "¿Qué es el período refractario absoluto?",
+     "back": "El lapso en que ningún estímulo, por fuerte que sea, genera otro potencial de acción, porque los canales de sodio están inactivados."
+    },
+    {
+     "front": "¿Qué es la conducción saltatoria?",
+     "back": "En los axones mielinizados, el potencial de acción salta de un nodo de Ranvier al siguiente, lo que aumenta mucho la velocidad de conducción."
+    },
+    {
+     "front": "¿Qué neurotransmisor se libera en la placa neuromuscular?",
+     "back": "La acetilcolina, que actúa sobre receptores nicotínicos de la fibra muscular."
+    },
+    {
+     "front": "¿Qué papel cumple el calcio en la contracción del músculo esquelético?",
+     "back": "Se libera del retículo sarcoplásmico, se une a la troponina C y desplaza a la tropomiosina, lo que deja libres los sitios de unión de la actina para la miosina."
+    },
+    {
+     "front": "¿Para qué se necesita ATP en la contracción muscular?",
+     "back": "Para separar la cabeza de miosina de la actina y para que la bomba de calcio devuelva el calcio al retículo. Sin ATP el músculo queda rígido (rigor mortis)."
+    },
+    {
+     "front": "¿Qué es una unidad motora?",
+     "back": "Una motoneurona y todas las fibras musculares que inerva."
+    },
+    {
+     "front": "¿Qué diferencia a los sistemas simpático y parasimpático?",
+     "back": "El simpático prepara para \"lucha o huida\" (taquicardia, broncodilatación, midriasis). El parasimpático favorece el reposo y la digestión (bradicardia, miosis, más motilidad intestinal)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Bases Funcionales I",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Cuál es un ejemplo de retroalimentación positiva?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Regulación de la temperatura"
+        },
+        {
+         "key": "b",
+         "text": "Regulación de la glicemia"
+        },
+        {
+         "key": "c",
+         "text": "Contracciones del parto con oxitocina"
+        },
+        {
+         "key": "d",
+         "text": "Regulación de la presión arterial por barorreceptores"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La oxitocina aumenta las contracciones, que estimulan más liberación de oxitocina hasta el parto.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "un circuito que amplifica."
+        },
+        {
+         "label": "Descarta",
+         "text": "las otras tres corrigen la desviación, son negativas."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La despolarización del potencial de acción se debe a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Salida de potasio"
+        },
+        {
+         "key": "b",
+         "text": "Entrada de sodio"
+        },
+        {
+         "key": "c",
+         "text": "Entrada de cloro"
+        },
+        {
+         "key": "d",
+         "text": "Salida de calcio"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se abren canales de sodio dependientes de voltaje y entra sodio.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el ion de la despolarización."
+        },
+        {
+         "label": "Descarta",
+         "text": "la salida de potasio es la repolarización."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "En el músculo esquelético, el calcio se une a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La miosina"
+        },
+        {
+         "key": "b",
+         "text": "La actina"
+        },
+        {
+         "key": "c",
+         "text": "La troponina C"
+        },
+        {
+         "key": "d",
+         "text": "La tropomiosina"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Al unirse a la troponina C desplaza a la tropomiosina y libera la actina.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el sitio de unión del calcio."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El neurotransmisor de la placa neuromuscular es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Noradrenalina"
+        },
+        {
+         "key": "b",
+         "text": "Dopamina"
+        },
+        {
+         "key": "c",
+         "text": "Acetilcolina"
+        },
+        {
+         "key": "d",
+         "text": "GABA"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La acetilcolina actúa sobre receptores nicotínicos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Qué efecto tiene el sistema parasimpático?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Midriasis"
+        },
+        {
+         "key": "b",
+         "text": "Taquicardia"
+        },
+        {
+         "key": "c",
+         "text": "Broncodilatación"
+        },
+        {
+         "key": "d",
+         "text": "Bradicardia"
+        }
+       ],
+       "answer": "d",
+       "explanation": "El vago frena el nodo sinusal.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "un efecto parasimpático."
+        },
+        {
+         "label": "Descarta",
+         "text": "las otras tres son simpáticas."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica por qué los axones mielinizados conducen más rápido que los no mielinizados.",
+       "options": null,
+       "answer": null,
+       "explanation": "La mielina aísla el axón y el potencial de acción solo se regenera en los nodos de Ranvier, donde se concentran los canales de sodio. El impulso salta de nodo en nodo (conducción saltatoria) en vez de recorrer toda la membrana."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Bases Funcionales II",
+   "cards": [
+    {
+     "front": "¿Cómo se calcula el gasto cardíaco?",
+     "back": "Frecuencia cardíaca × volumen sistólico. En reposo, cerca de 5 litros por minuto."
+    },
+    {
+     "front": "¿Qué dice la ley de Frank-Starling?",
+     "back": "Dentro de ciertos límites, mientras más se llena y estira el ventrículo en la diástole (precarga), más fuerte se contrae y mayor es el volumen sistólico."
+    },
+    {
+     "front": "¿Qué es la poscarga?",
+     "back": "La resistencia que el ventrículo debe vencer para eyectar la sangre. En el ventrículo izquierdo depende sobre todo de la presión aórtica."
+    },
+    {
+     "front": "¿Qué produce el primer y el segundo ruido cardíaco?",
+     "back": "El primero (R1), el cierre de las válvulas mitral y tricúspide al inicio de la sístole. El segundo (R2), el cierre de las válvulas aórtica y pulmonar al inicio de la diástole."
+    },
+    {
+     "front": "¿Cómo regulan los barorreceptores la presión arterial?",
+     "back": "Detectan el estiramiento del seno carotídeo y el arco aórtico. Si la presión sube, aumentan la actividad vagal y bajan la simpática, lo que reduce la frecuencia y la resistencia."
+    },
+    {
+     "front": "¿Qué hace el sistema renina-angiotensina-aldosterona?",
+     "back": "Ante baja perfusión renal se libera renina; la angiotensina II produce vasoconstricción y estimula la aldosterona, que retiene sodio y agua. Ambos efectos suben la presión."
+    },
+    {
+     "front": "¿Qué es la capacidad vital?",
+     "back": "El volumen máximo de aire que se puede espirar después de una inspiración máxima. Es la suma del volumen corriente y los volúmenes de reserva inspiratoria y espiratoria."
+    },
+    {
+     "front": "¿Por qué el volumen residual no se mide con la espirometría?",
+     "back": "Porque es el aire que queda en el pulmón después de una espiración máxima y nunca sale."
+    },
+    {
+     "front": "¿Qué indica la curva de disociación de la hemoglobina desviada a la derecha?",
+     "back": "Menor afinidad por el oxígeno, que se entrega más fácil a los tejidos. La desvían la acidosis, la hipercapnia, la fiebre y el 2,3-DPG."
+    },
+    {
+     "front": "¿Cómo se transporta la mayor parte del CO₂ en la sangre?",
+     "back": "Como bicarbonato (cerca del 70 %), gracias a la anhidrasa carbónica de los glóbulos rojos. El resto va unido a proteínas o disuelto."
+    },
+    {
+     "front": "¿Qué es la tasa de filtración glomerular y cuánto vale?",
+     "back": "El volumen de plasma filtrado por todos los glomérulos por minuto. En un adulto joven, cerca de 120 ml/min."
+    },
+    {
+     "front": "¿Qué hace la hormona antidiurética (ADH)?",
+     "back": "Inserta acuaporinas en el túbulo colector, que reabsorbe agua y concentra la orina. Se libera cuando sube la osmolaridad del plasma o baja el volumen."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Bases Funcionales II",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un paciente tiene frecuencia cardíaca de 80 lpm y volumen sistólico de 70 ml. Su gasto cardíaco es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1,5 l/min"
+        },
+        {
+         "key": "b",
+         "text": "5,6 l/min"
+        },
+        {
+         "key": "c",
+         "text": "8 l/min"
+        },
+        {
+         "key": "d",
+         "text": "15 l/min"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Gasto cardíaco = frecuencia × volumen sistólico.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "80 × 70 ml = 5.600 ml/min."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El segundo ruido cardíaco corresponde al cierre de las válvulas:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Mitral y tricúspide"
+        },
+        {
+         "key": "b",
+         "text": "Aórtica y pulmonar"
+        },
+        {
+         "key": "c",
+         "text": "Mitral y aórtica"
+        },
+        {
+         "key": "d",
+         "text": "Tricúspide y pulmonar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "R2 es el cierre de las semilunares al inicio de la diástole.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "mitral y tricúspide forman el R1."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si la presión arterial sube bruscamente, los barorreceptores provocan:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Taquicardia"
+        },
+        {
+         "key": "b",
+         "text": "Más actividad simpática"
+        },
+        {
+         "key": "c",
+         "text": "Bradicardia y vasodilatación"
+        },
+        {
+         "key": "d",
+         "text": "Liberación de renina"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Aumentan la actividad vagal y bajan la simpática.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el reflejo barorreceptor."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Qué desvía la curva de disociación de la hemoglobina a la derecha?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Alcalosis"
+        },
+        {
+         "key": "b",
+         "text": "Hipotermia"
+        },
+        {
+         "key": "c",
+         "text": "Acidosis"
+        },
+        {
+         "key": "d",
+         "text": "Baja del 2,3-DPG"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La acidez baja la afinidad de la hemoglobina por el oxígeno (efecto Bohr).",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "alcalosis e hipotermia la desvían a la izquierda."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un paciente deshidratado concentra su orina gracias a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El péptido natriurético auricular"
+        },
+        {
+         "key": "b",
+         "text": "La hormona antidiurética"
+        },
+        {
+         "key": "c",
+         "text": "La insulina"
+        },
+        {
+         "key": "d",
+         "text": "La calcitonina"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La ADH inserta acuaporinas en el túbulo colector.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el péptido natriurético hace lo contrario: elimina sodio y agua."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica cómo el sistema renina-angiotensina-aldosterona sube la presión arterial.",
+       "options": null,
+       "answer": null,
+       "explanation": "Cuando baja la perfusión renal, el riñón libera renina, que convierte angiotensinógeno en angiotensina I; la enzima convertidora la transforma en angiotensina II. Esta contrae las arteriolas, lo que sube la resistencia, y estimula la aldosterona, que retiene sodio y agua y aumenta el volumen. Los dos efectos suben la presión."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Bases Funcionales III",
+   "cards": [
+    {
+     "front": "¿Qué hace la insulina?",
+     "back": "Baja la glicemia: favorece la entrada de glucosa al músculo y al tejido adiposo (por GLUT4), la síntesis de glucógeno, lípidos y proteínas, e inhibe la gluconeogénesis."
+    },
+    {
+     "front": "¿Qué hace el glucagón?",
+     "back": "Sube la glicemia: estimula la glucogenólisis y la gluconeogénesis en el hígado."
+    },
+    {
+     "front": "¿Cómo funciona el eje hipotálamo-hipófisis-tiroides?",
+     "back": "El hipotálamo libera TRH, que estimula la TSH hipofisaria, que estimula a la tiroides a producir T4 y T3. La T3 y la T4 frenan a TRH y TSH (retroalimentación negativa)."
+    },
+    {
+     "front": "¿Cómo se ven la TSH y la T4 libre en un hipotiroidismo primario?",
+     "back": "TSH alta y T4 libre baja, porque la falla está en la tiroides y la hipófisis intenta estimularla."
+    },
+    {
+     "front": "¿Qué hace el cortisol?",
+     "back": "Sube la glicemia (gluconeogénesis), aumenta el catabolismo proteico, es antiinflamatorio e inmunosupresor y ayuda a mantener la presión arterial. Su secreción tiene un ritmo circadiano, más alta en la mañana."
+    },
+    {
+     "front": "¿Qué hace la hormona paratiroidea (PTH)?",
+     "back": "Sube el calcio en sangre: aumenta la resorción ósea, la reabsorción renal de calcio, la eliminación renal de fosfato y la activación de la vitamina D."
+    },
+    {
+     "front": "¿Qué hace la gastrina?",
+     "back": "Estimula la secreción de ácido de las células parietales del estómago. Se libera ante la llegada de proteínas y la distensión gástrica."
+    },
+    {
+     "front": "¿Qué estimula la colecistoquinina (CCK)?",
+     "back": "La contracción de la vesícula biliar y la secreción de enzimas pancreáticas. Se libera ante la llegada de grasas y proteínas al duodeno."
+    },
+    {
+     "front": "¿Qué hace la secretina?",
+     "back": "Estimula la secreción pancreática de bicarbonato, que neutraliza el ácido que llega al duodeno."
+    },
+    {
+     "front": "¿Dónde se absorben la vitamina B12 y las sales biliares?",
+     "back": "En el íleon terminal. La B12 necesita el factor intrínseco de las células parietales gástricas."
+    },
+    {
+     "front": "¿Cuál es el pH normal de la sangre y la ecuación que lo describe?",
+     "back": "Entre 7,35 y 7,45. La ecuación de Henderson-Hasselbalch: pH = 6,1 + log (HCO₃⁻ / 0,03 × PaCO₂)."
+    },
+    {
+     "front": "¿Cómo compensa el cuerpo una acidosis metabólica?",
+     "back": "Con hiperventilación, que baja la PaCO₂ (compensación respiratoria rápida), y luego con más excreción renal de ácido."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Bases Funcionales III",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En un hipotiroidismo primario se espera:",
+       "options": [
+        {
+         "key": "a",
+         "text": "TSH baja y T4 baja"
+        },
+        {
+         "key": "b",
+         "text": "TSH alta y T4 baja"
+        },
+        {
+         "key": "c",
+         "text": "TSH baja y T4 alta"
+        },
+        {
+         "key": "d",
+         "text": "TSH alta y T4 alta"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La tiroides falla y la hipófisis responde subiendo la TSH.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el patrón del hipotiroidismo primario."
+        },
+        {
+         "label": "Descarta",
+         "text": "TSH baja con T4 baja es un hipotiroidismo central."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Qué hormona estimula la contracción de la vesícula biliar?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Gastrina"
+        },
+        {
+         "key": "b",
+         "text": "Secretina"
+        },
+        {
+         "key": "c",
+         "text": "Colecistoquinina"
+        },
+        {
+         "key": "d",
+         "text": "Insulina"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La CCK se libera ante grasas en el duodeno y contrae la vesícula.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la secretina estimula el bicarbonato pancreático."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La vitamina B12 se absorbe en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El estómago"
+        },
+        {
+         "key": "b",
+         "text": "El duodeno"
+        },
+        {
+         "key": "c",
+         "text": "El yeyuno"
+        },
+        {
+         "key": "d",
+         "text": "El íleon terminal"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Se absorbe en el íleon terminal unida al factor intrínseco.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un paciente con PTH alta tendrá:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Calcio bajo y fosfato alto"
+        },
+        {
+         "key": "b",
+         "text": "Calcio alto y fosfato bajo"
+        },
+        {
+         "key": "c",
+         "text": "Calcio y fosfato bajos"
+        },
+        {
+         "key": "d",
+         "text": "Calcio y fosfato normales"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La PTH sube el calcio y aumenta la eliminación renal de fosfato.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un paciente con cetoacidosis diabética respira rápido y profundo. Eso se debe a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una acidosis respiratoria"
+        },
+        {
+         "key": "b",
+         "text": "La compensación respiratoria de una acidosis metabólica"
+        },
+        {
+         "key": "c",
+         "text": "Una alcalosis metabólica"
+        },
+        {
+         "key": "d",
+         "text": "Ansiedad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la respiración de Kussmaul, que baja la PaCO₂ para compensar la acidosis.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica por qué una persona con diabetes tipo 1 sin insulina tiene hiperglicemia aunque no coma.",
+       "options": null,
+       "answer": null,
+       "explanation": "Sin insulina el músculo y el tejido adiposo no captan glucosa, y el hígado no recibe la señal de frenar: sigue produciendo glucosa por glucogenólisis y gluconeogénesis, estimulado por el glucagón. Por eso la glicemia sube incluso en ayunas."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Bases Morfológicas y Estructurales I",
    "cards": [
     {
@@ -4916,6 +5645,520 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "De pie, mirando al frente, con los brazos a los lados, las palmas hacia adelante y los pies juntos. Se usa como referencia común: todos los términos de posición y dirección se describen desde ella, sin importar cómo esté el paciente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Bases Morfológicas y Estructurales II",
+   "cards": [
+    {
+     "front": "¿Cuáles son las cavidades del corazón y qué válvula separa a cada aurícula de su ventrículo?",
+     "back": "Dos aurículas y dos ventrículos. La válvula tricúspide separa las cavidades derechas y la mitral (bicúspide), las izquierdas."
+    },
+    {
+     "front": "¿Qué válvulas están a la salida de los ventrículos?",
+     "back": "La pulmonar, a la salida del ventrículo derecho, y la aórtica, a la salida del izquierdo. Ambas son semilunares."
+    },
+    {
+     "front": "¿Qué irriga la arteria coronaria izquierda?",
+     "back": "Se divide en descendente anterior, que irriga la cara anterior del ventrículo izquierdo y dos tercios anteriores del septum, y circunfleja, que irriga la cara lateral."
+    },
+    {
+     "front": "¿Dónde está el nodo sinusal?",
+     "back": "En la pared de la aurícula derecha, cerca de la desembocadura de la vena cava superior. Es el marcapasos normal del corazón."
+    },
+    {
+     "front": "¿Cuántos lóbulos tiene cada pulmón?",
+     "back": "El derecho tiene tres (superior, medio e inferior) y el izquierdo dos (superior e inferior), con la língula en el superior."
+    },
+    {
+     "front": "¿Por qué un cuerpo extraño aspirado cae más seguido al bronquio derecho?",
+     "back": "Porque el bronquio principal derecho es más corto, más ancho y más vertical que el izquierdo."
+    },
+    {
+     "front": "¿Qué estructuras pasan por el hiato esofágico del diafragma?",
+     "back": "El esófago y los nervios vagos, a la altura de T10."
+    },
+    {
+     "front": "¿Cuáles son las partes del intestino delgado?",
+     "back": "Duodeno, yeyuno e íleon."
+    },
+    {
+     "front": "¿Qué es el ángulo de Treitz?",
+     "back": "La flexura duodenoyeyunal, sostenida por el ligamento de Treitz. Marca el límite entre hemorragia digestiva alta y baja."
+    },
+    {
+     "front": "¿Qué irrigan las tres ramas viscerales impares de la aorta abdominal?",
+     "back": "El tronco celíaco irriga el intestino anterior (estómago, hígado, bazo, duodeno proximal); la mesentérica superior, el intestino medio hasta los dos tercios del colon transverso; y la mesentérica inferior, el resto hasta el recto superior."
+    },
+    {
+     "front": "¿Qué es el sistema porta hepático?",
+     "back": "La vena porta lleva al hígado la sangre venosa del tubo digestivo, el bazo y el páncreas. Se forma por la unión de la vena mesentérica superior y la esplénica."
+    },
+    {
+     "front": "¿Qué es la nefrona?",
+     "back": "La unidad funcional del riñón: corpúsculo renal (glomérulo y cápsula de Bowman), túbulo contorneado proximal, asa de Henle, túbulo contorneado distal y túbulo colector."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Bases Morfológicas y Estructurales II",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La válvula entre la aurícula izquierda y el ventrículo izquierdo es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Tricúspide"
+        },
+        {
+         "key": "b",
+         "text": "Pulmonar"
+        },
+        {
+         "key": "c",
+         "text": "Mitral"
+        },
+        {
+         "key": "d",
+         "text": "Aórtica"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La mitral separa las cavidades izquierdas; la tricúspide, las derechas.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la válvula auriculoventricular izquierda."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Cuántos lóbulos tiene el pulmón izquierdo?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Uno"
+        },
+        {
+         "key": "b",
+         "text": "Dos"
+        },
+        {
+         "key": "c",
+         "text": "Tres"
+        },
+        {
+         "key": "d",
+         "text": "Cuatro"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El izquierdo tiene lóbulo superior e inferior, con la língula, porque deja espacio al corazón.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el número de lóbulos."
+        },
+        {
+         "label": "Descarta",
+         "text": "tres lóbulos tiene el derecho."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un cuerpo extraño aspirado suele ir al bronquio derecho porque este es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Más largo y horizontal"
+        },
+        {
+         "key": "b",
+         "text": "Más corto, ancho y vertical"
+        },
+        {
+         "key": "c",
+         "text": "Más estrecho"
+        },
+        {
+         "key": "d",
+         "text": "Más posterior"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Su forma más corta, ancha y vertical sigue la dirección de la tráquea.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la razón anatómica."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La arteria mesentérica superior irriga:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El estómago y el bazo"
+        },
+        {
+         "key": "b",
+         "text": "El intestino medio"
+        },
+        {
+         "key": "c",
+         "text": "El recto inferior"
+        },
+        {
+         "key": "d",
+         "text": "Los riñones"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Irriga el intestino medio: desde el duodeno distal hasta los dos tercios del colon transverso.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el territorio de la mesentérica superior."
+        },
+        {
+         "label": "Descarta",
+         "text": "el estómago y el bazo son del tronco celíaco."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La vena porta se forma por la unión de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Las venas cavas"
+        },
+        {
+         "key": "b",
+         "text": "La mesentérica superior y la esplénica"
+        },
+        {
+         "key": "c",
+         "text": "Las venas renales"
+        },
+        {
+         "key": "d",
+         "text": "Las venas suprahepáticas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La mesentérica superior y la esplénica se unen detrás del cuello del páncreas.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el origen de la porta."
+        },
+        {
+         "label": "Descarta",
+         "text": "las suprahepáticas sacan la sangre del hígado hacia la cava."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Nombra las partes de la nefrona en el orden en que las recorre el filtrado.",
+       "options": null,
+       "answer": null,
+       "explanation": "Glomérulo y cápsula de Bowman, túbulo contorneado proximal, asa de Henle (rama descendente y ascendente), túbulo contorneado distal y túbulo colector."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Bioestadística",
+   "cards": [
+    {
+     "front": "¿Qué diferencia a una variable cualitativa de una cuantitativa?",
+     "back": "La cualitativa expresa una categoría (nominal, como el grupo sanguíneo, u ordinal, como el estadio de un cáncer). La cuantitativa expresa una cantidad (discreta, como el número de hijos, o continua, como la presión arterial)."
+    },
+    {
+     "front": "¿Cuándo conviene usar la mediana en vez del promedio?",
+     "back": "Cuando la distribución es asimétrica o tiene valores extremos, porque la mediana no se deja arrastrar por ellos."
+    },
+    {
+     "front": "¿Qué mide la desviación estándar?",
+     "back": "Cuánto se alejan, en promedio, los datos de su media. Es la raíz cuadrada de la varianza."
+    },
+    {
+     "front": "¿Qué porcentaje de los datos queda dentro de 1, 2 y 3 desviaciones estándar en una distribución normal?",
+     "back": "Cerca de 68 %, 95 % y 99,7 %."
+    },
+    {
+     "front": "¿Qué es un valor p?",
+     "back": "La probabilidad de observar un resultado igual o más extremo que el obtenido si la hipótesis nula fuera cierta."
+    },
+    {
+     "front": "¿Qué es el error tipo I?",
+     "back": "Rechazar la hipótesis nula cuando es verdadera (un falso positivo). Su probabilidad máxima es alfa, usualmente 0,05."
+    },
+    {
+     "front": "¿Qué es el error tipo II?",
+     "back": "No rechazar la hipótesis nula cuando es falsa (un falso negativo). Su probabilidad es beta; la potencia del estudio es 1 menos beta."
+    },
+    {
+     "front": "¿Qué indica un intervalo de confianza del 95 %?",
+     "back": "Un rango construido con un método que, repetido muchas veces, contendría el valor real en el 95 % de las muestras."
+    },
+    {
+     "front": "¿Qué es la sensibilidad de un examen?",
+     "back": "La proporción de enfermos que dan positivo: verdaderos positivos / (verdaderos positivos + falsos negativos)."
+    },
+    {
+     "front": "¿Qué es la especificidad de un examen?",
+     "back": "La proporción de sanos que dan negativo: verdaderos negativos / (verdaderos negativos + falsos positivos)."
+    },
+    {
+     "front": "¿De qué depende el valor predictivo positivo?",
+     "back": "De la sensibilidad, la especificidad y, sobre todo, de la prevalencia: con prevalencia baja, el VPP baja."
+    },
+    {
+     "front": "¿Qué prueba compara dos promedios de grupos independientes con distribución normal?",
+     "back": "La prueba t de Student para muestras independientes. Para proporciones se usa chi cuadrado."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Bioestadística",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Los ingresos de una comuna tienen unos pocos valores muy altos. ¿Qué medida resume mejor el ingreso típico?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Promedio"
+        },
+        {
+         "key": "b",
+         "text": "Mediana"
+        },
+        {
+         "key": "c",
+         "text": "Rango"
+        },
+        {
+         "key": "d",
+         "text": "Varianza"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La mediana no se deja arrastrar por los valores extremos.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la medida robusta."
+        },
+        {
+         "label": "Descarta",
+         "text": "el promedio sube por los pocos ingresos muy altos."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En una distribución normal, ¿qué porcentaje de los datos queda a menos de 2 desviaciones estándar de la media?",
+       "options": [
+        {
+         "key": "a",
+         "text": "50 %"
+        },
+        {
+         "key": "b",
+         "text": "68 %"
+        },
+        {
+         "key": "c",
+         "text": "95 %"
+        },
+        {
+         "key": "d",
+         "text": "99,7 %"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Cerca del 95 % de los datos queda entre la media menos y más dos desviaciones estándar.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la regla 68-95-99,7."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Rechazar la hipótesis nula cuando es verdadera es un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Error tipo I"
+        },
+        {
+         "key": "b",
+         "text": "Error tipo II"
+        },
+        {
+         "key": "c",
+         "text": "Sesgo de selección"
+        },
+        {
+         "key": "d",
+         "text": "Error de medición"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Es un falso positivo del estudio, cuya probabilidad máxima es alfa.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el nombre del error."
+        },
+        {
+         "label": "Descarta",
+         "text": "el tipo II es no rechazar una nula falsa."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un examen se aplica a 100 enfermos y da positivo en 90. Su sensibilidad es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 %"
+        },
+        {
+         "key": "b",
+         "text": "45 %"
+        },
+        {
+         "key": "c",
+         "text": "90 %"
+        },
+        {
+         "key": "d",
+         "text": "No se puede saber"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Sensibilidad = verdaderos positivos / total de enfermos.",
+       "steps": [
+        {
+         "label": "Datos",
+         "text": "90 positivos entre 100 enfermos."
+        },
+        {
+         "label": "Cálculo",
+         "text": "90 / 100 = 0,9."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Si la prevalencia de una enfermedad baja, el valor predictivo positivo de un examen:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sube"
+        },
+        {
+         "key": "b",
+         "text": "Baja"
+        },
+        {
+         "key": "c",
+         "text": "No cambia"
+        },
+        {
+         "key": "d",
+         "text": "Se iguala a la sensibilidad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Con menos enfermos, una mayor parte de los positivos son falsos positivos.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el efecto de la prevalencia."
+        },
+        {
+         "label": "Idea clave",
+         "text": "la sensibilidad y la especificidad no cambian, pero el VPP sí."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué significa un valor p de 0,03 en un ensayo que compara dos tratamientos.",
+       "options": null,
+       "answer": null,
+       "explanation": "Si en realidad no hubiera diferencia entre los tratamientos, habría un 3 % de probabilidad de observar una diferencia igual o mayor a la encontrada. Como es menor que 0,05, se considera estadísticamente significativa, pero no dice cuán grande ni cuán importante es la diferencia."
       }
      ]
     }
@@ -5181,6 +6424,2937 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Clínica Médico Quirúrgica I",
+   "cards": [
+    {
+     "front": "¿Con qué cifras se diagnostica hipertensión arterial en Chile?",
+     "back": "Presión sistólica de 140 mmHg o más, o diastólica de 90 mmHg o más, confirmada en mediciones repetidas (perfil de presión) o con MAPA."
+    },
+    {
+     "front": "¿Cuáles son los fármacos de primera línea en la hipertensión?",
+     "back": "IECA o ARA II, bloqueadores de canales de calcio (amlodipino) y diuréticos tiazídicos. Muchas veces se combinan."
+    },
+    {
+     "front": "¿Qué cambios del ECG sugieren un infarto con elevación del ST?",
+     "back": "Supradesnivel del ST en dos o más derivaciones contiguas, o un bloqueo de rama izquierda nuevo, en un paciente con dolor torácico."
+    },
+    {
+     "front": "¿Cuál es el tratamiento de reperfusión de elección en el infarto con supradesnivel ST?",
+     "back": "La angioplastía primaria si se puede hacer a tiempo; si no, trombolisis dentro de las primeras horas. El infarto con supradesnivel ST tiene garantía GES."
+    },
+    {
+     "front": "¿Qué es la troponina?",
+     "back": "Una proteína del músculo cardíaco que sube en sangre cuando hay necrosis miocárdica. Es el marcador más sensible y específico de infarto."
+    },
+    {
+     "front": "¿Qué síntomas sugieren insuficiencia cardíaca izquierda?",
+     "back": "Disnea de esfuerzo, ortopnea, disnea paroxística nocturna, crepitaciones pulmonares y tercer ruido."
+    },
+    {
+     "front": "¿Qué fármacos mejoran la sobrevida en la insuficiencia cardíaca con fracción de eyección reducida?",
+     "back": "IECA, ARA II o sacubitril-valsartán; betabloqueadores; antagonistas de la aldosterona; e inhibidores de SGLT2."
+    },
+    {
+     "front": "¿Qué es la fibrilación auricular y cuál es su principal riesgo?",
+     "back": "Una arritmia con actividad auricular caótica y ritmo ventricular irregular. Su principal riesgo es la embolía, sobre todo el accidente cerebrovascular."
+    },
+    {
+     "front": "¿Para qué sirve el puntaje CHA₂DS₂-VASc?",
+     "back": "Para estimar el riesgo de embolía en la fibrilación auricular y decidir si anticoagular."
+    },
+    {
+     "front": "¿Qué define a la EPOC en la espirometría?",
+     "back": "Una relación VEF1/CVF menor a 0,7 después del broncodilatador, que muestra obstrucción no completamente reversible."
+    },
+    {
+     "front": "¿Qué diferencia al asma de la EPOC en la espirometría?",
+     "back": "En el asma la obstrucción suele ser reversible con el broncodilatador; en la EPOC es persistente."
+    },
+    {
+     "front": "¿Qué es la escala CURB-65?",
+     "back": "Un puntaje de gravedad de la neumonía: confusión, urea elevada, frecuencia respiratoria de 30 o más, presión baja y edad de 65 o más. Ayuda a decidir si hospitalizar."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Clínica Médico Quirúrgica I",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Cuál es el marcador más sensible y específico de necrosis miocárdica?",
+       "options": [
+        {
+         "key": "a",
+         "text": "CK total"
+        },
+        {
+         "key": "b",
+         "text": "Troponina"
+        },
+        {
+         "key": "c",
+         "text": "LDH"
+        },
+        {
+         "key": "d",
+         "text": "Mioglobina"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La troponina es la más sensible y específica del miocardio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un paciente con dolor torácico tiene supradesnivel del ST en V1 a V4. La prioridad es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Esperar el resultado de la troponina"
+        },
+        {
+         "key": "b",
+         "text": "Reperfundir con angioplastía o trombolisis"
+        },
+        {
+         "key": "c",
+         "text": "Dar un AINE y observar"
+        },
+        {
+         "key": "d",
+         "text": "Pedir una ecografía abdominal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "En un infarto con supradesnivel ST no se espera la troponina: el tiempo es miocardio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El principal riesgo de la fibrilación auricular es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hipertensión"
+        },
+        {
+         "key": "b",
+         "text": "Embolía, sobre todo cerebral"
+        },
+        {
+         "key": "c",
+         "text": "Neumonía"
+        },
+        {
+         "key": "d",
+         "text": "Hipoglicemia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La aurícula que no se contrae favorece trombos que pueden embolizar al cerebro.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La EPOC se confirma en la espirometría con:",
+       "options": [
+        {
+         "key": "a",
+         "text": "VEF1/CVF menor a 0,7 después del broncodilatador"
+        },
+        {
+         "key": "b",
+         "text": "Reversibilidad completa con el broncodilatador"
+        },
+        {
+         "key": "c",
+         "text": "CVF aumentada"
+        },
+        {
+         "key": "d",
+         "text": "Espirometría normal"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Una obstrucción que persiste después del broncodilatador define la EPOC.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la reversibilidad completa sugiere asma."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Qué grupo de fármacos NO es de primera línea en la hipertensión?",
+       "options": [
+        {
+         "key": "a",
+         "text": "IECA"
+        },
+        {
+         "key": "b",
+         "text": "Bloqueadores de canales de calcio"
+        },
+        {
+         "key": "c",
+         "text": "Diuréticos tiazídicos"
+        },
+        {
+         "key": "d",
+         "text": "Benzodiazepinas"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Las benzodiazepinas no son antihipertensivos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Nombra los síntomas típicos de la insuficiencia cardíaca izquierda y explica por qué aparece la ortopnea.",
+       "options": null,
+       "answer": null,
+       "explanation": "Disnea de esfuerzo, ortopnea, disnea paroxística nocturna, fatiga y crepitaciones pulmonares. Al acostarse vuelve más sangre venosa al corazón; el ventrículo izquierdo insuficiente no la maneja, sube la presión en los capilares pulmonares y aparece congestión y disnea, que mejora al sentarse."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Clínica Médico Quirúrgica II",
+   "cards": [
+    {
+     "front": "¿Con qué criterios se diagnostica diabetes mellitus?",
+     "back": "Glicemia en ayunas de 126 mg/dl o más en dos ocasiones; glicemia de 200 o más a las 2 horas de una prueba de tolerancia a la glucosa; glicemia al azar de 200 o más con síntomas; o hemoglobina glicosilada de 6,5 % o más."
+    },
+    {
+     "front": "¿Cuál es el fármaco de primera línea en la diabetes tipo 2?",
+     "back": "La metformina, junto con cambios en la alimentación y la actividad física, salvo contraindicación."
+    },
+    {
+     "front": "¿Qué es la hemoglobina glicosilada (HbA1c)?",
+     "back": "El porcentaje de hemoglobina unida a glucosa. Refleja el promedio de glicemia de los últimos 2 a 3 meses."
+    },
+    {
+     "front": "¿Qué complicaciones microvasculares tiene la diabetes?",
+     "back": "Retinopatía, nefropatía y neuropatía."
+    },
+    {
+     "front": "¿Cuál es la causa más frecuente de úlcera péptica?",
+     "back": "La infección por Helicobacter pylori, seguida del uso de AINE."
+    },
+    {
+     "front": "¿Cómo se trata la infección por Helicobacter pylori?",
+     "back": "Con un inhibidor de la bomba de protones y dos o más antibióticos (esquemas como amoxicilina con claritromicina, o cuádruple con bismuto), y luego se confirma la erradicación."
+    },
+    {
+     "front": "¿Qué caracteriza el dolor de la apendicitis aguda?",
+     "back": "Empieza periumbilical o epigástrico y migra a la fosa ilíaca derecha, con anorexia, náuseas y a veces fiebre."
+    },
+    {
+     "front": "¿Qué es la colecistitis aguda?",
+     "back": "La inflamación de la vesícula, casi siempre por un cálculo que obstruye el conducto cístico. Da dolor en el hipocondrio derecho, fiebre y signo de Murphy."
+    },
+    {
+     "front": "¿Qué es la tríada de Charcot?",
+     "back": "Fiebre, ictericia y dolor en el hipocondrio derecho. Sugiere colangitis aguda, una urgencia."
+    },
+    {
+     "front": "¿Cuáles son las causas más frecuentes de pancreatitis aguda?",
+     "back": "La litiasis biliar y el alcohol."
+    },
+    {
+     "front": "¿Qué diferencia la hemorragia digestiva alta de la baja?",
+     "back": "La alta se origina antes del ángulo de Treitz y se manifiesta con hematemesis o melena. La baja, después, y suele dar hematoquecia."
+    },
+    {
+     "front": "¿Qué tiene de particular el cáncer de vesícula en Chile?",
+     "back": "Chile tiene una de las tasas más altas del mundo, sobre todo en mujeres. Por eso la colecistectomía en pacientes con colelitiasis entre 35 y 49 años tiene garantía GES."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Clínica Médico Quirúrgica II",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Cuál de estos resultados confirma por sí solo una diabetes?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Glicemia en ayunas de 110 mg/dl"
+        },
+        {
+         "key": "b",
+         "text": "HbA1c de 6,5 %"
+        },
+        {
+         "key": "c",
+         "text": "Glicemia de 150 mg/dl después de comer"
+        },
+        {
+         "key": "d",
+         "text": "Glucosuria aislada"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Una HbA1c de 6,5 % o más es criterio diagnóstico.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "110 mg/dl en ayunas es glicemia alterada, no diabetes."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El fármaco inicial en la diabetes tipo 2 sin contraindicaciones es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Insulina"
+        },
+        {
+         "key": "b",
+         "text": "Metformina"
+        },
+        {
+         "key": "c",
+         "text": "Glibenclamida"
+        },
+        {
+         "key": "d",
+         "text": "Corticoides"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La metformina es la primera línea.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Fiebre, ictericia y dolor en el hipocondrio derecho sugieren:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hepatitis A"
+        },
+        {
+         "key": "b",
+         "text": "Colangitis aguda"
+        },
+        {
+         "key": "c",
+         "text": "Apendicitis"
+        },
+        {
+         "key": "d",
+         "text": "Úlcera duodenal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la tríada de Charcot.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La causa más frecuente de úlcera péptica es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El estrés"
+        },
+        {
+         "key": "b",
+         "text": "Helicobacter pylori"
+        },
+        {
+         "key": "c",
+         "text": "El café"
+        },
+        {
+         "key": "d",
+         "text": "El tabaco"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Helicobacter pylori es la causa más frecuente, seguida de los AINE.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un paciente tiene melena. La hemorragia se origina probablemente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "En el recto"
+        },
+        {
+         "key": "b",
+         "text": "Antes del ángulo de Treitz"
+        },
+        {
+         "key": "c",
+         "text": "En el colon sigmoides"
+        },
+        {
+         "key": "d",
+         "text": "En el ano"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La melena es sangre digerida y suele venir del tubo digestivo alto.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Describe la evolución típica del dolor en una apendicitis aguda y explica por qué cambia de lugar.",
+       "options": null,
+       "answer": null,
+       "explanation": "Empieza como un dolor vago periumbilical o epigástrico, porque la distensión del apéndice estimula fibras viscerales que el cerebro localiza mal. Horas después migra a la fosa ilíaca derecha, cuando la inflamación alcanza el peritoneo parietal, que tiene inervación somática y localiza bien el dolor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Clínica Médico Quirúrgica III",
+   "cards": [
+    {
+     "front": "¿Cómo se define la enfermedad renal crónica?",
+     "back": "Una alteración de la estructura o función renal por más de 3 meses: filtración glomerular menor a 60 ml/min/1,73 m² o marcadores de daño, como albuminuria."
+    },
+    {
+     "front": "¿Cuáles son las causas más frecuentes de enfermedad renal crónica?",
+     "back": "La diabetes y la hipertensión arterial."
+    },
+    {
+     "front": "¿Cómo se clasifica la lesión renal aguda según su causa?",
+     "back": "Prerrenal (baja perfusión, como la deshidratación), renal o intrínseca (necrosis tubular aguda, glomerulonefritis) y posrenal (obstrucción de la vía urinaria)."
+    },
+    {
+     "front": "¿Qué hallazgo del ECG sugiere hiperkalemia?",
+     "back": "Ondas T altas y picudas; con niveles mayores, ensanchamiento del QRS y riesgo de arritmia."
+    },
+    {
+     "front": "¿Cómo se trata de urgencia una hiperkalemia con cambios en el ECG?",
+     "back": "Gluconato de calcio para estabilizar la membrana cardíaca, insulina con glucosa y salbutamol para meter el potasio a las células, y medidas para eliminarlo."
+    },
+    {
+     "front": "¿Qué datos del hemograma orientan a una anemia hemolítica?",
+     "back": "Reticulocitos elevados, LDH alta, bilirrubina indirecta alta y haptoglobina baja."
+    },
+    {
+     "front": "¿Qué sugiere una pancitopenia?",
+     "back": "Falla de la médula ósea (aplasia, infiltración por leucemia o cáncer) o destrucción periférica, como en el hiperesplenismo."
+    },
+    {
+     "front": "¿Qué es la neutropenia febril y por qué es una urgencia?",
+     "back": "Fiebre en un paciente con neutrófilos menores a 500/mm³, típicamente después de quimioterapia. Requiere antibióticos de amplio espectro de inmediato."
+    },
+    {
+     "front": "¿Qué es la sepsis según Sepsis-3?",
+     "back": "Una disfunción orgánica que amenaza la vida, causada por una respuesta desregulada a una infección (aumento de 2 o más puntos del SOFA)."
+    },
+    {
+     "front": "¿Qué es el shock séptico?",
+     "back": "Una sepsis que requiere vasopresores para mantener una presión arterial media de 65 mmHg o más y tiene un lactato mayor a 2 mmol/l pese a reponer volumen."
+    },
+    {
+     "front": "¿Qué primeras medidas se toman en un paciente con sepsis?",
+     "back": "Hemocultivos, antibióticos de amplio espectro precoces, reposición de volumen con cristaloides, medir lactato y vasopresores si la presión no responde."
+    },
+    {
+     "front": "¿Cuáles son los agentes más frecuentes de la infección urinaria baja en la mujer?",
+     "back": "Escherichia coli, seguida de otros gramnegativos y Staphylococcus saprophyticus."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Clínica Médico Quirúrgica III",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un paciente deshidratado por diarrea tiene creatinina elevada que se normaliza al hidratarlo. Su lesión renal fue:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Prerrenal"
+        },
+        {
+         "key": "b",
+         "text": "Renal intrínseca"
+        },
+        {
+         "key": "c",
+         "text": "Posrenal"
+        },
+        {
+         "key": "d",
+         "text": "Crónica"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Baja perfusión que revierte con volumen: prerrenal.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Ante una hiperkalemia con ondas T picudas, lo primero para proteger el corazón es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Furosemida"
+        },
+        {
+         "key": "b",
+         "text": "Gluconato de calcio"
+        },
+        {
+         "key": "c",
+         "text": "Bicarbonato oral"
+        },
+        {
+         "key": "d",
+         "text": "Diálisis inmediata"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El calcio estabiliza la membrana cardíaca en minutos; no baja el potasio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "¿Qué perfil sugiere hemólisis?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Reticulocitos bajos y haptoglobina alta"
+        },
+        {
+         "key": "b",
+         "text": "Reticulocitos altos, LDH alta y haptoglobina baja"
+        },
+        {
+         "key": "c",
+         "text": "Ferritina baja"
+        },
+        {
+         "key": "d",
+         "text": "VCM alto con B12 baja"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La médula responde con reticulocitos; la destrucción sube la LDH y consume haptoglobina.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un paciente con quimioterapia tiene fiebre y 300 neutrófilos/mm³. Hay que:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Esperar 48 horas"
+        },
+        {
+         "key": "b",
+         "text": "Iniciar antibióticos de amplio espectro de inmediato"
+        },
+        {
+         "key": "c",
+         "text": "Dar solo paracetamol"
+        },
+        {
+         "key": "d",
+         "text": "Repetir el hemograma en una semana"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La neutropenia febril es una urgencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El agente más frecuente de la infección urinaria en la mujer joven es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Proteus"
+        },
+        {
+         "key": "b",
+         "text": "Escherichia coli"
+        },
+        {
+         "key": "c",
+         "text": "Pseudomonas"
+        },
+        {
+         "key": "d",
+         "text": "Candida"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Escherichia coli causa la mayoría.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Enumera las primeras medidas en un paciente con sospecha de sepsis.",
+       "options": null,
+       "answer": null,
+       "explanation": "Tomar hemocultivos, iniciar antibióticos de amplio espectro en la primera hora, reponer volumen con cristaloides, medir lactato, buscar y controlar el foco infeccioso, y usar vasopresores si la presión arterial media sigue bajo 65 mmHg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Consultorio Jurídico I",
+   "cards": [
+    {
+     "front": "¿Qué es una clínica o consultorio jurídico?",
+     "back": "Un espacio de la universidad donde los estudiantes, bajo supervisión de abogados, atienden casos reales de personas que no pueden pagar un abogado."
+    },
+    {
+     "front": "¿Qué diferencia hay entre patrocinio y poder?",
+     "back": "El patrocinio es la defensa técnica que asume un abogado habilitado (Ley 18.120, artículo 1). El poder o mandato judicial permite representar a la parte en el juicio y puede conferirse también a estudiantes y egresados habilitados (artículo 2)."
+    },
+    {
+     "front": "¿Qué es el privilegio de pobreza?",
+     "back": "El beneficio que permite litigar sin pagar ciertos gastos del juicio. Las personas patrocinadas por las Corporaciones de Asistencia Judicial lo gozan por el solo ministerio de la ley."
+    },
+    {
+     "front": "¿Qué es la Corporación de Asistencia Judicial?",
+     "back": "Un servicio público que da asesoría y defensa jurídica gratuita a personas sin recursos. Allí se hace la práctica profesional obligatoria para obtener el título."
+    },
+    {
+     "front": "¿Qué datos se recogen en la primera atención?",
+     "back": "Identificación y contacto, relato de los hechos, documentos, situación socioeconómica, plazos urgentes y qué espera la persona."
+    },
+    {
+     "front": "¿Qué es un plazo fatal?",
+     "back": "Un plazo que, al vencer, extingue el derecho de hacer el trámite sin necesidad de que la otra parte lo pida. En el Código de Procedimiento Civil la regla general es que los plazos legales son fatales."
+    },
+    {
+     "front": "¿Cómo se computan los plazos de días en el Código de Procedimiento Civil?",
+     "back": "Son de días hábiles, sin contar domingos ni festivos (artículo 66)."
+    },
+    {
+     "front": "¿Qué es una ficha de caso?",
+     "back": "El registro donde se anotan los hechos, las gestiones realizadas, los plazos y las decisiones, para que cualquier integrante del equipo pueda continuar el caso."
+    },
+    {
+     "front": "¿Por qué se deriva un caso?",
+     "back": "Porque no corresponde a la competencia del consultorio, hay conflicto de interés, o la persona necesita otro servicio, como la Defensoría Penal Pública en materia penal."
+    },
+    {
+     "front": "¿Quién defiende a un imputado que no tiene abogado?",
+     "back": "La Defensoría Penal Pública, que asegura defensa letrada en el proceso penal."
+    },
+    {
+     "front": "¿Qué debe saber el cliente al terminar la entrevista?",
+     "back": "Qué se hará, quién lo hará, en qué plazo, qué documentos debe traer y cómo comunicarse con el equipo."
+    },
+    {
+     "front": "¿Qué hacer cuando un caso excede lo que el estudiante sabe?",
+     "back": "Consultar al abogado supervisor antes de dar una respuesta al cliente. Una orientación errónea puede hacer perder un derecho."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Consultorio Jurídico I",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La defensa técnica del abogado en un juicio se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Patrocinio"
+        },
+        {
+         "key": "b",
+         "text": "Privilegio de pobreza"
+        },
+        {
+         "key": "c",
+         "text": "Cuota litis"
+        },
+        {
+         "key": "d",
+         "text": "Mediación"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Patrocinio, Ley 18.120.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La práctica profesional obligatoria para obtener el título se hace en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La Corte Suprema"
+        },
+        {
+         "key": "b",
+         "text": "La Corporación de Asistencia Judicial"
+        },
+        {
+         "key": "c",
+         "text": "El Ministerio Público"
+        },
+        {
+         "key": "d",
+         "text": "Una notaría"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Corporación de Asistencia Judicial.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "En el Código de Procedimiento Civil los plazos de días:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Son de días corridos"
+        },
+        {
+         "key": "b",
+         "text": "No cuentan domingos ni festivos"
+        },
+        {
+         "key": "c",
+         "text": "Se cuentan en horas"
+        },
+        {
+         "key": "d",
+         "text": "Los fija el cliente"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 66 del Código de Procedimiento Civil.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una persona imputada de un delito y sin abogado debe ser derivada a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La Defensoría Penal Pública"
+        },
+        {
+         "key": "b",
+         "text": "El Registro Civil"
+        },
+        {
+         "key": "c",
+         "text": "La Dirección del Trabajo"
+        },
+        {
+         "key": "d",
+         "text": "El Servicio de Impuestos Internos"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Defensoría Penal Pública.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Ante una duda que el estudiante no puede resolver, lo correcto es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Responder lo que parezca razonable"
+        },
+        {
+         "key": "b",
+         "text": "Consultar al abogado supervisor"
+        },
+        {
+         "key": "c",
+         "text": "Cerrar el caso"
+        },
+        {
+         "key": "d",
+         "text": "Pedir al cliente que busque en internet"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Consultar al supervisor.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Enumera los datos que registrarías en la primera atención de un caso de alimentos.",
+       "options": null,
+       "answer": null,
+       "explanation": "Identificación y contacto de quien consulta, del niño y del demandado; relación de filiación y documentos que la acreditan; ingresos y gastos del hogar; ingresos conocidos del demandado; pensión actual si existe; y si ya hubo mediación."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Consultorio Jurídico II",
+   "cards": [
+    {
+     "front": "¿Qué etapas tiene el procedimiento ordinario de familia?",
+     "back": "Demanda, audiencia preparatoria y audiencia de juicio (Ley 19.968)."
+    },
+    {
+     "front": "¿Qué se hace en la audiencia preparatoria de familia?",
+     "back": "Se ratifica la demanda y se contesta, se busca una solución colaborativa, se fijan los hechos a probar y se ofrece la prueba."
+    },
+    {
+     "front": "¿Qué es una pensión de alimentos provisoria?",
+     "back": "La que el juez fija al inicio del juicio de alimentos, mientras se decide la pensión definitiva."
+    },
+    {
+     "front": "¿Qué es el procedimiento monitorio laboral?",
+     "back": "Un procedimiento rápido para demandas laborales de baja cuantía y otras materias que señala la ley, en que el juez puede acoger o rechazar la demanda de inmediato si tiene antecedentes suficientes."
+    },
+    {
+     "front": "¿Qué es la tutela laboral?",
+     "back": "Un procedimiento para proteger los derechos fundamentales del trabajador vulnerados en la relación laboral."
+    },
+    {
+     "front": "¿Qué plazo hay para demandar un despido injustificado?",
+     "back": "60 días hábiles desde la separación, que se suspenden mientras se tramita un reclamo ante la Inspección del Trabajo, con un máximo de 90 días hábiles (artículo 168 del Código del Trabajo)."
+    },
+    {
+     "front": "¿Qué es una medida de protección en familia?",
+     "back": "Una medida que el juez de familia adopta para proteger a un niño, niña o adolescente cuyos derechos están amenazados o vulnerados."
+    },
+    {
+     "front": "¿Qué es un juicio ejecutivo?",
+     "back": "Un procedimiento para obtener el cumplimiento forzado de una obligación que consta en un título ejecutivo, como una sentencia firme o un pagaré."
+    },
+    {
+     "front": "¿Qué se hace si el demandado de alimentos no paga?",
+     "back": "Se pide la liquidación de la deuda y se solicitan apremios, como el arresto nocturno, la retención de devoluciones de impuestos o la suspensión de la licencia de conducir."
+    },
+    {
+     "front": "¿Cómo se cierra un caso en la clínica?",
+     "back": "Informando al cliente del resultado y de sus derechos posteriores, devolviendo documentos y dejando registrado el estado final en la ficha."
+    },
+    {
+     "front": "¿Qué es una audiencia de juicio?",
+     "back": "La audiencia en que se rinde la prueba ante el juez y se dicta sentencia, de inmediato o en un plazo breve."
+    },
+    {
+     "front": "¿Qué revisa el supervisor antes de presentar un escrito?",
+     "back": "Que los hechos y peticiones sean correctos, que se acompañen los documentos, que el plazo esté vigente y que el escrito vaya al tribunal competente."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Consultorio Jurídico II",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El procedimiento ordinario de familia tiene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Solo una audiencia"
+        },
+        {
+         "key": "b",
+         "text": "Audiencia preparatoria y audiencia de juicio"
+        },
+        {
+         "key": "c",
+         "text": "Tres audiencias de prueba"
+        },
+        {
+         "key": "d",
+         "text": "Ninguna audiencia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Preparatoria y de juicio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La pensión que fija el juez al inicio del juicio de alimentos es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Definitiva"
+        },
+        {
+         "key": "b",
+         "text": "Provisoria"
+        },
+        {
+         "key": "c",
+         "text": "Compensatoria"
+        },
+        {
+         "key": "d",
+         "text": "Voluntaria"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Provisoria.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El plazo para demandar un despido injustificado es, por regla general, de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 días"
+        },
+        {
+         "key": "b",
+         "text": "30 días corridos"
+        },
+        {
+         "key": "c",
+         "text": "60 días hábiles"
+        },
+        {
+         "key": "d",
+         "text": "1 año"
+        }
+       ],
+       "answer": "c",
+       "explanation": "60 días hábiles (artículo 168 del Código del Trabajo).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un procedimiento laboral para proteger derechos fundamentales del trabajador es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La tutela laboral"
+        },
+        {
+         "key": "b",
+         "text": "El juicio ejecutivo"
+        },
+        {
+         "key": "c",
+         "text": "La mediación"
+        },
+        {
+         "key": "d",
+         "text": "El recurso de nulidad"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Tutela laboral.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un pagaré impago se cobra mediante:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Juicio ejecutivo"
+        },
+        {
+         "key": "b",
+         "text": "Medida de protección"
+        },
+        {
+         "key": "c",
+         "text": "Tutela laboral"
+        },
+        {
+         "key": "d",
+         "text": "Divorcio"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Juicio ejecutivo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Nombra dos apremios que se pueden pedir contra quien no paga una pensión de alimentos.",
+       "options": null,
+       "answer": null,
+       "explanation": "Por ejemplo, arresto nocturno, retención de la devolución de impuestos, suspensión de la licencia de conducir o retención de fondos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Contratos",
+   "cards": [
+    {
+     "front": "¿Cómo define la compraventa el artículo 1793?",
+     "back": "Un contrato en que una de las partes se obliga a dar una cosa y la otra a pagarla en dinero. Aquella vende y esta compra; el dinero es el precio."
+    },
+    {
+     "front": "¿Cuándo se perfecciona la compraventa (artículo 1801)?",
+     "back": "Cuando las partes convienen en la cosa y en el precio. Pero la venta de bienes raíces, servidumbres y censos, y la de una sucesión hereditaria, requiere escritura pública."
+    },
+    {
+     "front": "¿Cuáles son las obligaciones del vendedor?",
+     "back": "La entrega o tradición de la cosa y el saneamiento, que comprende el de la evicción y el de los vicios redhibitorios."
+    },
+    {
+     "front": "¿Qué es la lesión enorme en la compraventa de inmuebles?",
+     "back": "Sufre lesión enorme el vendedor cuando el precio que recibe es inferior a la mitad del justo precio, y el comprador cuando el justo precio es inferior a la mitad del precio que paga (artículo 1889)."
+    },
+    {
+     "front": "¿Qué es el arrendamiento (artículo 1915)?",
+     "back": "Un contrato en que las dos partes se obligan recíprocamente, la una a conceder el goce de una cosa, o a ejecutar una obra o prestar un servicio, y la otra a pagar por este goce, obra o servicio un precio determinado."
+    },
+    {
+     "front": "¿Qué ley regula el arrendamiento de predios urbanos?",
+     "back": "La Ley 18.101."
+    },
+    {
+     "front": "¿Qué es el mandato (artículo 2116)?",
+     "back": "Un contrato en que una persona confía la gestión de uno o más negocios a otra, que se hace cargo de ellos por cuenta y riesgo de la primera."
+    },
+    {
+     "front": "¿Qué es el comodato?",
+     "back": "El préstamo de uso: una parte entrega gratuitamente a otra una especie mueble o raíz para que haga uso de ella, con cargo de restituir la misma especie después de terminado el uso (artículo 2174)."
+    },
+    {
+     "front": "¿Qué es el mutuo?",
+     "back": "El préstamo de consumo: una parte entrega a otra cierta cantidad de cosas fungibles con cargo de restituir otras tantas del mismo género y calidad (artículo 2196)."
+    },
+    {
+     "front": "¿Qué es la fianza?",
+     "back": "Una obligación accesoria en virtud de la cual una o más personas responden de una obligación ajena, comprometiéndose a cumplirla en todo o parte si el deudor principal no la cumple (artículo 2335)."
+    },
+    {
+     "front": "¿Qué es la promesa de celebrar un contrato (artículo 1554)?",
+     "back": "Un contrato que obliga a celebrar otro en el futuro. Debe constar por escrito, el contrato prometido no debe ser ineficaz, debe tener un plazo o condición y especificar el contrato prometido."
+    },
+    {
+     "front": "¿Qué es la hipoteca?",
+     "back": "Un derecho de prenda constituido sobre inmuebles que no dejan por eso de permanecer en poder del deudor (artículo 2407). Se otorga por escritura pública y se inscribe."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Contratos",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La compraventa de un inmueble se perfecciona:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Con el acuerdo verbal sobre cosa y precio"
+        },
+        {
+         "key": "b",
+         "text": "Por escritura pública"
+        },
+        {
+         "key": "c",
+         "text": "Con la entrega de las llaves"
+        },
+        {
+         "key": "d",
+         "text": "Con el pago completo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es un contrato solemne (artículo 1801).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una casa con justo precio de $100 millones se vende en $40 millones. El vendedor:",
+       "options": [
+        {
+         "key": "a",
+         "text": "No puede reclamar nada"
+        },
+        {
+         "key": "b",
+         "text": "Sufre lesión enorme"
+        },
+        {
+         "key": "c",
+         "text": "Debe pagar una multa"
+        },
+        {
+         "key": "d",
+         "text": "Pierde la casa"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Recibe menos de la mitad del justo precio (artículo 1889).",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "40 es menor que 50, la mitad de 100."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El préstamo gratuito de un auto para usarlo y devolverlo es un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Mutuo"
+        },
+        {
+         "key": "b",
+         "text": "Comodato"
+        },
+        {
+         "key": "c",
+         "text": "Depósito"
+        },
+        {
+         "key": "d",
+         "text": "Arrendamiento"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es comodato: préstamo de uso.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el mutuo es de cosas fungibles que se consumen."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Qué requisito NO exige el artículo 1554 para la promesa?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Que conste por escrito"
+        },
+        {
+         "key": "b",
+         "text": "Plazo o condición"
+        },
+        {
+         "key": "c",
+         "text": "Especificar el contrato prometido"
+        },
+        {
+         "key": "d",
+         "text": "Escritura pública siempre"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Basta que conste por escrito.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La hipoteca recae sobre:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Muebles que se entregan al acreedor"
+        },
+        {
+         "key": "b",
+         "text": "Inmuebles que siguen en poder del deudor"
+        },
+        {
+         "key": "c",
+         "text": "Créditos"
+        },
+        {
+         "key": "d",
+         "text": "Dinero"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 2407.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Qué obligaciones tiene el vendedor en una compraventa y en qué consiste cada una?",
+       "options": null,
+       "answer": null,
+       "explanation": "Entregar la cosa (hacer la tradición) y sanearla. El saneamiento de la evicción ampara al comprador si un tercero lo priva de la cosa por un derecho anterior a la venta. El de los vicios redhibitorios lo protege de defectos ocultos y graves que existían al momento de la venta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Cumplimiento e Incumplimiento de las Obligaciones Contractuales",
+   "cards": [
+    {
+     "front": "¿Qué es el pago efectivo (artículo 1568)?",
+     "back": "La prestación de lo que se debe. Debe hacerse conforme al tenor de la obligación: el acreedor no está obligado a recibir otra cosa ni por partes."
+    },
+    {
+     "front": "¿Qué dice el artículo 1545 del Código Civil?",
+     "back": "\"Todo contrato legalmente celebrado es una ley para los contratantes, y no puede ser invalidado sino por su consentimiento mutuo o por causas legales.\""
+    },
+    {
+     "front": "¿Qué dice el artículo 1546?",
+     "back": "Que los contratos deben ejecutarse de buena fe y obligan no solo a lo que en ellos se expresa, sino a todo lo que emana de su naturaleza o que por ley o costumbre les pertenece."
+    },
+    {
+     "front": "¿Cuándo está el deudor en mora (artículo 1551)?",
+     "back": "Cuando no ha cumplido en el término estipulado; si la ley exige requerirlo, cuando ha sido judicialmente reconvenido; o cuando la cosa solo podía darse o ejecutarse en cierto tiempo y lo dejó pasar."
+    },
+    {
+     "front": "¿Cuáles son los requisitos de la indemnización de perjuicios contractual?",
+     "back": "Incumplimiento imputable (con dolo o culpa), perjuicio, relación de causalidad y mora del deudor."
+    },
+    {
+     "front": "¿Qué comprende la indemnización según el artículo 1556?",
+     "back": "El daño emergente y el lucro cesante."
+    },
+    {
+     "front": "¿Qué perjuicios responde el deudor según el artículo 1558?",
+     "back": "Si no hay dolo, solo los previstos o que pudieron preverse al contratar. Si hay dolo, también los imprevistos que fueron consecuencia inmediata o directa del incumplimiento."
+    },
+    {
+     "front": "¿Cuáles son los grados de culpa del artículo 44?",
+     "back": "Grave, leve y levísima. Responde de la culpa leve el deudor en los contratos que se hacen para beneficio recíproco de las partes (artículo 1547)."
+    },
+    {
+     "front": "¿Qué es el caso fortuito (artículo 45)?",
+     "back": "El imprevisto al que no es posible resistir, como un naufragio, un terremoto o los actos de autoridad. Por regla general libera al deudor."
+    },
+    {
+     "front": "¿Qué es la condición resolutoria tácita (artículo 1489)?",
+     "back": "En los contratos bilaterales va envuelta la condición de no cumplirse por uno de los contratantes lo pactado. El otro puede pedir la resolución o el cumplimiento, con indemnización de perjuicios."
+    },
+    {
+     "front": "¿Qué es la excepción de contrato no cumplido (artículo 1552)?",
+     "back": "En los contratos bilaterales, ninguno de los contratantes está en mora dejando de cumplir lo pactado mientras el otro no lo cumple o no se allana a cumplirlo."
+    },
+    {
+     "front": "¿En qué plazo prescribe la acción ordinaria y la ejecutiva (artículo 2515)?",
+     "back": "La ordinaria, en 5 años. La ejecutiva, en 3 años, y luego se convierte en ordinaria y dura 2 más."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Cumplimiento e Incumplimiento de las Obligaciones Contractuales",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "\"Todo contrato legalmente celebrado es una ley para los contratantes\" lo dice el artículo:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1437"
+        },
+        {
+         "key": "b",
+         "text": "1545"
+        },
+        {
+         "key": "c",
+         "text": "1556"
+        },
+        {
+         "key": "d",
+         "text": "2314"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 1545.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el 1437 enumera las fuentes de las obligaciones; el 2314 es la responsabilidad extracontractual."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En un contrato de beneficio recíproco, el deudor responde de la culpa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Grave"
+        },
+        {
+         "key": "b",
+         "text": "Leve"
+        },
+        {
+         "key": "c",
+         "text": "Levísima"
+        },
+        {
+         "key": "d",
+         "text": "De ninguna culpa"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Culpa leve (artículo 1547).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si el deudor actuó con dolo, responde de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Solo los perjuicios previstos"
+        },
+        {
+         "key": "b",
+         "text": "También los imprevistos que fueron consecuencia directa del incumplimiento"
+        },
+        {
+         "key": "c",
+         "text": "Ningún perjuicio"
+        },
+        {
+         "key": "d",
+         "text": "Solo el lucro cesante"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El dolo agrava la responsabilidad (artículo 1558).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un vendedor no entrega la cosa. El comprador puede pedir, según el artículo 1489:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Solo el cumplimiento"
+        },
+        {
+         "key": "b",
+         "text": "La resolución o el cumplimiento, con indemnización de perjuicios"
+        },
+        {
+         "key": "c",
+         "text": "Solo la nulidad"
+        },
+        {
+         "key": "d",
+         "text": "Solo la indemnización"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la condición resolutoria tácita.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La acción ejecutiva prescribe en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 año"
+        },
+        {
+         "key": "b",
+         "text": "3 años"
+        },
+        {
+         "key": "c",
+         "text": "5 años"
+        },
+        {
+         "key": "d",
+         "text": "10 años"
+        }
+       ],
+       "answer": "b",
+       "explanation": "3 años (artículo 2515).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la excepción de contrato no cumplido con un ejemplo.",
+       "options": null,
+       "answer": null,
+       "explanation": "En un contrato bilateral, una parte puede negarse a cumplir mientras la otra no cumpla o no se allane a cumplir, y no queda en mora (artículo 1552). Por ejemplo, si el comprador demanda la entrega del auto sin haber pagado el precio que debía pagar primero o a la vez, el vendedor puede oponer esta excepción."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Administrativo I",
+   "cards": [
+    {
+     "front": "¿Qué es el principio de juridicidad (artículos 6 y 7 de la Constitución)?",
+     "back": "Los órganos del Estado deben someter su acción a la Constitución y a las normas dictadas conforme a ella, actuar previa investidura regular, dentro de su competencia y en la forma que prescriba la ley."
+    },
+    {
+     "front": "¿Qué sanción establece el artículo 7 inciso 3 de la Constitución?",
+     "back": "Todo acto en contravención a ese artículo es nulo y originará las responsabilidades y sanciones que la ley señale."
+    },
+    {
+     "front": "¿Qué ley es la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado?",
+     "back": "La Ley 18.575."
+    },
+    {
+     "front": "¿Qué ley regula el procedimiento administrativo?",
+     "back": "La Ley 19.880, de bases de los procedimientos administrativos."
+    },
+    {
+     "front": "¿Qué es un acto administrativo según la Ley 19.880?",
+     "back": "Las decisiones formales que emiten los órganos de la Administración que contienen declaraciones de voluntad, realizadas en el ejercicio de una potestad pública."
+    },
+    {
+     "front": "¿Qué presunción tienen los actos administrativos?",
+     "back": "Presunción de legalidad, imperio y exigibilidad frente a sus destinatarios desde su entrada en vigencia (artículo 3 de la Ley 19.880)."
+    },
+    {
+     "front": "¿Qué diferencia a la centralización de la descentralización administrativa?",
+     "back": "En la centralización los órganos actúan con la personalidad jurídica del Estado (Fisco). En la descentralizada tienen personalidad jurídica y patrimonio propios, como las municipalidades."
+    },
+    {
+     "front": "¿Qué es la desconcentración?",
+     "back": "La radicación de potestades en un órgano inferior dentro de la misma persona jurídica, como las Secretarías Regionales Ministeriales."
+    },
+    {
+     "front": "¿Qué recursos administrativos establece la Ley 19.880?",
+     "back": "El recurso de reposición, ante el mismo órgano, y el jerárquico, ante el superior. Ambos se presentan dentro de 5 días."
+    },
+    {
+     "front": "¿Qué es el silencio administrativo positivo?",
+     "back": "Si la Administración no resuelve en plazo una solicitud, el interesado puede denunciarlo y, tras cinco días sin respuesta, se entiende aceptada (artículo 64 de la Ley 19.880), salvo excepciones."
+    },
+    {
+     "front": "¿Qué hace la Contraloría General de la República?",
+     "back": "Ejerce el control de legalidad de los actos de la Administración (toma de razón), fiscaliza el ingreso y la inversión de los fondos públicos y lleva la contabilidad de la Nación."
+    },
+    {
+     "front": "¿Qué es la toma de razón?",
+     "back": "El control preventivo de legalidad que hace la Contraloría sobre decretos y resoluciones antes de que entren en vigencia."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Administrativo I",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La Ley de Bases de los Procedimientos Administrativos es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 18.575"
+        },
+        {
+         "key": "b",
+         "text": "Ley 19.880"
+        },
+        {
+         "key": "c",
+         "text": "Ley 18.695"
+        },
+        {
+         "key": "d",
+         "text": "Ley 20.285"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Ley 19.880.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la 18.575 es la de Bases Generales de la Administración; la 18.695, de municipalidades; la 20.285, de transparencia."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una municipalidad es un órgano:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Centralizado"
+        },
+        {
+         "key": "b",
+         "text": "Descentralizado"
+        },
+        {
+         "key": "c",
+         "text": "Desconcentrado sin personalidad"
+        },
+        {
+         "key": "d",
+         "text": "Judicial"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Tiene personalidad jurídica y patrimonio propios.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El recurso administrativo que se presenta ante el mismo órgano que dictó el acto es el de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Reposición"
+        },
+        {
+         "key": "b",
+         "text": "Jerárquico"
+        },
+        {
+         "key": "c",
+         "text": "Protección"
+        },
+        {
+         "key": "d",
+         "text": "Apelación"
+        }
+       ],
+       "answer": "a",
+       "explanation": "El de reposición.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El control preventivo de legalidad de los decretos lo hace:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El Tribunal Constitucional"
+        },
+        {
+         "key": "b",
+         "text": "La Contraloría mediante la toma de razón"
+        },
+        {
+         "key": "c",
+         "text": "La Corte Suprema"
+        },
+        {
+         "key": "d",
+         "text": "El Congreso"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La toma de razón de la Contraloría.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Los actos administrativos gozan de presunción de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ilegalidad"
+        },
+        {
+         "key": "b",
+         "text": "Legalidad"
+        },
+        {
+         "key": "c",
+         "text": "Nulidad"
+        },
+        {
+         "key": "d",
+         "text": "Inexistencia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Presunción de legalidad (artículo 3 de la Ley 19.880).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica el principio de juridicidad de los artículos 6 y 7 de la Constitución y su sanción.",
+       "options": null,
+       "answer": null,
+       "explanation": "Los órganos del Estado deben actuar sometidos a la Constitución y a las leyes, con investidura regular, dentro de su competencia y en la forma que prescribe la ley; ninguna magistratura puede atribuirse más autoridad o derechos que los que se le hayan conferido expresamente. El acto que contraviene estas reglas es nulo y origina responsabilidades (artículo 7 inciso 3)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Administrativo II",
+   "cards": [
+    {
+     "front": "¿Dónde se establece la responsabilidad del Estado en la Constitución?",
+     "back": "En el artículo 38 inciso 2: cualquier persona lesionada en sus derechos por la Administración, sus organismos o las municipalidades puede reclamar ante los tribunales."
+    },
+    {
+     "front": "¿Qué es la falta de servicio?",
+     "back": "El factor de atribución de la responsabilidad del Estado: el servicio no funcionó, funcionó mal o funcionó tardíamente. Está en el artículo 42 de la Ley 18.575."
+    },
+    {
+     "front": "¿Qué órganos quedan fuera del título de la Ley 18.575 donde está el artículo 42?",
+     "back": "Según su artículo 21, entre otros: la Contraloría, el Banco Central, las Fuerzas Armadas y de Orden y Seguridad, los gobiernos regionales, las municipalidades y las empresas públicas creadas por ley. Las municipalidades responden por falta de servicio según su propia ley orgánica."
+    },
+    {
+     "front": "¿Qué establece la Ley 19.966 sobre la responsabilidad de los servicios de salud públicos?",
+     "back": "Que responden por falta de servicio, y que antes de demandar hay que pasar por una mediación ante el Consejo de Defensa del Estado."
+    },
+    {
+     "front": "¿Qué es la nulidad de derecho público?",
+     "back": "La sanción a los actos de los órganos del Estado dictados en contravención a los artículos 6 y 7 de la Constitución."
+    },
+    {
+     "front": "¿Qué ley regula las compras públicas?",
+     "back": "La Ley 19.886, de bases sobre contratos administrativos de suministro y prestación de servicios, con la plataforma Mercado Público."
+    },
+    {
+     "front": "¿Qué es la licitación pública?",
+     "back": "Un procedimiento concursal en que la Administración invita a los interesados a presentar ofertas y elige la más conveniente según bases previas."
+    },
+    {
+     "front": "¿Qué ley es el Estatuto Administrativo?",
+     "back": "La Ley 18.834, que regula la carrera funcionaria, los derechos, deberes y la responsabilidad de los funcionarios públicos."
+    },
+    {
+     "front": "¿Qué es un sumario administrativo?",
+     "back": "El procedimiento para investigar y sancionar la responsabilidad disciplinaria de un funcionario cuando la falta lo amerita."
+    },
+    {
+     "front": "¿Qué medidas disciplinarias contempla el Estatuto Administrativo?",
+     "back": "Censura, multa, suspensión del empleo y destitución."
+    },
+    {
+     "front": "¿Qué establece la Ley 20.285?",
+     "back": "La Ley de Transparencia: el derecho de acceso a la información pública y la transparencia activa, con el Consejo para la Transparencia como órgano garante."
+    },
+    {
+     "front": "¿Qué es el principio de probidad administrativa?",
+     "back": "Observar una conducta funcionaria intachable y un desempeño honesto y leal, con preeminencia del interés general sobre el particular (artículo 52 de la Ley 18.575)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Administrativo II",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El factor de atribución de la responsabilidad del Estado en la Ley 18.575 es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El dolo del funcionario"
+        },
+        {
+         "key": "b",
+         "text": "La falta de servicio"
+        },
+        {
+         "key": "c",
+         "text": "La culpa levísima"
+        },
+        {
+         "key": "d",
+         "text": "La responsabilidad objetiva absoluta"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La falta de servicio (artículo 42).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Antes de demandar a un hospital público por un daño en la atención, se debe:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hacer un sumario"
+        },
+        {
+         "key": "b",
+         "text": "Pasar por mediación ante el Consejo de Defensa del Estado"
+        },
+        {
+         "key": "c",
+         "text": "Recurrir a la Contraloría"
+        },
+        {
+         "key": "d",
+         "text": "Presentar un recurso de protección"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Ley 19.966 exige mediación previa.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La ley de compras públicas es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 19.886"
+        },
+        {
+         "key": "b",
+         "text": "Ley 18.834"
+        },
+        {
+         "key": "c",
+         "text": "Ley 20.285"
+        },
+        {
+         "key": "d",
+         "text": "Ley 19.880"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La Ley 19.886.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La medida disciplinaria más grave del Estatuto Administrativo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Censura"
+        },
+        {
+         "key": "b",
+         "text": "Multa"
+        },
+        {
+         "key": "c",
+         "text": "Suspensión"
+        },
+        {
+         "key": "d",
+         "text": "Destitución"
+        }
+       ],
+       "answer": "d",
+       "explanation": "La destitución.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El órgano garante del derecho de acceso a la información pública es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La Contraloría"
+        },
+        {
+         "key": "b",
+         "text": "El Consejo para la Transparencia"
+        },
+        {
+         "key": "c",
+         "text": "El Tribunal Constitucional"
+        },
+        {
+         "key": "d",
+         "text": "La Corte Suprema"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El Consejo para la Transparencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es la falta de servicio y da un ejemplo en el ámbito municipal.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es el mal funcionamiento del servicio: no actuó cuando debía, actuó mal o lo hizo tarde. Por ejemplo, un municipio que no repara ni señaliza un hoyo profundo en una vereda que conocía, y un peatón cae y se fractura: el municipio responde por falta de servicio."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Internacional Público",
+   "cards": [
+    {
+     "front": "¿Cuáles son las fuentes del derecho internacional según el artículo 38 del Estatuto de la Corte Internacional de Justicia?",
+     "back": "Los tratados, la costumbre internacional y los principios generales del derecho; como medios auxiliares, las decisiones judiciales y la doctrina."
+    },
+    {
+     "front": "¿Qué elementos tiene la costumbre internacional?",
+     "back": "Una práctica general y constante de los Estados (elemento material) y la convicción de que es jurídicamente obligatoria (opinio iuris)."
+    },
+    {
+     "front": "¿Qué es el principio pacta sunt servanda?",
+     "back": "Todo tratado en vigor obliga a las partes y debe ser cumplido por ellas de buena fe (artículo 26 de la Convención de Viena de 1969)."
+    },
+    {
+     "front": "¿Puede un Estado invocar su derecho interno para no cumplir un tratado?",
+     "back": "No. El artículo 27 de la Convención de Viena lo prohíbe."
+    },
+    {
+     "front": "¿Qué es una norma de ius cogens?",
+     "back": "Una norma imperativa aceptada por la comunidad internacional que no admite acuerdo en contrario, como la prohibición de la tortura o del genocidio. Un tratado contrario es nulo."
+    },
+    {
+     "front": "¿Cuáles son los elementos del Estado según la Convención de Montevideo (1933)?",
+     "back": "Población permanente, territorio determinado, gobierno y capacidad de entrar en relaciones con otros Estados."
+    },
+    {
+     "front": "¿Cuánto mide el mar territorial y la zona económica exclusiva?",
+     "back": "El mar territorial, hasta 12 millas marinas desde las líneas de base. La zona económica exclusiva, hasta 200 millas."
+    },
+    {
+     "front": "¿Qué prohíbe el artículo 2.4 de la Carta de la ONU?",
+     "back": "La amenaza o el uso de la fuerza contra la integridad territorial o la independencia política de cualquier Estado."
+    },
+    {
+     "front": "¿Qué excepciones tiene la prohibición del uso de la fuerza?",
+     "back": "La legítima defensa ante un ataque armado (artículo 51) y las medidas autorizadas por el Consejo de Seguridad bajo el Capítulo VII."
+    },
+    {
+     "front": "¿Qué órgano de la ONU tiene miembros permanentes con derecho a veto?",
+     "back": "El Consejo de Seguridad: Estados Unidos, Rusia, China, Francia y Reino Unido."
+    },
+    {
+     "front": "¿Qué hace la Corte Internacional de Justicia?",
+     "back": "Es el principal órgano judicial de la ONU. Resuelve controversias entre Estados que aceptan su jurisdicción y emite opiniones consultivas."
+    },
+    {
+     "front": "¿Qué casos ha tenido Chile ante la Corte Internacional de Justicia?",
+     "back": "Entre otros, la delimitación marítima con Perú (fallo de 2014), la obligación de negociar un acceso al Pacífico con Bolivia (2018) y el Silala con Bolivia (2022)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Internacional Público",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Las fuentes del derecho internacional se enumeran en el artículo 38 del:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Estatuto de la Corte Internacional de Justicia"
+        },
+        {
+         "key": "b",
+         "text": "Pacto de San José"
+        },
+        {
+         "key": "c",
+         "text": "Tratado de Lima"
+        },
+        {
+         "key": "d",
+         "text": "Código Civil"
+        }
+       ],
+       "answer": "a",
+       "explanation": "El artículo 38 del Estatuto de la Corte Internacional de Justicia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La convicción de que una práctica es jurídicamente obligatoria se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Pacta sunt servanda"
+        },
+        {
+         "key": "b",
+         "text": "Opinio iuris"
+        },
+        {
+         "key": "c",
+         "text": "Ius cogens"
+        },
+        {
+         "key": "d",
+         "text": "Rebus sic stantibus"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es el elemento subjetivo de la costumbre.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "¿Puede Chile alegar una ley interna para incumplir un tratado vigente?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sí, siempre"
+        },
+        {
+         "key": "b",
+         "text": "No, lo prohíbe el artículo 27 de la Convención de Viena"
+        },
+        {
+         "key": "c",
+         "text": "Solo si es una ley orgánica"
+        },
+        {
+         "key": "d",
+         "text": "Solo con aprobación del Senado"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El artículo 27 prohíbe invocar el derecho interno.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El mar territorial se extiende hasta:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3 millas"
+        },
+        {
+         "key": "b",
+         "text": "12 millas"
+        },
+        {
+         "key": "c",
+         "text": "24 millas"
+        },
+        {
+         "key": "d",
+         "text": "200 millas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "12 millas marinas.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "24 es la zona contigua; 200, la zona económica exclusiva."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Qué excepción permite el uso de la fuerza según la Carta de la ONU?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Recuperar territorio histórico"
+        },
+        {
+         "key": "b",
+         "text": "La legítima defensa ante un ataque armado"
+        },
+        {
+         "key": "c",
+         "text": "Proteger inversiones"
+        },
+        {
+         "key": "d",
+         "text": "Cambiar un gobierno"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La legítima defensa del artículo 51.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es el ius cogens y da dos ejemplos.",
+       "options": null,
+       "answer": null,
+       "explanation": "Son normas imperativas aceptadas por la comunidad internacional de Estados que no admiten acuerdo en contrario y solo pueden modificarse por otra norma del mismo carácter; un tratado que las contradiga es nulo (artículo 53 de la Convención de Viena). Ejemplos: la prohibición del genocidio y de la tortura."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Laboral",
+   "cards": [
+    {
+     "front": "¿Qué es el contrato individual de trabajo (artículo 7 del Código del Trabajo)?",
+     "back": "Una convención por la cual el empleador y el trabajador se obligan recíprocamente: este a prestar servicios personales bajo dependencia y subordinación del primero, y aquel a pagar por estos servicios una remuneración determinada."
+    },
+    {
+     "front": "¿Qué elemento distingue al contrato de trabajo de un contrato de honorarios?",
+     "back": "El vínculo de subordinación y dependencia: horario, instrucciones, control y continuidad de los servicios."
+    },
+    {
+     "front": "¿Qué presume el artículo 8 del Código del Trabajo?",
+     "back": "Que toda prestación de servicios en los términos del artículo 7 hace presumir la existencia de un contrato de trabajo."
+    },
+    {
+     "front": "¿En qué plazo debe escriturarse el contrato de trabajo?",
+     "back": "Dentro de 15 días desde la incorporación del trabajador, o de 5 días en contratos por obra, trabajo o servicio determinado o de duración inferior a 30 días."
+    },
+    {
+     "front": "¿Cuál es la jornada ordinaria máxima según la Ley 21.561?",
+     "back": "La ley \"de 40 horas\" la reduce gradualmente desde 45 horas semanales hasta 40 horas en 2028."
+    },
+    {
+     "front": "¿Qué son las causales del artículo 160?",
+     "back": "Causales de despido disciplinario sin indemnización, como la falta de probidad, el acoso sexual o laboral, las vías de hecho y el incumplimiento grave de las obligaciones del contrato."
+    },
+    {
+     "front": "¿Qué es la causal de necesidades de la empresa (artículo 161)?",
+     "back": "El despido por razones como la racionalización o modernización de la empresa, bajas en la productividad o cambios en el mercado. Da derecho a indemnización por años de servicio."
+    },
+    {
+     "front": "¿Cuánto es la indemnización por años de servicio?",
+     "back": "30 días de la última remuneración por cada año de servicio y fracción superior a seis meses, con un tope de 330 días (11 años), salvo pacto o contratos anteriores a 1981."
+    },
+    {
+     "front": "¿Qué es el aviso previo?",
+     "back": "El despido por necesidades de la empresa debe avisarse con 30 días de anticipación o pagar una indemnización sustitutiva equivalente a 30 días de remuneración."
+    },
+    {
+     "front": "¿En qué plazo se demanda por despido injustificado?",
+     "back": "Dentro de 60 días hábiles desde la separación del trabajador, plazo que se suspende al reclamar ante la Inspección del Trabajo, sin exceder 90 días hábiles."
+    },
+    {
+     "front": "¿Qué es el fuero maternal?",
+     "back": "La protección que impide despedir a la trabajadora durante el embarazo y hasta un año después de terminado el postnatal, salvo autorización judicial (desafuero)."
+    },
+    {
+     "front": "¿Qué es el procedimiento de tutela laboral?",
+     "back": "Un procedimiento especial para proteger los derechos fundamentales del trabajador vulnerados en la relación laboral, como la no discriminación, la integridad y la vida privada."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Laboral",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El elemento que distingue al contrato de trabajo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El pago en dinero"
+        },
+        {
+         "key": "b",
+         "text": "El vínculo de subordinación y dependencia"
+        },
+        {
+         "key": "c",
+         "text": "La firma ante notario"
+        },
+        {
+         "key": "d",
+         "text": "La jornada completa"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La subordinación y dependencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un trabajador con 7 años y 8 meses de servicio despedido por necesidades de la empresa tiene derecho a una indemnización por años de servicio de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "7 meses de remuneración"
+        },
+        {
+         "key": "b",
+         "text": "8 meses de remuneración"
+        },
+        {
+         "key": "c",
+         "text": "11 meses"
+        },
+        {
+         "key": "d",
+         "text": "Nada"
+        }
+       ],
+       "answer": "b",
+       "explanation": "30 días por año y fracción superior a seis meses.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "7 años y 8 meses = 8 años para la indemnización."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El despido por necesidades de la empresa sin aviso previo obliga a pagar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Nada adicional"
+        },
+        {
+         "key": "b",
+         "text": "Una indemnización sustitutiva de 30 días"
+        },
+        {
+         "key": "c",
+         "text": "Una multa a la Inspección"
+        },
+        {
+         "key": "d",
+         "text": "El doble de la indemnización por años"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Indemnización sustitutiva del aviso previo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El plazo para demandar por despido injustificado es de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "30 días corridos"
+        },
+        {
+         "key": "b",
+         "text": "60 días hábiles"
+        },
+        {
+         "key": "c",
+         "text": "6 meses"
+        },
+        {
+         "key": "d",
+         "text": "2 años"
+        }
+       ],
+       "answer": "b",
+       "explanation": "60 días hábiles, ampliables hasta 90 si se reclama ante la Inspección.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Una trabajadora embarazada:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Puede ser despedida libremente"
+        },
+        {
+         "key": "b",
+         "text": "Tiene fuero y solo puede ser despedida con autorización judicial"
+        },
+        {
+         "key": "c",
+         "text": "Pierde su contrato"
+        },
+        {
+         "key": "d",
+         "text": "Solo tiene fuero si trabaja en el Estado"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El fuero maternal exige desafuero judicial.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica cuándo un contrato a honorarios puede ser en realidad un contrato de trabajo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Cuando en los hechos hay subordinación y dependencia: horario fijo, instrucciones, control del empleador, continuidad y exclusividad de los servicios. El artículo 8 presume la existencia de un contrato de trabajo y los tribunales atienden a la realidad (primacía de la realidad), no al nombre del contrato."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Procesal Parte General",
+   "cards": [
+    {
+     "front": "¿Qué es la jurisdicción?",
+     "back": "El poder-deber del Estado de resolver los conflictos de relevancia jurídica con efecto de cosa juzgada. La Constitución (artículo 76) la radica exclusivamente en los tribunales establecidos por ley."
+    },
+    {
+     "front": "¿Cuáles son los momentos de la jurisdicción según el artículo 76 de la Constitución?",
+     "back": "Conocer, juzgar y hacer ejecutar lo juzgado."
+    },
+    {
+     "front": "¿Qué es el principio de inexcusabilidad?",
+     "back": "Requerido legalmente, un tribunal no puede excusarse de ejercer su autoridad ni aun por falta de ley que resuelva el asunto (artículo 76 de la Constitución y artículo 10 del Código Orgánico de Tribunales)."
+    },
+    {
+     "front": "¿Qué es el principio de pasividad?",
+     "back": "Los tribunales solo actúan a petición de parte, salvo los casos en que la ley los faculta para proceder de oficio (artículo 10 del COT)."
+    },
+    {
+     "front": "¿Qué es la acción procesal?",
+     "back": "El derecho de las personas de pedir a los tribunales que ejerzan su jurisdicción para resolver un conflicto."
+    },
+    {
+     "front": "¿Qué diferencia a la competencia absoluta de la relativa?",
+     "back": "La absoluta determina la jerarquía del tribunal (por cuantía, materia y fuero) y es de orden público. La relativa determina cuál tribunal de esa jerarquía (por territorio) y es prorrogable."
+    },
+    {
+     "front": "¿Qué es la prórroga de la competencia?",
+     "back": "Que las partes acuerden, expresa o tácitamente, someterse a un tribunal relativamente incompetente. Solo procede en primera instancia y en asuntos civiles contenciosos."
+    },
+    {
+     "front": "¿Qué es la cosa juzgada?",
+     "back": "El efecto de las sentencias firmes que las hace inimpugnables e inmutables. Tiene una acción (para exigir su cumplimiento) y una excepción (para impedir un nuevo juicio)."
+    },
+    {
+     "front": "¿Qué requisitos tiene la excepción de cosa juzgada (triple identidad)?",
+     "back": "Identidad legal de personas, de cosa pedida y de causa de pedir (artículo 177 del Código de Procedimiento Civil)."
+    },
+    {
+     "front": "¿Qué son los equivalentes jurisdiccionales?",
+     "back": "Actos que, sin ser sentencias, ponen fin al conflicto con efectos similares: la transacción, el avenimiento, la conciliación y la sentencia extranjera."
+    },
+    {
+     "front": "¿Qué es el ius postulandi?",
+     "back": "La capacidad para comparecer ante los tribunales. Según la Ley 18.120, en general se requiere patrocinio de abogado y mandato judicial a un habilitado."
+    },
+    {
+     "front": "¿Qué es el emplazamiento?",
+     "back": "La notificación válida de la demanda al demandado y el transcurso del plazo para contestarla. Es un trámite esencial."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Procesal Parte General",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un tribunal no puede negarse a resolver un asunto por falta de ley. Es el principio de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Pasividad"
+        },
+        {
+         "key": "b",
+         "text": "Inexcusabilidad"
+        },
+        {
+         "key": "c",
+         "text": "Territorialidad"
+        },
+        {
+         "key": "d",
+         "text": "Publicidad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Inexcusabilidad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La competencia relativa se determina por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La materia"
+        },
+        {
+         "key": "b",
+         "text": "La cuantía"
+        },
+        {
+         "key": "c",
+         "text": "El fuero"
+        },
+        {
+         "key": "d",
+         "text": "El territorio"
+        }
+       ],
+       "answer": "d",
+       "explanation": "El territorio determina la competencia relativa.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La prórroga de la competencia procede:",
+       "options": [
+        {
+         "key": "a",
+         "text": "En cualquier instancia y materia"
+        },
+        {
+         "key": "b",
+         "text": "Solo en primera instancia y en asuntos civiles contenciosos"
+        },
+        {
+         "key": "c",
+         "text": "Solo en materia penal"
+        },
+        {
+         "key": "d",
+         "text": "Nunca"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Solo en primera instancia y en asuntos civiles contenciosos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Qué identidades exige la excepción de cosa juzgada?",
+       "options": [
+        {
+         "key": "a",
+         "text": "De tribunal, juez y fecha"
+        },
+        {
+         "key": "b",
+         "text": "De personas, cosa pedida y causa de pedir"
+        },
+        {
+         "key": "c",
+         "text": "De abogados y partes"
+        },
+        {
+         "key": "d",
+         "text": "De plazos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Triple identidad del artículo 177 del Código de Procedimiento Civil.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Cuál NO es un equivalente jurisdiccional?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Transacción"
+        },
+        {
+         "key": "b",
+         "text": "Avenimiento"
+        },
+        {
+         "key": "c",
+         "text": "Conciliación"
+        },
+        {
+         "key": "d",
+         "text": "Demanda"
+        }
+       ],
+       "answer": "d",
+       "explanation": "La demanda inicia el juicio; no lo termina.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre competencia absoluta y relativa y por qué solo la segunda se puede prorrogar.",
+       "options": null,
+       "answer": null,
+       "explanation": "La absoluta determina la jerarquía del tribunal por cuantía, materia y fuero, y es de orden público porque protege la organización del Poder Judicial: las partes no pueden alterarla. La relativa determina qué tribunal de esa jerarquía conoce, según el territorio, y mira al interés de las partes, por eso pueden prorrogarla."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Procesal Penal",
+   "cards": [
+    {
+     "front": "¿Quién dirige la investigación penal en Chile?",
+     "back": "El Ministerio Público, en forma exclusiva (artículo 83 de la Constitución). Las policías actúan bajo su dirección."
+    },
+    {
+     "front": "¿Qué hace el juez de garantía?",
+     "back": "Asegura los derechos del imputado y de los demás intervinientes durante la investigación, controla la detención y resuelve medidas cautelares y salidas alternativas."
+    },
+    {
+     "front": "¿Quién dicta la sentencia en el juicio oral?",
+     "back": "El Tribunal de Juicio Oral en lo Penal, integrado por tres jueces."
+    },
+    {
+     "front": "¿En qué plazo debe ponerse al detenido ante el juez?",
+     "back": "Dentro de 24 horas, en la audiencia de control de la detención (artículo 131 del Código Procesal Penal)."
+    },
+    {
+     "front": "¿Qué es la formalización de la investigación (artículo 229)?",
+     "back": "La comunicación que el fiscal efectúa al imputado, en presencia del juez de garantía, de que desarrolla una investigación en su contra respecto de uno o más delitos determinados."
+    },
+    {
+     "front": "¿Qué dice el artículo 4 del Código Procesal Penal?",
+     "back": "Que ninguna persona será considerada culpable ni tratada como tal en tanto no fuere condenada por una sentencia firme (presunción de inocencia)."
+    },
+    {
+     "front": "¿Qué requisitos tiene la prisión preventiva (artículo 140)?",
+     "back": "Antecedentes que justifiquen la existencia del delito, que permitan presumir la participación del imputado, y que la libertad sea peligrosa para la seguridad de la sociedad o del ofendido, o que haya peligro de fuga u obstaculización."
+    },
+    {
+     "front": "¿Qué es la suspensión condicional del procedimiento?",
+     "back": "Una salida alternativa en que el fiscal, con acuerdo del imputado y aprobación del juez, suspende el procedimiento a cambio de que el imputado cumpla condiciones por un plazo de 1 a 3 años."
+    },
+    {
+     "front": "¿Qué es un acuerdo reparatorio?",
+     "back": "Una salida alternativa entre la víctima y el imputado, aprobada por el juez, en delitos que afectan bienes jurídicos disponibles de carácter patrimonial, lesiones menos graves o delitos culposos."
+    },
+    {
+     "front": "¿Qué es el procedimiento abreviado?",
+     "back": "Un procedimiento en que el imputado acepta los hechos y los antecedentes de la investigación, y el juez de garantía dicta sentencia sin juicio oral, con una pena que no puede superar la pedida por el fiscal."
+    },
+    {
+     "front": "¿Cuál es el plazo máximo de la investigación formalizada?",
+     "back": "2 años desde la formalización (artículo 247), salvo excepciones."
+    },
+    {
+     "front": "¿Qué recurso procede contra la sentencia del juicio oral?",
+     "back": "El recurso de nulidad, por infracción de derechos o garantías, o por errónea aplicación del derecho que influya en lo dispositivo (artículos 372 y siguientes)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Procesal Penal",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Quién dirige en forma exclusiva la investigación penal?",
+       "options": [
+        {
+         "key": "a",
+         "text": "El juez de garantía"
+        },
+        {
+         "key": "b",
+         "text": "El Ministerio Público"
+        },
+        {
+         "key": "c",
+         "text": "Carabineros"
+        },
+        {
+         "key": "d",
+         "text": "La víctima"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 83 de la Constitución.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un detenido debe ser puesto a disposición del juez dentro de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "12 horas"
+        },
+        {
+         "key": "b",
+         "text": "24 horas"
+        },
+        {
+         "key": "c",
+         "text": "48 horas"
+        },
+        {
+         "key": "d",
+         "text": "5 días"
+        }
+       ],
+       "answer": "b",
+       "explanation": "24 horas (artículo 131).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El fiscal comunica al imputado, ante el juez, que lo investiga por un delito determinado. Es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Acusación"
+        },
+        {
+         "key": "b",
+         "text": "Formalización de la investigación"
+        },
+        {
+         "key": "c",
+         "text": "Sentencia"
+        },
+        {
+         "key": "d",
+         "text": "Querella"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la formalización (artículo 229).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una salida alternativa en que el imputado cumple condiciones por un plazo de 1 a 3 años es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Suspensión condicional del procedimiento"
+        },
+        {
+         "key": "b",
+         "text": "Prisión preventiva"
+        },
+        {
+         "key": "c",
+         "text": "Acusación"
+        },
+        {
+         "key": "d",
+         "text": "Apelación"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Suspensión condicional del procedimiento.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La sentencia del juicio oral se impugna mediante el recurso de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Apelación"
+        },
+        {
+         "key": "b",
+         "text": "Casación en el fondo"
+        },
+        {
+         "key": "c",
+         "text": "Nulidad"
+        },
+        {
+         "key": "d",
+         "text": "Reposición"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Recurso de nulidad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica los requisitos de la prisión preventiva del artículo 140 del Código Procesal Penal.",
+       "options": null,
+       "answer": null,
+       "explanation": "Que existan antecedentes que justifiquen la existencia del delito; que existan antecedentes que permitan presumir fundadamente la participación del imputado; y que la prisión sea indispensable porque su libertad es peligrosa para la seguridad de la sociedad o del ofendido, o porque hay peligro de fuga u obstaculización de la investigación."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Derecho Romano",
    "cards": [
     {
@@ -5440,6 +9614,3188 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Derecho Societario",
+   "cards": [
+    {
+     "front": "¿Cómo define la sociedad el artículo 2053 del Código Civil?",
+     "back": "Como un contrato en que dos o más personas estipulan poner algo en común con la mira de repartir entre sí los beneficios que de ello provengan. Forma una persona jurídica distinta de los socios."
+    },
+    {
+     "front": "¿Qué tipos de sociedades existen en Chile?",
+     "back": "Colectiva, en comandita (simple y por acciones), de responsabilidad limitada, anónima (abierta o cerrada) y por acciones (SpA), además de la empresa individual de responsabilidad limitada."
+    },
+    {
+     "front": "¿Qué ley regula las sociedades de responsabilidad limitada?",
+     "back": "La Ley 3.918. Los socios responden hasta el monto de sus aportes o la suma mayor que fijen."
+    },
+    {
+     "front": "¿Qué ley regula las sociedades anónimas?",
+     "back": "La Ley 18.046."
+    },
+    {
+     "front": "¿Qué diferencia a una sociedad anónima abierta de una cerrada?",
+     "back": "La abierta inscribe sus acciones en el Registro de Valores y queda bajo la fiscalización de la Comisión para el Mercado Financiero. La cerrada no."
+    },
+    {
+     "front": "¿Qué es una SpA?",
+     "back": "Una sociedad por acciones regulada en el Código de Comercio (artículos 424 y siguientes), que puede tener un solo accionista y se rige en gran medida por sus estatutos."
+    },
+    {
+     "front": "¿Qué es la Ley 20.659?",
+     "back": "La que simplifica la constitución de sociedades: permite crearlas y modificarlas en línea en el Registro de Empresas y Sociedades (\"empresa en un día\")."
+    },
+    {
+     "front": "¿Qué órganos tiene una sociedad anónima?",
+     "back": "La junta de accionistas, el directorio y el gerente."
+    },
+    {
+     "front": "¿Qué diferencia a una junta ordinaria de una extraordinaria?",
+     "back": "La ordinaria se celebra una vez al año para materias como la memoria, el balance y la elección del directorio. La extraordinaria trata materias como la reforma de estatutos o la disolución."
+    },
+    {
+     "front": "¿Qué deberes tienen los directores de una sociedad anónima?",
+     "back": "Actuar con diligencia y cuidado, lealtad hacia la sociedad y reserva de la información, evitando conflictos de interés en operaciones con partes relacionadas."
+    },
+    {
+     "front": "¿Qué es el levantamiento del velo societario?",
+     "back": "Una doctrina que permite desconocer la personalidad jurídica de una sociedad cuando se usa para fraude o abuso, y alcanzar a los socios que la controlan."
+    },
+    {
+     "front": "¿Qué es el derecho a retiro?",
+     "back": "El derecho del accionista disidente de ciertos acuerdos de la junta (como la fusión o la transformación) a retirarse de la sociedad y que se le paguen sus acciones."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Societario",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La ley de sociedades anónimas es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 3.918"
+        },
+        {
+         "key": "b",
+         "text": "Ley 18.046"
+        },
+        {
+         "key": "c",
+         "text": "Ley 20.659"
+        },
+        {
+         "key": "d",
+         "text": "Ley 18.092"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Ley 18.046.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Qué sociedad puede constituirse con un solo accionista?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Colectiva"
+        },
+        {
+         "key": "b",
+         "text": "De responsabilidad limitada"
+        },
+        {
+         "key": "c",
+         "text": "Por acciones (SpA)"
+        },
+        {
+         "key": "d",
+         "text": "En comandita simple"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La SpA admite un solo accionista.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una reforma de estatutos de una sociedad anónima se acuerda en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Junta ordinaria"
+        },
+        {
+         "key": "b",
+         "text": "Junta extraordinaria"
+        },
+        {
+         "key": "c",
+         "text": "Sesión de directorio"
+        },
+        {
+         "key": "d",
+         "text": "Reunión de gerencia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es materia de junta extraordinaria.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La sociedad anónima abierta es fiscalizada por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El SII solamente"
+        },
+        {
+         "key": "b",
+         "text": "La Comisión para el Mercado Financiero"
+        },
+        {
+         "key": "c",
+         "text": "La Contraloría"
+        },
+        {
+         "key": "d",
+         "text": "El Banco Central"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Comisión para el Mercado Financiero.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Desconocer la personalidad jurídica de una sociedad usada para defraudar es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El derecho a retiro"
+        },
+        {
+         "key": "b",
+         "text": "El levantamiento del velo"
+        },
+        {
+         "key": "c",
+         "text": "La fusión"
+        },
+        {
+         "key": "d",
+         "text": "La transformación"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El levantamiento del velo societario.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es el derecho a retiro y en qué casos procede.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es el derecho del accionista que no está de acuerdo con ciertos acuerdos importantes de la junta a retirarse de la sociedad y recibir el valor de sus acciones. Procede, entre otros, ante la transformación, la fusión, la enajenación de una parte relevante del activo y otras materias que señala la ley."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Sucesorio",
+   "cards": [
+    {
+     "front": "¿Qué diferencia hay entre la sucesión testada y la intestada?",
+     "back": "En la testada se sigue la voluntad expresada en un testamento. En la intestada, o abintestato, la ley determina quiénes heredan."
+    },
+    {
+     "front": "¿Cuál es el primer orden de sucesión intestada?",
+     "back": "El de los hijos, con el cónyuge sobreviviente o el conviviente civil (artículo 988 del Código Civil)."
+    },
+    {
+     "front": "¿Cuánto recibe el cónyuge en el primer orden?",
+     "back": "El doble de lo que corresponde a cada hijo. Si hay un solo hijo, lo mismo que él."
+    },
+    {
+     "front": "¿Cuál es el segundo orden de sucesión?",
+     "back": "Si no hay hijos, el cónyuge o conviviente civil y los ascendientes de grado más próximo (artículo 989)."
+    },
+    {
+     "front": "¿Qué órdenes siguen después?",
+     "back": "El de los hermanos, el de los demás colaterales hasta el sexto grado y, al final, el Fisco."
+    },
+    {
+     "front": "¿Qué son las asignaciones forzosas (artículo 1167)?",
+     "back": "Las que el testador está obligado a hacer: los alimentos que se deben por ley, las legítimas y la cuarta de mejoras."
+    },
+    {
+     "front": "¿Quiénes son legitimarios (artículo 1182)?",
+     "back": "Los hijos, personalmente o representados, los ascendientes y el cónyuge sobreviviente. La Ley 20.830 agregó al conviviente civil."
+    },
+    {
+     "front": "¿Cómo se divide la herencia si hay legitimarios?",
+     "back": "La mitad legitimaria, una cuarta de mejoras y una cuarta de libre disposición."
+    },
+    {
+     "front": "¿Qué es el derecho de representación?",
+     "back": "El que permite heredar en el lugar de un padre o madre que no pudo o no quiso suceder, por ejemplo los nietos en lugar de un hijo fallecido (artículo 984)."
+    },
+    {
+     "front": "¿Dónde se tramita la posesión efectiva de una herencia intestada abierta en Chile?",
+     "back": "Ante el Servicio de Registro Civil e Identificación (Ley 19.903). Las testadas se tramitan ante tribunales."
+    },
+    {
+     "front": "¿Qué es aceptar con beneficio de inventario?",
+     "back": "Aceptar la herencia respondiendo de las deudas del causante solo hasta el valor de lo que se recibe."
+    },
+    {
+     "front": "¿Qué diferencia la indignidad del desheredamiento?",
+     "back": "La indignidad la declara la ley por conductas graves contra el causante. El desheredamiento lo dispone el testador en su testamento por causas legales."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Sucesorio",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Muere una persona sin testamento y deja cónyuge y dos hijos. ¿Qué parte recibe el cónyuge?",
+       "options": [
+        {
+         "key": "a",
+         "text": "1/3"
+        },
+        {
+         "key": "b",
+         "text": "1/2"
+        },
+        {
+         "key": "c",
+         "text": "1/4"
+        },
+        {
+         "key": "d",
+         "text": "Nada"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El cónyuge lleva el doble de cada hijo.",
+       "steps": [
+        {
+         "label": "Datos",
+         "text": "dos hijos y el cónyuge, que cuenta doble."
+        },
+        {
+         "label": "Cálculo",
+         "text": "1 + 1 + 2 = 4 partes; el cónyuge lleva 2 de 4."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La posesión efectiva de una herencia intestada abierta en Chile se pide en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El Registro Civil"
+        },
+        {
+         "key": "b",
+         "text": "La Corte Suprema"
+        },
+        {
+         "key": "c",
+         "text": "El Servicio de Impuestos Internos"
+        },
+        {
+         "key": "d",
+         "text": "El Conservador de Bienes Raíces"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Registro Civil, Ley 19.903.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Si hay legitimarios, la cuarta de libre disposición equivale a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La mitad de la herencia"
+        },
+        {
+         "key": "b",
+         "text": "Un cuarto de la herencia"
+        },
+        {
+         "key": "c",
+         "text": "Toda la herencia"
+        },
+        {
+         "key": "d",
+         "text": "Nada"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Un cuarto.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Los nietos heredan en lugar de su padre fallecido por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Derecho de transmisión"
+        },
+        {
+         "key": "b",
+         "text": "Derecho de representación"
+        },
+        {
+         "key": "c",
+         "text": "Acrecimiento"
+        },
+        {
+         "key": "d",
+         "text": "Sustitución"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Derecho de representación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Aceptar la herencia respondiendo de las deudas solo hasta lo recibido es aceptar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Pura y simplemente"
+        },
+        {
+         "key": "b",
+         "text": "Con beneficio de inventario"
+        },
+        {
+         "key": "c",
+         "text": "Bajo condición"
+        },
+        {
+         "key": "d",
+         "text": "Por mandato"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Beneficio de inventario.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica cómo se divide la herencia de una persona sin testamento que deja cónyuge y un hijo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Con un solo hijo, el cónyuge recibe lo mismo que él (artículo 988). La herencia se divide por mitades: 1/2 para el cónyuge y 1/2 para el hijo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho Tributario",
+   "cards": [
+    {
+     "front": "¿Qué es el principio de legalidad tributaria?",
+     "back": "Solo por ley se pueden establecer, modificar, suprimir o condonar tributos. Las leyes sobre tributos son de iniciativa exclusiva del Presidente de la República (artículos 63 y 65 de la Constitución)."
+    },
+    {
+     "front": "¿Qué otros principios tributarios garantiza el artículo 19 N.° 20?",
+     "back": "La igual repartición de los tributos en proporción a las rentas o en la progresión o forma que fije la ley, y la prohibición de tributos manifiestamente desproporcionados o injustos."
+    },
+    {
+     "front": "¿Qué diferencia a un impuesto, una tasa y una contribución?",
+     "back": "El impuesto no tiene contraprestación directa. La tasa se paga por un servicio estatal concreto. La contribución se paga por un beneficio derivado de una obra pública."
+    },
+    {
+     "front": "¿Qué es el hecho gravado?",
+     "back": "El hecho descrito por la ley cuya realización hace nacer la obligación tributaria."
+    },
+    {
+     "front": "¿Qué grava el Impuesto al Valor Agregado (IVA)?",
+     "back": "Las ventas de bienes y ciertos servicios, con una tasa general del 19 %. Está en el Decreto Ley 825."
+    },
+    {
+     "front": "¿Cómo funciona el IVA entre débito y crédito fiscal?",
+     "back": "El contribuyente paga la diferencia entre el IVA cobrado en sus ventas (débito) y el pagado en sus compras (crédito)."
+    },
+    {
+     "front": "¿Dónde está la Ley sobre Impuesto a la Renta?",
+     "back": "En el Decreto Ley 824."
+    },
+    {
+     "front": "¿Qué grava el Impuesto Global Complementario?",
+     "back": "Las rentas de las personas naturales con domicilio o residencia en Chile, con una tasa progresiva por tramos."
+    },
+    {
+     "front": "¿Qué organismo administra y fiscaliza los impuestos internos?",
+     "back": "El Servicio de Impuestos Internos (SII)."
+    },
+    {
+     "front": "¿Ante qué tribunales se reclaman las liquidaciones del SII?",
+     "back": "Ante los Tribunales Tributarios y Aduaneros, creados por la Ley 20.322."
+    },
+    {
+     "front": "¿Cuáles son los plazos de prescripción de la acción del SII para revisar y liquidar (artículo 200 del Código Tributario)?",
+     "back": "3 años desde la expiración del plazo legal para pagar, y 6 años si no se presentó la declaración o fue maliciosamente falsa."
+    },
+    {
+     "front": "¿Qué es la norma general antielusión?",
+     "back": "Las normas de los artículos 4 bis, ter y quáter del Código Tributario, que permiten al SII desconocer los efectos de actos realizados con abuso de las formas jurídicas o simulación para eludir impuestos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho Tributario",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Quién tiene la iniciativa exclusiva de las leyes sobre tributos?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cualquier parlamentario"
+        },
+        {
+         "key": "b",
+         "text": "El Presidente de la República"
+        },
+        {
+         "key": "c",
+         "text": "El SII"
+        },
+        {
+         "key": "d",
+         "text": "La Contraloría"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 65 de la Constitución.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La tasa general del IVA en Chile es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 %"
+        },
+        {
+         "key": "b",
+         "text": "15 %"
+        },
+        {
+         "key": "c",
+         "text": "19 %"
+        },
+        {
+         "key": "d",
+         "text": "27 %"
+        }
+       ],
+       "answer": "c",
+       "explanation": "19 %.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un comerciante vendió con IVA de $1.900 y compró con IVA de $1.200. Debe pagar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "$3.100"
+        },
+        {
+         "key": "b",
+         "text": "$1.900"
+        },
+        {
+         "key": "c",
+         "text": "$700"
+        },
+        {
+         "key": "d",
+         "text": "$1.200"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Débito menos crédito fiscal.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "1.900 − 1.200 = 700."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El reclamo contra una liquidación del SII se presenta ante:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El juzgado civil"
+        },
+        {
+         "key": "b",
+         "text": "El Tribunal Tributario y Aduanero"
+        },
+        {
+         "key": "c",
+         "text": "La Corte Suprema directamente"
+        },
+        {
+         "key": "d",
+         "text": "La Contraloría"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley 20.322.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Si un contribuyente no presentó su declaración, el SII puede liquidar dentro de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 año"
+        },
+        {
+         "key": "b",
+         "text": "3 años"
+        },
+        {
+         "key": "c",
+         "text": "6 años"
+        },
+        {
+         "key": "d",
+         "text": "10 años"
+        }
+       ],
+       "answer": "c",
+       "explanation": "6 años (artículo 200 del Código Tributario).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre impuesto, tasa y contribución con un ejemplo de cada uno.",
+       "options": null,
+       "answer": null,
+       "explanation": "Impuesto: se paga sin contraprestación directa, como el IVA. Tasa: se paga por un servicio estatal concreto, como los derechos por obtener un certificado municipal. Contribución: se paga por un beneficio de una obra pública; en Chile se llama así, en forma impropia, al impuesto territorial."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho de Familia",
+   "cards": [
+    {
+     "front": "¿Qué ley regula el matrimonio civil?",
+     "back": "La Ley 19.947 de Matrimonio Civil (2004), que incorporó el divorcio."
+    },
+    {
+     "front": "¿Desde qué edad se puede contraer matrimonio en Chile?",
+     "back": "Desde los 18 años. La Ley 21.515 (2022) eliminó el matrimonio de menores de edad."
+    },
+    {
+     "front": "¿Qué ley permitió el matrimonio entre personas del mismo sexo?",
+     "back": "La Ley 21.400 (2021)."
+    },
+    {
+     "front": "¿Qué es el Acuerdo de Unión Civil?",
+     "back": "Un contrato entre dos personas que comparten un hogar, para regular los efectos jurídicos de su vida afectiva en común. Lo crea la Ley 20.830 (2015)."
+    },
+    {
+     "front": "¿Qué tipos de divorcio existen?",
+     "back": "Por culpa, de común acuerdo (con al menos un año de cese de la convivencia) y unilateral (con al menos tres años de cese)."
+    },
+    {
+     "front": "¿Qué es la compensación económica?",
+     "back": "El derecho del cónyuge que, por dedicarse al cuidado de los hijos o del hogar, no pudo desarrollar una actividad remunerada o lo hizo en menor medida, a ser compensado al terminar el matrimonio (artículo 61 de la Ley 19.947)."
+    },
+    {
+     "front": "¿Qué regímenes patrimoniales hay en el matrimonio?",
+     "back": "Sociedad conyugal, separación total de bienes y participación en los gananciales."
+    },
+    {
+     "front": "¿Qué son los bienes familiares?",
+     "back": "El inmueble que sirve de residencia principal de la familia y los muebles que lo guarnecen, declarados así. No pueden enajenarse sin la voluntad de ambos cónyuges."
+    },
+    {
+     "front": "¿Qué tribunales conocen los asuntos de familia?",
+     "back": "Los Tribunales de Familia, creados por la Ley 19.968."
+    },
+    {
+     "front": "¿En qué materias es obligatoria la mediación previa?",
+     "back": "En alimentos, cuidado personal y relación directa y regular (artículo 106 de la Ley 19.968), salvo excepciones."
+    },
+    {
+     "front": "¿Qué ley regula el pago de pensiones de alimentos?",
+     "back": "La Ley 14.908, reforzada por la Ley 21.389 (2021), que creó el Registro Nacional de Deudores de Pensiones de Alimentos."
+    },
+    {
+     "front": "¿Qué estableció la Ley 19.585 sobre la filiación?",
+     "back": "La igualdad de todos los hijos, eliminando la distinción entre legítimos e ilegítimos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho de Familia",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El divorcio de común acuerdo exige un cese de la convivencia de al menos:",
+       "options": [
+        {
+         "key": "a",
+         "text": "6 meses"
+        },
+        {
+         "key": "b",
+         "text": "1 año"
+        },
+        {
+         "key": "c",
+         "text": "3 años"
+        },
+        {
+         "key": "d",
+         "text": "5 años"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Un año.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El divorcio unilateral exige un cese de la convivencia de al menos:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 año"
+        },
+        {
+         "key": "b",
+         "text": "2 años"
+        },
+        {
+         "key": "c",
+         "text": "3 años"
+        },
+        {
+         "key": "d",
+         "text": "10 años"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Tres años.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El Acuerdo de Unión Civil se creó por la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 19.947"
+        },
+        {
+         "key": "b",
+         "text": "Ley 20.830"
+        },
+        {
+         "key": "c",
+         "text": "Ley 21.400"
+        },
+        {
+         "key": "d",
+         "text": "Ley 14.908"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley 20.830.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Antes de demandar alimentos ante el tribunal de familia, por regla general se debe:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Pasar por mediación"
+        },
+        {
+         "key": "b",
+         "text": "Ir a la Corte Suprema"
+        },
+        {
+         "key": "c",
+         "text": "Notificar a Carabineros"
+        },
+        {
+         "key": "d",
+         "text": "Pagar una garantía"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Mediación previa obligatoria (artículo 106 de la Ley 19.968).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Qué régimen NO es un régimen patrimonial del matrimonio?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sociedad conyugal"
+        },
+        {
+         "key": "b",
+         "text": "Separación total de bienes"
+        },
+        {
+         "key": "c",
+         "text": "Participación en los gananciales"
+        },
+        {
+         "key": "d",
+         "text": "Comunidad hereditaria"
+        }
+       ],
+       "answer": "d",
+       "explanation": "La comunidad hereditaria nace de la muerte, no del matrimonio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es la compensación económica y a quién protege.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es el derecho del cónyuge que por cuidar a los hijos o el hogar no trabajó o trabajó menos de lo que quería o podía, a ser compensado por el menoscabo económico al terminar el matrimonio por divorcio o nulidad. Protege al cónyuge más débil económicamente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho de los Bienes",
+   "cards": [
+    {
+     "front": "¿Cómo se clasifican los bienes según el artículo 565?",
+     "back": "En corporales (tienen un ser real y pueden ser percibidos por los sentidos) e incorporales (consisten en meros derechos, como los créditos y las servidumbres)."
+    },
+    {
+     "front": "¿Qué diferencia a los bienes muebles de los inmuebles?",
+     "back": "Los muebles pueden transportarse de un lugar a otro. Los inmuebles no pueden transportarse, como la tierra y las minas, y los que adhieren permanentemente a ellos."
+    },
+    {
+     "front": "¿Cómo define el dominio el artículo 582?",
+     "back": "Como el derecho real en una cosa corporal para gozar y disponer de ella arbitrariamente, no siendo contra la ley o contra derecho ajeno."
+    },
+    {
+     "front": "¿Qué facultades da el dominio?",
+     "back": "Uso, goce y disposición."
+    },
+    {
+     "front": "¿Cuáles son los modos de adquirir el dominio (artículo 588)?",
+     "back": "Ocupación, accesión, tradición, sucesión por causa de muerte y prescripción. La doctrina agrega la ley."
+    },
+    {
+     "front": "¿Qué es la tradición?",
+     "back": "Un modo de adquirir el dominio que consiste en la entrega de una cosa que hace el dueño a otro, con la facultad e intención de transferirlo y la capacidad e intención de adquirirlo."
+    },
+    {
+     "front": "¿Cómo se hace la tradición de un inmueble?",
+     "back": "Mediante la inscripción del título en el Registro de Propiedad del Conservador de Bienes Raíces (artículo 686)."
+    },
+    {
+     "front": "¿Qué es la posesión (artículo 700)?",
+     "back": "La tenencia de una cosa determinada con ánimo de señor o dueño. Tiene dos elementos: el corpus y el animus."
+    },
+    {
+     "front": "¿Qué diferencia a la posesión regular de la irregular?",
+     "back": "La regular procede de justo título, ha sido adquirida de buena fe y, si el título es traslaticio, requiere tradición. La irregular carece de uno o más de esos requisitos."
+    },
+    {
+     "front": "¿Cuáles son los plazos de la prescripción adquisitiva ordinaria y extraordinaria?",
+     "back": "La ordinaria, 2 años para muebles y 5 para inmuebles, con posesión regular. La extraordinaria, 10 años, con posesión irregular."
+    },
+    {
+     "front": "¿Qué es la acción reivindicatoria?",
+     "back": "La que tiene el dueño de una cosa singular, de que no está en posesión, para que el poseedor sea condenado a restituírsela (artículo 889)."
+    },
+    {
+     "front": "¿Qué es una servidumbre?",
+     "back": "Un gravamen impuesto sobre un predio en utilidad de otro predio de distinto dueño (artículo 820), como la servidumbre de tránsito."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho de los Bienes",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un crédito es un bien:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Corporal mueble"
+        },
+        {
+         "key": "b",
+         "text": "Incorporal"
+        },
+        {
+         "key": "c",
+         "text": "Corporal inmueble"
+        },
+        {
+         "key": "d",
+         "text": "Fungible por naturaleza"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los créditos son derechos: bienes incorporales.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La tradición de un inmueble se efectúa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Con la entrega material"
+        },
+        {
+         "key": "b",
+         "text": "Con la inscripción en el Conservador de Bienes Raíces"
+        },
+        {
+         "key": "c",
+         "text": "Con la firma de la promesa"
+        },
+        {
+         "key": "d",
+         "text": "Con el pago del precio"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Por la inscripción del título (artículo 686).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La posesión requiere:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Solo la tenencia"
+        },
+        {
+         "key": "b",
+         "text": "Tenencia y ánimo de señor o dueño"
+        },
+        {
+         "key": "c",
+         "text": "Un título inscrito siempre"
+        },
+        {
+         "key": "d",
+         "text": "Buena fe siempre"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Corpus y animus (artículo 700).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El plazo de la prescripción adquisitiva extraordinaria es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "2 años"
+        },
+        {
+         "key": "b",
+         "text": "5 años"
+        },
+        {
+         "key": "c",
+         "text": "10 años"
+        },
+        {
+         "key": "d",
+         "text": "15 años"
+        }
+       ],
+       "answer": "c",
+       "explanation": "10 años.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La acción que tiene el dueño no poseedor contra el poseedor no dueño es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Acción posesoria"
+        },
+        {
+         "key": "b",
+         "text": "Acción reivindicatoria"
+        },
+        {
+         "key": "c",
+         "text": "Acción de cobro"
+        },
+        {
+         "key": "d",
+         "text": "Acción pauliana"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La reivindicatoria (artículo 889).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre posesión regular e irregular y su efecto en la prescripción.",
+       "options": null,
+       "answer": null,
+       "explanation": "La posesión regular procede de justo título, se adquiere de buena fe y, si el título es traslaticio, requiere tradición. La irregular carece de alguno de esos requisitos. La regular permite adquirir por prescripción ordinaria (2 años los muebles, 5 los inmuebles); la irregular solo por la extraordinaria (10 años)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho, Género e Inclusión",
+   "cards": [
+    {
+     "front": "¿Qué establece la Ley 20.609 (Ley Zamudio)?",
+     "back": "Medidas contra la discriminación arbitraria y una acción judicial para reclamar ante el juez de letras cuando ocurre."
+    },
+    {
+     "front": "¿Qué es una discriminación arbitraria?",
+     "back": "Una distinción, exclusión o restricción sin justificación razonable que priva, perturba o amenaza el ejercicio de un derecho fundamental."
+    },
+    {
+     "front": "¿Qué reconoce la Ley 21.120 (2018)?",
+     "back": "El derecho a la identidad de género y permite rectificar el sexo y el nombre registral."
+    },
+    {
+     "front": "¿Qué es la CEDAW?",
+     "back": "La Convención de la ONU sobre la eliminación de todas las formas de discriminación contra la mujer, ratificada por Chile."
+    },
+    {
+     "front": "¿Qué es la Convención de Belém do Pará?",
+     "back": "La Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer."
+    },
+    {
+     "front": "¿Qué regula la Ley 20.066?",
+     "back": "La violencia intrafamiliar: define el maltrato habitual como delito y establece medidas de protección para las víctimas."
+    },
+    {
+     "front": "¿Qué estableció la Ley 21.643 (Ley Karin, 2024)?",
+     "back": "Obligaciones de prevención, investigación y sanción del acoso laboral, el acoso sexual y la violencia en el trabajo."
+    },
+    {
+     "front": "¿Qué exige la Ley 21.015 de inclusión laboral?",
+     "back": "Que las empresas con 100 o más trabajadores reserven al menos el 1 % de sus puestos para personas con discapacidad o asignatarias de pensión de invalidez."
+    },
+    {
+     "front": "¿Qué protege la Ley 21.545 (2023)?",
+     "back": "Los derechos de las personas con trastorno del espectro autista en salud, educación y trabajo."
+    },
+    {
+     "front": "¿Qué significa juzgar con perspectiva de género?",
+     "back": "Analizar si los estereotipos o las relaciones de poder entre los géneros influyen en los hechos o en las normas del caso, para evitar decisiones discriminatorias."
+    },
+    {
+     "front": "¿Qué exige la Ley 20.348?",
+     "back": "Igualdad de remuneraciones entre hombres y mujeres que hacen un mismo trabajo, y un procedimiento de reclamo en la empresa."
+    },
+    {
+     "front": "¿Qué son los ajustes razonables?",
+     "back": "Modificaciones necesarias y proporcionales para que una persona con discapacidad pueda ejercer sus derechos en igualdad de condiciones."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho, Género e Inclusión",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La acción judicial contra la discriminación arbitraria la estableció la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 20.609"
+        },
+        {
+         "key": "b",
+         "text": "Ley 20.066"
+        },
+        {
+         "key": "c",
+         "text": "Ley 21.015"
+        },
+        {
+         "key": "d",
+         "text": "Ley 19.947"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ley 20.609.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La rectificación del sexo y nombre registral la permite la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 21.120"
+        },
+        {
+         "key": "b",
+         "text": "Ley 20.830"
+        },
+        {
+         "key": "c",
+         "text": "Ley 21.400"
+        },
+        {
+         "key": "d",
+         "text": "Ley 20.348"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ley 21.120.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La ley que obliga a prevenir el acoso laboral y sexual en el trabajo es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley Zamudio"
+        },
+        {
+         "key": "b",
+         "text": "Ley Karin"
+        },
+        {
+         "key": "c",
+         "text": "Ley de Matrimonio Civil"
+        },
+        {
+         "key": "d",
+         "text": "Ley de Tribunales de Familia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ley Karin, Ley 21.643.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La cuota de inclusión laboral de personas con discapacidad es de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 % en empresas con 100 o más trabajadores"
+        },
+        {
+         "key": "b",
+         "text": "10 % en todas las empresas"
+        },
+        {
+         "key": "c",
+         "text": "5 % en el Estado"
+        },
+        {
+         "key": "d",
+         "text": "No existe"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ley 21.015.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La convención interamericana sobre violencia contra la mujer es la de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Viena"
+        },
+        {
+         "key": "b",
+         "text": "Belém do Pará"
+        },
+        {
+         "key": "c",
+         "text": "Budapest"
+        },
+        {
+         "key": "d",
+         "text": "Ginebra"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Belém do Pará.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Da un ejemplo de ajuste razonable en una universidad para un estudiante con discapacidad.",
+       "options": null,
+       "answer": null,
+       "explanation": "Ejemplos: más tiempo en las pruebas para un estudiante con dislexia, material en formato accesible para un estudiante ciego, o una sala con acceso para silla de ruedas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derecho, Innovación y Tecnología",
+   "cards": [
+    {
+     "front": "¿Qué ley regula la protección de datos personales en Chile?",
+     "back": "La Ley 19.628, profundamente reformada por la Ley 21.719 (2024), que crea la Agencia de Protección de Datos Personales y aumenta las obligaciones y sanciones."
+    },
+    {
+     "front": "¿Qué son los datos sensibles?",
+     "back": "Los que se refieren a características físicas o morales de las personas o a hechos de su vida privada o intimidad, como la salud, el origen racial, las ideologías, la vida sexual o los datos biométricos."
+    },
+    {
+     "front": "¿Qué son los derechos ARCO?",
+     "back": "Acceso, rectificación, cancelación (supresión) y oposición respecto de los propios datos personales. La reforma agrega la portabilidad."
+    },
+    {
+     "front": "¿Qué ley tipifica los delitos informáticos?",
+     "back": "La Ley 21.459 (2022), que sanciona el ataque a la integridad de sistemas, el acceso ilícito, la interceptación, el fraude informático y otros delitos, en línea con el Convenio de Budapest."
+    },
+    {
+     "front": "¿Qué ley regula la firma electrónica?",
+     "back": "La Ley 19.799, que distingue la firma electrónica simple de la avanzada, que equivale a la firma manuscrita."
+    },
+    {
+     "front": "¿Qué protege la Ley 17.336 de propiedad intelectual?",
+     "back": "Los derechos de autor sobre obras literarias, artísticas y científicas, incluido el software. La protección dura toda la vida del autor y 70 años después de su muerte."
+    },
+    {
+     "front": "¿Qué protege la Ley 19.039 de propiedad industrial?",
+     "back": "Las marcas, patentes de invención, modelos de utilidad y diseños industriales. Una patente de invención dura 20 años desde la solicitud."
+    },
+    {
+     "front": "¿Qué son los neuroderechos en la Constitución chilena?",
+     "back": "La reforma de la Ley 21.383 (2021) al artículo 19 N.° 1, que protege la actividad cerebral y la información que proviene de ella frente al desarrollo científico y tecnológico."
+    },
+    {
+     "front": "¿Qué regula la Ley 21.521 (Ley Fintec)?",
+     "back": "Los servicios financieros basados en tecnología, como plataformas de financiamiento colectivo y de criptoactivos, y el sistema de finanzas abiertas."
+    },
+    {
+     "front": "¿Qué establece la Ley 21.180 de transformación digital del Estado?",
+     "back": "Que los procedimientos administrativos se hagan en soporte electrónico, con expediente digital."
+    },
+    {
+     "front": "¿Qué propone el Reglamento de Inteligencia Artificial de la Unión Europea?",
+     "back": "Un enfoque basado en riesgos: prohíbe usos de riesgo inaceptable, impone obligaciones estrictas a los de alto riesgo y deberes de transparencia a otros sistemas."
+    },
+    {
+     "front": "¿Quién es responsable cuando un sistema automatizado causa un daño?",
+     "back": "Es un problema abierto. Se discute aplicar reglas de responsabilidad por productos defectuosos, responsabilidad objetiva en actividades riesgosas o deberes de diligencia del desarrollador y del usuario."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derecho, Innovación y Tecnología",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La ley de delitos informáticos vigente en Chile es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 19.223"
+        },
+        {
+         "key": "b",
+         "text": "Ley 21.459"
+        },
+        {
+         "key": "c",
+         "text": "Ley 20.285"
+        },
+        {
+         "key": "d",
+         "text": "Ley 19.799"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Ley 21.459 reemplazó a la 19.223.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Qué dato es sensible?",
+       "options": [
+        {
+         "key": "a",
+         "text": "El nombre"
+        },
+        {
+         "key": "b",
+         "text": "Un diagnóstico médico"
+        },
+        {
+         "key": "c",
+         "text": "La dirección de una empresa"
+        },
+        {
+         "key": "d",
+         "text": "El RUT de una sociedad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los datos de salud son sensibles.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Los derechos de autor duran:",
+       "options": [
+        {
+         "key": "a",
+         "text": "20 años"
+        },
+        {
+         "key": "b",
+         "text": "50 años desde la publicación"
+        },
+        {
+         "key": "c",
+         "text": "La vida del autor y 70 años después de su muerte"
+        },
+        {
+         "key": "d",
+         "text": "Para siempre"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Vida del autor más 70 años.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una patente de invención dura:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 años"
+        },
+        {
+         "key": "b",
+         "text": "20 años desde la solicitud"
+        },
+        {
+         "key": "c",
+         "text": "La vida del inventor"
+        },
+        {
+         "key": "d",
+         "text": "70 años"
+        }
+       ],
+       "answer": "b",
+       "explanation": "20 años desde la solicitud.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La firma electrónica que equivale a la manuscrita es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Simple"
+        },
+        {
+         "key": "b",
+         "text": "Avanzada"
+        },
+        {
+         "key": "c",
+         "text": "Escaneada"
+        },
+        {
+         "key": "d",
+         "text": "Digitalizada"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La avanzada.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué son los derechos ARCO y da un ejemplo de su ejercicio frente a una clínica.",
+       "options": null,
+       "answer": null,
+       "explanation": "Son los derechos de acceso, rectificación, cancelación y oposición sobre los propios datos personales. Por ejemplo, un paciente puede pedir a una clínica saber qué datos suyos tiene (acceso) o corregir un diagnóstico mal registrado (rectificación)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Derechos Fundamentales",
+   "cards": [
+    {
+     "front": "¿Qué dice el artículo 5 inciso 2 de la Constitución?",
+     "back": "Que el ejercicio de la soberanía reconoce como limitación el respeto a los derechos esenciales que emanan de la naturaleza humana, y que es deber del Estado respetarlos y promoverlos, incluidos los de los tratados ratificados y vigentes."
+    },
+    {
+     "front": "¿Qué protege el artículo 19 N.° 1?",
+     "back": "El derecho a la vida y a la integridad física y psíquica de la persona. Además, la ley protege la vida del que está por nacer."
+    },
+    {
+     "front": "¿Qué establece el artículo 19 N.° 2?",
+     "back": "La igualdad ante la ley: en Chile no hay persona ni grupo privilegiado, no hay esclavos, hombres y mujeres son iguales ante la ley, y ni la ley ni autoridad alguna pueden establecer diferencias arbitrarias."
+    },
+    {
+     "front": "¿Qué garantiza el artículo 19 N.° 3?",
+     "back": "La igual protección de la ley en el ejercicio de los derechos: derecho a defensa jurídica, juez natural, debido proceso, prohibición de presumir de derecho la responsabilidad penal y principio de legalidad penal."
+    },
+    {
+     "front": "¿Qué protege el artículo 19 N.° 4?",
+     "back": "El respeto y protección a la vida privada y a la honra de la persona y su familia, y la protección de sus datos personales."
+    },
+    {
+     "front": "¿Qué garantiza el artículo 19 N.° 8?",
+     "back": "El derecho a vivir en un medio ambiente libre de contaminación. Permite restringir otros derechos para proteger el medio ambiente."
+    },
+    {
+     "front": "¿Qué garantiza el artículo 19 N.° 12?",
+     "back": "La libertad de emitir opinión y de informar, sin censura previa, sin perjuicio de responder por los delitos y abusos que se cometan."
+    },
+    {
+     "front": "¿Qué protege el artículo 19 N.° 24?",
+     "back": "El derecho de propiedad en sus diversas especies sobre toda clase de bienes corporales e incorporales. La expropiación solo procede por ley, por utilidad pública o interés nacional, con indemnización."
+    },
+    {
+     "front": "¿Qué es la Ley Zamudio?",
+     "back": "La Ley 20.609 (2012), que establece medidas contra la discriminación y crea una acción especial ante los juzgados civiles frente a actos de discriminación arbitraria."
+    },
+    {
+     "front": "¿Cuáles son los estados de excepción constitucional?",
+     "back": "Asamblea (guerra externa), sitio (guerra interna o grave conmoción interior), catástrofe (calamidad pública) y emergencia (grave alteración del orden público o daño a la seguridad nacional)."
+    },
+    {
+     "front": "¿Qué derechos pueden restringirse en el estado de catástrofe?",
+     "back": "La libertad de locomoción y el derecho de reunión, entre otros, y se pueden requisar bienes y limitar el derecho de propiedad."
+    },
+    {
+     "front": "¿Qué es el control de convencionalidad?",
+     "back": "El deber de los jueces y autoridades de verificar que las normas internas se ajusten a la Convención Americana de Derechos Humanos y a la interpretación de la Corte Interamericana."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Derechos Fundamentales",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El debido proceso se garantiza en el artículo 19 N.°:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1"
+        },
+        {
+         "key": "b",
+         "text": "2"
+        },
+        {
+         "key": "c",
+         "text": "3"
+        },
+        {
+         "key": "d",
+         "text": "12"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El N.° 3 garantiza la igual protección de la ley y el debido proceso.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La libertad de opinar e informar sin censura previa está en el artículo 19 N.°:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4"
+        },
+        {
+         "key": "b",
+         "text": "8"
+        },
+        {
+         "key": "c",
+         "text": "12"
+        },
+        {
+         "key": "d",
+         "text": "24"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El N.° 12.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La ley que crea una acción especial contra la discriminación arbitraria es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 20.609"
+        },
+        {
+         "key": "b",
+         "text": "Ley 19.628"
+        },
+        {
+         "key": "c",
+         "text": "Ley 20.584"
+        },
+        {
+         "key": "d",
+         "text": "Ley 21.030"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La Ley 20.609, Ley Zamudio.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la 19.628 es sobre protección de la vida privada (datos personales)."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Ante una calamidad pública, como un gran terremoto, se puede declarar estado de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Asamblea"
+        },
+        {
+         "key": "b",
+         "text": "Sitio"
+        },
+        {
+         "key": "c",
+         "text": "Catástrofe"
+        },
+        {
+         "key": "d",
+         "text": "Guerra"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El estado de catástrofe se declara por calamidad pública.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La expropiación según el artículo 19 N.° 24 requiere:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Solo un decreto"
+        },
+        {
+         "key": "b",
+         "text": "Una ley general o especial que la autorice por utilidad pública o interés nacional, con indemnización"
+        },
+        {
+         "key": "c",
+         "text": "El acuerdo del dueño"
+        },
+        {
+         "key": "d",
+         "text": "Una sentencia penal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Requiere una ley que autorice la expropiación y el pago de indemnización.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Qué importancia tiene el artículo 5 inciso 2 de la Constitución para los tratados de derechos humanos?",
+       "options": null,
+       "answer": null,
+       "explanation": "Establece que la soberanía se limita por los derechos esenciales que emanan de la naturaleza humana y obliga a los órganos del Estado a respetar y promover los derechos de la Constitución y de los tratados ratificados y vigentes. Con eso, esos tratados se incorporan como parámetro de los derechos fundamentales; su jerarquía exacta es discutida en la doctrina."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Dermatología",
+   "cards": [
+    {
+     "front": "¿Qué diferencia a una mácula de una pápula?",
+     "back": "La mácula es un cambio de color plano, no palpable. La pápula es una elevación sólida menor a 1 cm."
+    },
+    {
+     "front": "¿Qué es una vesícula y una ampolla?",
+     "back": "Lesiones elevadas con líquido claro: la vesícula mide menos de 1 cm y la ampolla (bula), más."
+    },
+    {
+     "front": "¿Qué es una pústula?",
+     "back": "Una elevación pequeña con pus."
+    },
+    {
+     "front": "¿Qué evalúa la regla ABCDE en un lunar?",
+     "back": "Asimetría, bordes irregulares, color heterogéneo, diámetro mayor a 6 mm y evolución (cambio). Ayuda a sospechar melanoma."
+    },
+    {
+     "front": "¿Cuál es el cáncer de piel más frecuente?",
+     "back": "El carcinoma basocelular. Crece lento y rara vez da metástasis."
+    },
+    {
+     "front": "¿Qué cáncer de piel es el más peligroso?",
+     "back": "El melanoma, por su capacidad de dar metástasis. El pronóstico depende sobre todo del grosor (índice de Breslow)."
+    },
+    {
+     "front": "¿Qué caracteriza a la psoriasis en placas?",
+     "back": "Placas rojas, bien delimitadas, con escamas plateadas, en codos, rodillas, cuero cabelludo y zona lumbar. Puede asociarse a artritis."
+    },
+    {
+     "front": "¿Qué caracteriza a la dermatitis atópica?",
+     "back": "Eczema con mucho prurito, de curso crónico con brotes, en pliegues en niños mayores y adultos. Se asocia a asma y rinitis alérgica."
+    },
+    {
+     "front": "¿Qué causa la tiña (dermatofitosis)?",
+     "back": "Hongos dermatofitos que infectan la queratina. En el cuerpo dan placas anulares con borde activo descamativo y centro más claro."
+    },
+    {
+     "front": "¿Qué produce la escabiosis (sarna)?",
+     "back": "El ácaro Sarcoptes scabiei. Da prurito intenso, peor de noche, con surcos en espacios interdigitales, muñecas y genitales, y afecta a los convivientes."
+    },
+    {
+     "front": "¿Qué es el herpes zóster?",
+     "back": "La reactivación del virus varicela-zóster: vesículas dolorosas sobre base roja que siguen un dermatoma, sin cruzar la línea media."
+    },
+    {
+     "front": "¿Qué es el acné y cuál es su lesión característica?",
+     "back": "Una enfermedad de la unidad pilosebácea. Su lesión característica es el comedón (abierto o \"punto negro\" y cerrado o \"punto blanco\")."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Dermatología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una lesión plana de color café, no palpable, de 5 mm es una:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Pápula"
+        },
+        {
+         "key": "b",
+         "text": "Mácula"
+        },
+        {
+         "key": "c",
+         "text": "Vesícula"
+        },
+        {
+         "key": "d",
+         "text": "Nódulo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Una lesión plana y no palpable es una mácula.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El cáncer de piel más frecuente es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Melanoma"
+        },
+        {
+         "key": "b",
+         "text": "Carcinoma basocelular"
+        },
+        {
+         "key": "c",
+         "text": "Carcinoma espinocelular"
+        },
+        {
+         "key": "d",
+         "text": "Linfoma cutáneo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El carcinoma basocelular es el más frecuente.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un lunar asimétrico, de bordes irregulares, varios colores y 8 mm sugiere:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Nevo común"
+        },
+        {
+         "key": "b",
+         "text": "Melanoma"
+        },
+        {
+         "key": "c",
+         "text": "Queratosis seborreica"
+        },
+        {
+         "key": "d",
+         "text": "Lipoma"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Cumple los criterios ABCD: hay que estudiarlo como posible melanoma.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Vesículas dolorosas agrupadas que siguen un dermatoma del tórax en un adulto mayor sugieren:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Herpes zóster"
+        },
+        {
+         "key": "b",
+         "text": "Impétigo"
+        },
+        {
+         "key": "c",
+         "text": "Escabiosis"
+        },
+        {
+         "key": "d",
+         "text": "Psoriasis"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La distribución en un dermatoma es típica del herpes zóster.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Prurito nocturno intenso con lesiones entre los dedos y familiares con lo mismo sugiere:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dermatitis atópica"
+        },
+        {
+         "key": "b",
+         "text": "Escabiosis"
+        },
+        {
+         "key": "c",
+         "text": "Urticaria"
+        },
+        {
+         "key": "d",
+         "text": "Tiña"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Prurito nocturno, surcos interdigitales y contagio familiar son típicos de la sarna.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Describe las lesiones típicas de la psoriasis en placas y dónde aparecen.",
+       "options": null,
+       "answer": null,
+       "explanation": "Placas eritematosas bien delimitadas, cubiertas de escamas blanco-plateadas, sobre todo en codos, rodillas, cuero cabelludo y región lumbosacra, a menudo simétricas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Destrezas de Asesoría Legal",
+   "cards": [
+    {
+     "front": "¿Qué objetivos tiene la primera entrevista con un cliente?",
+     "back": "Generar confianza, conocer los hechos y lo que el cliente busca, identificar los problemas jurídicos y los plazos urgentes, explicar los próximos pasos y acordar honorarios."
+    },
+    {
+     "front": "¿Qué técnica conviene usar para obtener los hechos del cliente?",
+     "back": "El embudo: empezar con preguntas abiertas para que cuente su historia y luego pasar a preguntas cerradas para precisar fechas, montos, documentos y personas."
+    },
+    {
+     "front": "¿Qué es un memorándum legal y qué partes tiene?",
+     "back": "Un documento interno que analiza un problema jurídico: hechos, preguntas, respuestas breves, análisis de normas y jurisprudencia, y conclusión con recomendaciones."
+    },
+    {
+     "front": "¿Qué es un due diligence legal?",
+     "back": "Una revisión sistemática de la situación jurídica de una empresa o un bien antes de una operación (compra, inversión, fusión) para detectar riesgos."
+    },
+    {
+     "front": "¿Qué deber de confidencialidad tiene el abogado?",
+     "back": "Guardar el secreto de lo que el cliente le confía en razón de su encargo, incluso después de terminado. Está en el Código de Ética Profesional del Colegio de Abogados."
+    },
+    {
+     "front": "¿Qué es un conflicto de interés?",
+     "back": "Una situación en que el deber de lealtad hacia un cliente se ve comprometido por los intereses de otro cliente, de un tercero o del propio abogado. Obliga a informar o a no aceptar el encargo."
+    },
+    {
+     "front": "¿Qué debe incluir un contrato de honorarios?",
+     "back": "El objeto del encargo, el monto o forma de cálculo, la oportunidad de pago, los gastos y qué pasa si el encargo termina antes."
+    },
+    {
+     "front": "¿Por qué es importante un sistema de control de plazos?",
+     "back": "Porque un plazo fatal vencido puede hacer perder el derecho del cliente y generar responsabilidad del abogado."
+    },
+    {
+     "front": "¿Cómo se comunica una mala noticia a un cliente?",
+     "back": "En forma oportuna, clara y honesta, explicando las razones, las alternativas que quedan y sus riesgos, sin promesas falsas."
+    },
+    {
+     "front": "¿Qué diferencia a la asesoría preventiva de la litigación?",
+     "back": "La preventiva busca evitar conflictos con contratos, cumplimiento normativo y planificación. La litigación resuelve conflictos ya existentes ante tribunales."
+    },
+    {
+     "front": "¿Qué es el compliance o cumplimiento normativo?",
+     "back": "Los sistemas que una organización implementa para cumplir la ley y prevenir delitos, como el modelo de prevención de la Ley 20.393 sobre responsabilidad penal de las personas jurídicas."
+    },
+    {
+     "front": "¿Qué preguntas debe responder una recomendación legal?",
+     "back": "Qué hacer, por qué, cuáles son los riesgos de cada alternativa, cuánto cuesta, cuánto demora y qué se necesita del cliente."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Destrezas de Asesoría Legal",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Al comenzar una entrevista con un cliente conviene usar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Solo preguntas cerradas"
+        },
+        {
+         "key": "b",
+         "text": "Preguntas abiertas y luego cerradas"
+        },
+        {
+         "key": "c",
+         "text": "Un formulario escrito sin conversar"
+        },
+        {
+         "key": "d",
+         "text": "Preguntas sugestivas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Embudo: abiertas para el relato, cerradas para precisar.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un abogado representa a una empresa y otra empresa rival le pide asesoría sobre el mismo negocio. Hay:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una oportunidad comercial"
+        },
+        {
+         "key": "b",
+         "text": "Un conflicto de interés"
+        },
+        {
+         "key": "c",
+         "text": "Un deber de aceptar"
+        },
+        {
+         "key": "d",
+         "text": "Ningún problema si cobra menos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Hay intereses contrapuestos de dos clientes.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La revisión de la situación jurídica de una empresa antes de comprarla es un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Due diligence"
+        },
+        {
+         "key": "b",
+         "text": "Memorándum"
+        },
+        {
+         "key": "c",
+         "text": "Peritaje"
+        },
+        {
+         "key": "d",
+         "text": "Sumario"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Due diligence.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El modelo de prevención de delitos de las personas jurídicas está en la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 20.393"
+        },
+        {
+         "key": "b",
+         "text": "Ley 19.496"
+        },
+        {
+         "key": "c",
+         "text": "Ley 18.046"
+        },
+        {
+         "key": "d",
+         "text": "Ley 20.285"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La Ley 20.393.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El deber de confidencialidad del abogado:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Termina con el encargo"
+        },
+        {
+         "key": "b",
+         "text": "Se mantiene después de terminado el encargo"
+        },
+        {
+         "key": "c",
+         "text": "Solo aplica a causas penales"
+        },
+        {
+         "key": "d",
+         "text": "No existe en Chile"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se mantiene después del encargo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Nombra las partes de un memorándum legal y para qué sirve cada una.",
+       "options": null,
+       "answer": null,
+       "explanation": "Hechos: fijan la base del análisis. Preguntas: definen qué se resuelve. Respuestas breves: dan la conclusión de inmediato. Análisis: desarrolla normas, doctrina y jurisprudencia. Conclusión y recomendaciones: dicen qué hacer y con qué riesgos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Ejecución y Recursos",
+   "cards": [
+    {
+     "front": "¿Qué requisitos tiene la acción ejecutiva?",
+     "back": "Un título ejecutivo, una obligación líquida, actualmente exigible y una acción no prescrita."
+    },
+    {
+     "front": "¿Qué son los títulos ejecutivos?",
+     "back": "Documentos que dan cuenta fehaciente de un derecho indubitado, enumerados en el artículo 434 del CPC, como la sentencia firme, la escritura pública y la letra, pagaré o cheque protestados en ciertas condiciones."
+    },
+    {
+     "front": "¿Qué es el mandamiento de ejecución y embargo?",
+     "back": "La resolución que ordena requerir de pago al deudor y, si no paga, embargarle bienes suficientes."
+    },
+    {
+     "front": "¿En qué plazo se oponen las excepciones en el juicio ejecutivo?",
+     "back": "4 días si el deudor es requerido en la comuna del tribunal, con aumentos según el lugar."
+    },
+    {
+     "front": "¿Qué son los cuadernos del juicio ejecutivo?",
+     "back": "El cuaderno principal (excepciones y sentencia) y el de apremio (embargo, tasación y remate)."
+    },
+    {
+     "front": "¿Qué es el cumplimiento incidental de una sentencia?",
+     "back": "La ejecución de una sentencia ante el mismo tribunal que la dictó, dentro de un año desde que se hizo exigible (artículo 233 del CPC)."
+    },
+    {
+     "front": "¿Qué es el recurso de apelación?",
+     "back": "El que tiene por objeto que el tribunal superior enmiende, con arreglo a derecho, la resolución del inferior. Se interpone en 5 días, y en 10 contra la sentencia definitiva."
+    },
+    {
+     "front": "¿Qué es el recurso de casación en la forma?",
+     "back": "Un recurso de nulidad que procede por vicios de procedimiento expresamente señalados en la ley (artículo 768 del CPC), como la falta de emplazamiento o de consideraciones de hecho y de derecho."
+    },
+    {
+     "front": "¿Qué es el recurso de casación en el fondo?",
+     "back": "El que procede contra sentencias pronunciadas con infracción de ley que influya sustancialmente en lo dispositivo. Lo conoce la Corte Suprema."
+    },
+    {
+     "front": "¿Qué es el recurso de reposición?",
+     "back": "El que se presenta ante el mismo tribunal que dictó un auto o decreto para que lo modifique o deje sin efecto. Se interpone dentro de 5 días."
+    },
+    {
+     "front": "¿Qué es el recurso de queja?",
+     "back": "Un recurso disciplinario para corregir faltas o abusos graves cometidos por jueces en resoluciones que no admiten otro recurso."
+    },
+    {
+     "front": "¿Qué es el recurso de hecho?",
+     "back": "El que procede ante el tribunal superior cuando el inferior concede o deniega mal una apelación, o la concede en un efecto que no corresponde."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ejecución y Recursos",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Cuál NO es requisito de la acción ejecutiva?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Título ejecutivo"
+        },
+        {
+         "key": "b",
+         "text": "Obligación líquida"
+        },
+        {
+         "key": "c",
+         "text": "Obligación actualmente exigible"
+        },
+        {
+         "key": "d",
+         "text": "Sentencia penal previa"
+        }
+       ],
+       "answer": "d",
+       "explanation": "No se exige una sentencia penal.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El deudor requerido en la comuna del tribunal opone excepciones en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4 días"
+        },
+        {
+         "key": "b",
+         "text": "10 días"
+        },
+        {
+         "key": "c",
+         "text": "15 días"
+        },
+        {
+         "key": "d",
+         "text": "30 días"
+        }
+       ],
+       "answer": "a",
+       "explanation": "4 días.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El plazo para apelar una sentencia definitiva es de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3 días"
+        },
+        {
+         "key": "b",
+         "text": "5 días"
+        },
+        {
+         "key": "c",
+         "text": "10 días"
+        },
+        {
+         "key": "d",
+         "text": "15 días"
+        }
+       ],
+       "answer": "c",
+       "explanation": "10 días contra la sentencia definitiva.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La falta de emplazamiento es causal del recurso de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Casación en el fondo"
+        },
+        {
+         "key": "b",
+         "text": "Casación en la forma"
+        },
+        {
+         "key": "c",
+         "text": "Reposición"
+        },
+        {
+         "key": "d",
+         "text": "Queja"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es un vicio de procedimiento.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Si el tribunal deniega mal una apelación, procede el recurso de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hecho"
+        },
+        {
+         "key": "b",
+         "text": "Protección"
+        },
+        {
+         "key": "c",
+         "text": "Revisión"
+        },
+        {
+         "key": "d",
+         "text": "Aclaración"
+        }
+       ],
+       "answer": "a",
+       "explanation": "El recurso de hecho.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre el recurso de casación en la forma y el de casación en el fondo.",
+       "options": null,
+       "answer": null,
+       "explanation": "La casación en la forma persigue anular una sentencia por vicios de procedimiento (errores in procedendo) taxativos del artículo 768. La casación en el fondo persigue anularla por infracción de ley que influye sustancialmente en lo dispositivo (errores in iudicando) y la conoce la Corte Suprema."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Epidemiología",
+   "cards": [
+    {
+     "front": "¿Qué diferencia a la incidencia de la prevalencia?",
+     "back": "La incidencia cuenta los casos nuevos en un período sobre la población en riesgo. La prevalencia cuenta todos los casos existentes (nuevos y antiguos) en un momento sobre la población total."
+    },
+    {
+     "front": "¿Qué relación aproximada hay entre prevalencia e incidencia?",
+     "back": "En una situación estable, prevalencia ≈ incidencia × duración promedio de la enfermedad."
+    },
+    {
+     "front": "¿Qué es la tasa de letalidad?",
+     "back": "La proporción de enfermos de una enfermedad que muere por ella en un período. Mide gravedad; la mortalidad, en cambio, se calcula sobre toda la población."
+    },
+    {
+     "front": "¿Qué diseño sigue a expuestos y no expuestos en el tiempo para ver quién enferma?",
+     "back": "El estudio de cohorte. Permite calcular incidencia y riesgo relativo."
+    },
+    {
+     "front": "¿Qué diseño parte de enfermos y sanos y mira hacia atrás su exposición?",
+     "back": "El estudio de casos y controles. Es útil para enfermedades raras y su medida de asociación es el odds ratio."
+    },
+    {
+     "front": "¿Qué es el riesgo relativo?",
+     "back": "La incidencia en los expuestos dividida por la incidencia en los no expuestos. RR = 1 indica que no hay asociación."
+    },
+    {
+     "front": "¿Qué es el riesgo atribuible?",
+     "back": "La diferencia de incidencias entre expuestos y no expuestos: el exceso de riesgo debido a la exposición."
+    },
+    {
+     "front": "¿Qué es el número necesario a tratar (NNT)?",
+     "back": "Cuántos pacientes hay que tratar para evitar un evento. Es 1 dividido por la reducción absoluta del riesgo."
+    },
+    {
+     "front": "¿Qué es una variable confundente?",
+     "back": "Una que se asocia a la exposición y al resultado sin estar en el camino causal entre ellos, y distorsiona la asociación. Ejemplo: la edad."
+    },
+    {
+     "front": "¿Qué es el sesgo de selección?",
+     "back": "Un error sistemático por la forma de elegir a los participantes, que hace que la muestra no represente a la población objetivo."
+    },
+    {
+     "front": "¿Qué es un brote?",
+     "back": "La aparición de más casos de los esperados de una enfermedad en un lugar y tiempo determinados, vinculados entre sí."
+    },
+    {
+     "front": "¿Qué son los criterios de Bradford Hill?",
+     "back": "Pautas para evaluar si una asociación es causal: fuerza, consistencia, especificidad, temporalidad, gradiente biológico, plausibilidad, coherencia, experimento y analogía. La temporalidad es indispensable."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Epidemiología",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En una comuna de 10.000 habitantes hay 200 diabéticos, 50 de ellos diagnosticados este año. La prevalencia es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,5 %"
+        },
+        {
+         "key": "b",
+         "text": "2 %"
+        },
+        {
+         "key": "c",
+         "text": "5 %"
+        },
+        {
+         "key": "d",
+         "text": "25 %"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La prevalencia cuenta todos los casos existentes.",
+       "steps": [
+        {
+         "label": "Datos",
+         "text": "200 casos en 10.000 personas."
+        },
+        {
+         "label": "Cálculo",
+         "text": "200 / 10.000 = 0,02."
+        },
+        {
+         "label": "Descarta",
+         "text": "0,5 % usa solo los casos nuevos, que corresponden a la incidencia."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Para estudiar los factores de riesgo de una enfermedad muy rara conviene un estudio de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cohorte"
+        },
+        {
+         "key": "b",
+         "text": "Casos y controles"
+        },
+        {
+         "key": "c",
+         "text": "Ensayo clínico"
+        },
+        {
+         "key": "d",
+         "text": "Serie de casos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Parte de los pocos enfermos que existen y busca su exposición.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "una cohorte necesitaría seguir a muchísimas personas para ver unos pocos casos."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La incidencia de cáncer pulmonar es 20 por 1.000 en fumadores y 2 por 1.000 en no fumadores. El riesgo relativo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,1"
+        },
+        {
+         "key": "b",
+         "text": "2"
+        },
+        {
+         "key": "c",
+         "text": "10"
+        },
+        {
+         "key": "d",
+         "text": "18"
+        }
+       ],
+       "answer": "c",
+       "explanation": "RR = incidencia en expuestos / incidencia en no expuestos.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "20 / 2 = 10."
+        },
+        {
+         "label": "Descarta",
+         "text": "18 es el riesgo atribuible por 1.000."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un tratamiento baja el riesgo de infarto de 10 % a 6 %. El NNT es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4"
+        },
+        {
+         "key": "b",
+         "text": "10"
+        },
+        {
+         "key": "c",
+         "text": "25"
+        },
+        {
+         "key": "d",
+         "text": "40"
+        }
+       ],
+       "answer": "c",
+       "explanation": "NNT = 1 / reducción absoluta del riesgo.",
+       "steps": [
+        {
+         "label": "Datos",
+         "text": "10 % − 6 % = 4 % = 0,04."
+        },
+        {
+         "label": "Cálculo",
+         "text": "1 / 0,04 = 25."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Cuál criterio de Bradford Hill es indispensable para afirmar causalidad?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Especificidad"
+        },
+        {
+         "key": "b",
+         "text": "Analogía"
+        },
+        {
+         "key": "c",
+         "text": "Temporalidad"
+        },
+        {
+         "key": "d",
+         "text": "Gradiente biológico"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La causa tiene que preceder al efecto.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es una variable confundente y da un ejemplo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es una variable asociada a la exposición y al resultado, que no está en el camino causal y distorsiona la asociación. Por ejemplo, al estudiar si tomar café causa cáncer pulmonar, el tabaco es confundente: los que toman más café fuman más, y el tabaco causa el cáncer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Farmacología",
+   "cards": [
+    {
+     "front": "¿Qué es la biodisponibilidad?",
+     "back": "La fracción de la dosis que llega sin cambios a la circulación sistémica. Por vía intravenosa es 100 %."
+    },
+    {
+     "front": "¿Qué es el efecto de primer paso?",
+     "back": "El metabolismo de un fármaco oral en el hígado (y la pared intestinal) antes de llegar a la circulación sistémica, que reduce su biodisponibilidad."
+    },
+    {
+     "front": "¿Qué es la vida media de eliminación?",
+     "back": "El tiempo que tarda la concentración plasmática en bajar a la mitad."
+    },
+    {
+     "front": "¿Cuántas vidas medias se necesitan para llegar al estado estacionario?",
+     "back": "Cerca de 4 a 5 vidas medias, con dosis repetidas a intervalos regulares. Lo mismo tarda en eliminarse casi por completo al suspenderlo."
+    },
+    {
+     "front": "¿Qué es una dosis de carga?",
+     "back": "Una dosis inicial mayor para alcanzar rápido la concentración deseada, útil en fármacos de vida media larga como la amiodarona."
+    },
+    {
+     "front": "¿Qué diferencia a un agonista de un antagonista?",
+     "back": "El agonista se une al receptor y lo activa. El antagonista se une sin activarlo y bloquea la acción del agonista."
+    },
+    {
+     "front": "¿Qué es el índice terapéutico?",
+     "back": "La relación entre la dosis tóxica y la dosis eficaz. Si es estrecho (digoxina, litio, warfarina), hay que monitorizar niveles o efectos."
+    },
+    {
+     "front": "¿Qué hacen los inductores e inhibidores del citocromo P450?",
+     "back": "Los inductores (rifampicina, carbamazepina) aceleran el metabolismo de otros fármacos y bajan sus niveles. Los inhibidores (claritromicina, fluconazol) lo frenan y los suben."
+    },
+    {
+     "front": "¿Cómo actúan los AINE y cuál es su principal riesgo digestivo?",
+     "back": "Inhiben la ciclooxigenasa y la síntesis de prostaglandinas. Al bajar las prostaglandinas que protegen la mucosa, causan úlcera y hemorragia digestiva."
+    },
+    {
+     "front": "¿Cómo actúan los inhibidores de la enzima convertidora (IECA) y qué efecto adverso es típico?",
+     "back": "Bloquean la formación de angiotensina II. Su efecto adverso típico es la tos seca, por acumulación de bradiquinina; también pueden subir el potasio."
+    },
+    {
+     "front": "¿Qué antídoto revierte una intoxicación por opioides?",
+     "back": "La naloxona, un antagonista de los receptores opioides."
+    },
+    {
+     "front": "¿Qué antídoto se usa en la intoxicación por paracetamol?",
+     "back": "La N-acetilcisteína, que repone el glutatión y evita el daño hepático."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Farmacología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un fármaco tiene una vida media de 6 horas. ¿Cuánto tarda aproximadamente en llegar al estado estacionario?",
+       "options": [
+        {
+         "key": "a",
+         "text": "6 horas"
+        },
+        {
+         "key": "b",
+         "text": "12 horas"
+        },
+        {
+         "key": "c",
+         "text": "24 a 30 horas"
+        },
+        {
+         "key": "d",
+         "text": "72 horas"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Se necesitan cerca de 4 a 5 vidas medias.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "4 × 6 = 24 horas; 5 × 6 = 30 horas."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Cuál de estos fármacos tiene un índice terapéutico estrecho?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Paracetamol"
+        },
+        {
+         "key": "b",
+         "text": "Litio"
+        },
+        {
+         "key": "c",
+         "text": "Amoxicilina"
+        },
+        {
+         "key": "d",
+         "text": "Omeprazol"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El litio tiene un margen pequeño entre dosis eficaz y tóxica, por eso se miden sus niveles.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un paciente que toma anticonceptivos inicia rifampicina. ¿Qué riesgo hay?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Toxicidad hormonal"
+        },
+        {
+         "key": "b",
+         "text": "Falla del anticonceptivo"
+        },
+        {
+         "key": "c",
+         "text": "Hepatitis por anticonceptivos"
+        },
+        {
+         "key": "d",
+         "text": "Ninguno"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La rifampicina induce el citocromo P450, acelera el metabolismo de las hormonas y baja sus niveles.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La tos seca por un IECA se debe a la acumulación de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Angiotensina II"
+        },
+        {
+         "key": "b",
+         "text": "Bradiquinina"
+        },
+        {
+         "key": "c",
+         "text": "Histamina"
+        },
+        {
+         "key": "d",
+         "text": "Aldosterona"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La enzima convertidora también degrada la bradiquinina; al bloquearla, la bradiquinina se acumula.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El antídoto de la intoxicación por paracetamol es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Naloxona"
+        },
+        {
+         "key": "b",
+         "text": "Flumazenil"
+        },
+        {
+         "key": "c",
+         "text": "N-acetilcisteína"
+        },
+        {
+         "key": "d",
+         "text": "Atropina"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La N-acetilcisteína repone el glutatión.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la naloxona es para opioides; el flumazenil, para benzodiazepinas."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica por qué la morfina oral necesita dosis mayores que la morfina intravenosa.",
+       "options": null,
+       "answer": null,
+       "explanation": "Por vía oral, gran parte de la morfina se metaboliza en el hígado antes de llegar a la circulación (efecto de primer paso), así que su biodisponibilidad es baja. Por vía intravenosa llega completa, entonces basta una dosis menor para el mismo efecto."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Fundamentos de Derecho Privado",
+   "cards": [
+    {
+     "front": "¿Cómo define la ley el artículo 1 del Código Civil?",
+     "back": "\"Una declaración de la voluntad soberana que, manifestada en la forma prescrita por la Constitución, manda, prohíbe o permite.\""
+    },
+    {
+     "front": "¿Qué valor tiene la costumbre en materia civil (artículo 2)?",
+     "back": "No constituye derecho sino en los casos en que la ley se remite a ella (costumbre según ley)."
+    },
+    {
+     "front": "¿Qué dice el artículo 8 del Código Civil?",
+     "back": "Que nadie podrá alegar ignorancia de la ley después de que haya entrado en vigencia."
+    },
+    {
+     "front": "¿Qué dice el artículo 9 sobre la retroactividad?",
+     "back": "Que la ley solo puede disponer para lo futuro y no tendrá jamás efecto retroactivo. Obliga al juez, no al legislador, salvo en materia penal y de propiedad por la Constitución."
+    },
+    {
+     "front": "¿Qué derechos se pueden renunciar según el artículo 12?",
+     "back": "Los conferidos por las leyes, siempre que solo miren al interés individual del renunciante y que la ley no prohíba su renuncia."
+    },
+    {
+     "front": "¿Cuándo principia la existencia legal de una persona (artículo 74)?",
+     "back": "Al nacer, es decir, al separarse completamente de su madre."
+    },
+    {
+     "front": "¿Cuáles son los atributos de la personalidad?",
+     "back": "Nombre, nacionalidad, domicilio, estado civil, capacidad de goce y patrimonio."
+    },
+    {
+     "front": "¿Cómo define el domicilio el artículo 59?",
+     "back": "Como la residencia acompañada, real o presuntivamente, del ánimo de permanecer en ella."
+    },
+    {
+     "front": "¿Quiénes son absolutamente incapaces según el artículo 1447?",
+     "back": "Los dementes, los impúberes y los sordos o sordomudos que no pueden darse a entender claramente. Sus actos no producen ni aun obligaciones naturales."
+    },
+    {
+     "front": "¿Quiénes son relativamente incapaces?",
+     "back": "Los menores adultos y los disipadores bajo interdicción de administrar lo suyo. Sus actos pueden valer en ciertas circunstancias y bajo ciertos respectos."
+    },
+    {
+     "front": "¿Cuáles son los requisitos de validez de un acto jurídico según el artículo 1445?",
+     "back": "Capacidad, consentimiento exento de vicios, objeto lícito y causa lícita."
+    },
+    {
+     "front": "¿Cómo define la persona jurídica el artículo 545?",
+     "back": "Como una persona ficticia, capaz de ejercer derechos y contraer obligaciones civiles, y de ser representada judicial y extrajudicialmente."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Fundamentos de Derecho Privado",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Según el artículo 2 del Código Civil, la costumbre en materia civil:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Siempre es fuente de derecho"
+        },
+        {
+         "key": "b",
+         "text": "Solo constituye derecho cuando la ley se remite a ella"
+        },
+        {
+         "key": "c",
+         "text": "Prevalece sobre la ley"
+        },
+        {
+         "key": "d",
+         "text": "Nunca tiene valor"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Solo vale la costumbre según ley.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Según el artículo 74, la existencia legal de una persona principia:",
+       "options": [
+        {
+         "key": "a",
+         "text": "En la concepción"
+        },
+        {
+         "key": "b",
+         "text": "Al nacer, separándose completamente de su madre"
+        },
+        {
+         "key": "c",
+         "text": "A las 24 horas de vida"
+        },
+        {
+         "key": "d",
+         "text": "Al inscribirse en el Registro Civil"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Al nacer, con separación completa de la madre.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "¿Quién es absolutamente incapaz?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un menor adulto"
+        },
+        {
+         "key": "b",
+         "text": "Un impúber"
+        },
+        {
+         "key": "c",
+         "text": "Un disipador interdicto"
+        },
+        {
+         "key": "d",
+         "text": "Un mayor de edad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los impúberes son absolutamente incapaces.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el menor adulto y el disipador interdicto son relativamente incapaces."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Cuál NO es un requisito de validez del artículo 1445?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Capacidad"
+        },
+        {
+         "key": "b",
+         "text": "Objeto lícito"
+        },
+        {
+         "key": "c",
+         "text": "Causa lícita"
+        },
+        {
+         "key": "d",
+         "text": "Escritura pública"
+        }
+       ],
+       "answer": "d",
+       "explanation": "La escritura es una solemnidad de ciertos actos, no un requisito general de validez.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿A quién obliga directamente la irretroactividad del artículo 9?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Al legislador en toda materia"
+        },
+        {
+         "key": "b",
+         "text": "Al juez"
+        },
+        {
+         "key": "c",
+         "text": "Solo a los particulares"
+        },
+        {
+         "key": "d",
+         "text": "A nadie"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El artículo 9 está en una ley; el legislador puede dictar leyes retroactivas salvo donde la Constitución lo impide (penal y propiedad).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre incapacidad absoluta y relativa y sus efectos en los actos que celebran.",
+       "options": null,
+       "answer": null,
+       "explanation": "Los absolutamente incapaces (dementes, impúberes, sordos o sordomudos que no pueden darse a entender claramente) no pueden actuar por sí mismos: sus actos tienen nulidad absoluta y no producen ni obligaciones naturales. Los relativamente incapaces (menores adultos y disipadores interdictos) pueden actuar autorizados o representados; si actúan sin cumplir esas formalidades, el acto tiene nulidad relativa."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Fundamentos de la Medicina I",
    "cards": [
     {
@@ -5681,6 +13037,1237 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Es la aceptación libre y voluntaria de un procedimiento por parte del paciente. Antes debe recibir información clara y comprensible sobre el objetivo del procedimiento, sus riesgos, beneficios y alternativas, y saber que puede negarse o retirarlo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Fundamentos de la Medicina II",
+   "cards": [
+    {
+     "front": "¿Qué ley regula los derechos y deberes de los pacientes en Chile?",
+     "back": "La Ley 20.584 (2012), sobre derechos y deberes de las personas en relación con acciones vinculadas a su atención en salud."
+    },
+    {
+     "front": "¿Qué es el consentimiento informado?",
+     "back": "La aceptación libre y voluntaria de un procedimiento, dada por un paciente capaz después de recibir información suficiente, comprensible y veraz sobre él, sus riesgos y alternativas."
+    },
+    {
+     "front": "¿Cuándo el consentimiento informado debe constar por escrito según la Ley 20.584?",
+     "back": "En intervenciones quirúrgicas, procedimientos diagnósticos y terapéuticos invasivos y, en general, en procedimientos que conlleven un riesgo relevante y conocido para la salud."
+    },
+    {
+     "front": "¿Qué es la ficha clínica?",
+     "back": "El registro, en papel o electrónico, de la información de las atenciones de salud de un paciente. Es confidencial y quien la consulta debe tener una razón asistencial o legal."
+    },
+    {
+     "front": "¿Cuáles son las partes de una historia clínica?",
+     "back": "Identificación, motivo de consulta, anamnesis próxima, anamnesis remota (mórbidos, quirúrgicos, fármacos, alergias, familiares, hábitos, sociales), revisión por sistemas, examen físico, hipótesis diagnósticas y plan."
+    },
+    {
+     "front": "¿Qué es la anamnesis próxima?",
+     "back": "El relato ordenado de la enfermedad actual: cuándo empezó, cómo evolucionó, sus características y lo que el paciente ha hecho o tomado."
+    },
+    {
+     "front": "¿Qué preguntas sirven para caracterizar un dolor?",
+     "back": "Inicio, localización, irradiación, carácter, intensidad (escala 0 a 10), duración, factores que agravan o alivian y síntomas acompañantes."
+    },
+    {
+     "front": "¿Qué es el secreto profesional?",
+     "back": "El deber del médico de guardar lo que conoce de un paciente por su atención. Solo cede por ley, por autorización del paciente o para evitar un daño grave a terceros."
+    },
+    {
+     "front": "¿Qué es una pregunta abierta y para qué sirve?",
+     "back": "Una que no se responde con sí o no (\"¿qué lo trae por acá?\"). Sirve al inicio de la entrevista para que el paciente cuente su problema sin sesgos."
+    },
+    {
+     "front": "¿Qué es la escucha activa?",
+     "back": "Prestar atención completa al paciente y mostrarlo: contacto visual, no interrumpir, resumir lo dicho y validar sus emociones."
+    },
+    {
+     "front": "¿Cuáles son los signos vitales?",
+     "back": "Presión arterial, frecuencia cardíaca, frecuencia respiratoria, temperatura y saturación de oxígeno. Muchos suman el dolor como quinto o sexto signo."
+    },
+    {
+     "front": "¿Qué valores de signos vitales se consideran normales en un adulto en reposo?",
+     "back": "Presión menor a 120/80 mmHg, frecuencia cardíaca 60 a 100 lpm, frecuencia respiratoria 12 a 20 rpm, temperatura axilar 36 a 37 °C y saturación de 95 % o más."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Fundamentos de la Medicina II",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La ley chilena de derechos y deberes de los pacientes es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 19.966"
+        },
+        {
+         "key": "b",
+         "text": "Ley 20.584"
+        },
+        {
+         "key": "c",
+         "text": "Ley 18.469"
+        },
+        {
+         "key": "d",
+         "text": "Ley 21.030"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Ley 20.584 regula los derechos y deberes de los pacientes desde 2012.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "identificar la ley."
+        },
+        {
+         "label": "Descarta",
+         "text": "la 19.966 es la ley GES, alternativa a)."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Qué parte de la historia clínica relata la enfermedad actual?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Anamnesis remota"
+        },
+        {
+         "key": "b",
+         "text": "Anamnesis próxima"
+        },
+        {
+         "key": "c",
+         "text": "Examen físico"
+        },
+        {
+         "key": "d",
+         "text": "Revisión por sistemas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La anamnesis próxima cuenta la historia del problema que motiva la consulta.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la sección de la enfermedad actual."
+        },
+        {
+         "label": "Descarta",
+         "text": "la remota recoge los antecedentes."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para iniciar una entrevista conviene usar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Preguntas cerradas"
+        },
+        {
+         "key": "b",
+         "text": "Preguntas sugestivas"
+        },
+        {
+         "key": "c",
+         "text": "Preguntas abiertas"
+        },
+        {
+         "key": "d",
+         "text": "Un cuestionario escrito"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La pregunta abierta deja que el paciente cuente su problema sin que el médico lo oriente.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "cómo abrir la entrevista."
+        },
+        {
+         "label": "Idea clave",
+         "text": "las preguntas cerradas sirven después, para precisar."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una frecuencia respiratoria normal en un adulto en reposo es de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4 a 8 rpm"
+        },
+        {
+         "key": "b",
+         "text": "12 a 20 rpm"
+        },
+        {
+         "key": "c",
+         "text": "25 a 35 rpm"
+        },
+        {
+         "key": "d",
+         "text": "40 a 60 rpm"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Entre 12 y 20 respiraciones por minuto.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el rango normal."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El secreto profesional:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Termina cuando el paciente muere"
+        },
+        {
+         "key": "b",
+         "text": "Solo aplica a enfermedades de transmisión sexual"
+        },
+        {
+         "key": "c",
+         "text": "Cede por ley, por autorización del paciente o para evitar un daño grave a terceros"
+        },
+        {
+         "key": "d",
+         "text": "No aplica a los estudiantes"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El deber de reserva tiene pocas excepciones: la ley, el permiso del paciente o un riesgo grave para otros.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "los límites del secreto."
+        },
+        {
+         "label": "Descarta",
+         "text": "el secreto se mantiene después de la muerte y obliga también a los estudiantes."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Nombra los elementos que necesita un consentimiento informado para ser válido.",
+       "options": null,
+       "answer": null,
+       "explanation": "Un paciente capaz, información suficiente y comprensible (qué se hará, riesgos, beneficios y alternativas), decisión libre, sin presiones, y la posibilidad de revocarla. Debe constar por escrito en los procedimientos invasivos o de riesgo relevante."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Fundamentos del Derecho Comercial y Teoría General de los Títulos de Crédito",
+   "cards": [
+    {
+     "front": "¿Qué determina si un acto es de comercio en Chile?",
+     "back": "El artículo 3 del Código de Comercio, que enumera los actos de comercio (sistema objetivo), como comprar muebles para revenderlos o las operaciones de banco."
+    },
+    {
+     "front": "¿Qué son los actos de comercio mixtos?",
+     "back": "Los que son mercantiles para una parte y civiles para la otra. En general se rigen por la ley mercantil para quien es acto de comercio y por la civil para el otro."
+    },
+    {
+     "front": "¿Quién es comerciante según el artículo 7 del Código de Comercio?",
+     "back": "Quien, teniendo capacidad para contratar, hace del comercio su profesión habitual."
+    },
+    {
+     "front": "¿Qué es un título de crédito?",
+     "back": "Un documento necesario para ejercer el derecho literal y autónomo que en él se consigna."
+    },
+    {
+     "front": "¿Qué significa la literalidad?",
+     "back": "Que el derecho del portador se rige por lo que dice el título."
+    },
+    {
+     "front": "¿Qué significa la autonomía?",
+     "back": "Que cada portador adquiere un derecho propio, independiente de las excepciones personales que se podían oponer a los anteriores."
+    },
+    {
+     "front": "¿Qué significa la incorporación?",
+     "back": "Que el derecho está unido al documento: para ejercerlo se necesita el título."
+    },
+    {
+     "front": "¿Qué ley regula la letra de cambio y el pagaré?",
+     "back": "La Ley 18.092."
+    },
+    {
+     "front": "¿Qué es el endoso?",
+     "back": "El acto escrito al dorso del título por el que el beneficiario lo transfiere, lo da en cobro o en garantía."
+    },
+    {
+     "front": "¿Qué es el protesto?",
+     "back": "La constatación formal de la falta de pago o de aceptación de un título. Conserva las acciones contra los obligados indirectos, salvo cláusula sin protesto."
+    },
+    {
+     "front": "¿Qué ley regula el cheque?",
+     "back": "La Ley de Cuentas Corrientes Bancarias y Cheques (DFL 707). El cheque es una orden de pago a la vista, girada contra un banco."
+    },
+    {
+     "front": "¿Qué diferencia a un pagaré de una letra de cambio?",
+     "back": "El pagaré es una promesa de pago entre dos partes (suscriptor y beneficiario). La letra es una orden de pago que involucra a tres (librador, librado y beneficiario)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Fundamentos del Derecho Comercial y Teoría General de los Títulos de Crédito",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Los actos de comercio se enumeran en el artículo:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 del Código Civil"
+        },
+        {
+         "key": "b",
+         "text": "3 del Código de Comercio"
+        },
+        {
+         "key": "c",
+         "text": "7 del Código de Comercio"
+        },
+        {
+         "key": "d",
+         "text": "1545 del Código Civil"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El artículo 3 del Código de Comercio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Que el derecho del portador se rija por lo escrito en el título es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Autonomía"
+        },
+        {
+         "key": "b",
+         "text": "Literalidad"
+        },
+        {
+         "key": "c",
+         "text": "Incorporación"
+        },
+        {
+         "key": "d",
+         "text": "Abstracción"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la literalidad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La letra de cambio y el pagaré están regulados en la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 18.092"
+        },
+        {
+         "key": "b",
+         "text": "Ley 18.046"
+        },
+        {
+         "key": "c",
+         "text": "Ley 19.496"
+        },
+        {
+         "key": "d",
+         "text": "Ley 20.720"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La Ley 18.092.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la 18.046 es de sociedades anónimas; la 19.496, de protección al consumidor."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Cuántas partes intervienen originalmente en una letra de cambio?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una"
+        },
+        {
+         "key": "b",
+         "text": "Dos"
+        },
+        {
+         "key": "c",
+         "text": "Tres"
+        },
+        {
+         "key": "d",
+         "text": "Cuatro"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Librador, librado y beneficiario.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El protesto sirve para:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Anular el título"
+        },
+        {
+         "key": "b",
+         "text": "Constatar la falta de pago y conservar acciones"
+        },
+        {
+         "key": "c",
+         "text": "Transferir el título"
+        },
+        {
+         "key": "d",
+         "text": "Prorrogar el vencimiento"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Constata la falta de pago o aceptación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué significa la autonomía de los títulos de crédito con un ejemplo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Cada portador adquiere un derecho propio. Por ejemplo, si A firma un pagaré a B por una compra y B lo endosa a C, A no puede negarse a pagarle a C alegando que B le entregó mercadería defectuosa, porque esa excepción era personal contra B."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Física Aplicada a la Medicina",
+   "cards": [
+    {
+     "front": "¿Qué dice la ley de Poiseuille?",
+     "back": "El flujo de un líquido por un tubo es proporcional a la diferencia de presión y a la cuarta potencia del radio, e inversamente proporcional a la viscosidad y al largo."
+    },
+    {
+     "front": "¿Qué pasa con el flujo si el radio de un vaso se reduce a la mitad?",
+     "back": "Baja a 1/16, porque el flujo depende del radio a la cuarta potencia. Por eso la vasoconstricción regula tanto la resistencia."
+    },
+    {
+     "front": "¿Qué relación da la ley de Ohm aplicada a la circulación?",
+     "back": "Flujo = diferencia de presión / resistencia. En el cuerpo: gasto cardíaco = (presión arterial media − presión venosa central) / resistencia vascular sistémica."
+    },
+    {
+     "front": "¿Qué dice la ley de Laplace para una esfera?",
+     "back": "La tensión de la pared es proporcional a la presión por el radio (T = P · r / 2). Explica por qué un alvéolo pequeño tendería a colapsar sin surfactante."
+    },
+    {
+     "front": "¿Qué dice el principio de Bernoulli?",
+     "back": "En un fluido en movimiento, donde aumenta la velocidad baja la presión lateral. Ocurre en una estenosis."
+    },
+    {
+     "front": "¿Qué es la presión hidrostática?",
+     "back": "La presión que ejerce un líquido por su peso: P = densidad · gravedad · altura. Por eso la presión venosa es mayor en los pies estando de pie."
+    },
+    {
+     "front": "¿Qué dice la ley de Fick de la difusión?",
+     "back": "El flujo de una sustancia es proporcional al área y a la diferencia de concentración, e inversamente proporcional al grosor de la membrana."
+    },
+    {
+     "front": "¿Qué diferencia a la radiación ionizante de la no ionizante?",
+     "back": "La ionizante (rayos X, gamma) tiene energía suficiente para arrancar electrones y dañar el ADN. La no ionizante (ultrasonido, ondas de radio de la resonancia) no."
+    },
+    {
+     "front": "¿Cómo forma imágenes la ecografía?",
+     "back": "Emite ultrasonido y mide el eco que vuelve al reflejarse en las interfaces entre tejidos de distinta impedancia acústica."
+    },
+    {
+     "front": "¿Qué es la dosis equivalente y en qué se mide?",
+     "back": "La dosis absorbida corregida por el tipo de radiación, que estima su daño biológico. Se mide en sievert (Sv)."
+    },
+    {
+     "front": "¿Qué es el efecto Doppler y para qué se usa en medicina?",
+     "back": "El cambio de frecuencia de una onda reflejada por un objeto en movimiento. Permite medir la velocidad y la dirección del flujo sanguíneo."
+    },
+    {
+     "front": "¿Por qué un desfibrilador usa un condensador?",
+     "back": "Porque almacena energía eléctrica (E = ½ C V²) y la libera en una descarga breve que despolariza todo el miocardio a la vez."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Física Aplicada a la Medicina",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Si el radio de una arteriola se reduce a la mitad, manteniendo lo demás igual, el flujo:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se reduce a la mitad"
+        },
+        {
+         "key": "b",
+         "text": "Se reduce a un cuarto"
+        },
+        {
+         "key": "c",
+         "text": "Se reduce a un dieciseisavo"
+        },
+        {
+         "key": "d",
+         "text": "No cambia"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El flujo depende del radio a la cuarta potencia.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "(1/2)⁴ = 1/16."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Según la ley de Laplace, en dos alvéolos con la misma tensión superficial, el más pequeño tiene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Menor presión"
+        },
+        {
+         "key": "b",
+         "text": "Mayor presión"
+        },
+        {
+         "key": "c",
+         "text": "La misma presión"
+        },
+        {
+         "key": "d",
+         "text": "Presión cero"
+        }
+       ],
+       "answer": "b",
+       "explanation": "P = 2T / r: a menor radio, mayor presión.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "aplicar Laplace."
+        },
+        {
+         "label": "Idea clave",
+         "text": "por eso el alvéolo pequeño se vaciaría en el grande; el surfactante lo evita."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "¿Cuál de estas técnicas usa radiación ionizante?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ecografía"
+        },
+        {
+         "key": "b",
+         "text": "Resonancia magnética"
+        },
+        {
+         "key": "c",
+         "text": "Tomografía computada"
+        },
+        {
+         "key": "d",
+         "text": "Doppler"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La tomografía usa rayos X.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la técnica con radiación ionizante."
+        },
+        {
+         "label": "Descarta",
+         "text": "la ecografía y el Doppler usan ultrasonido; la resonancia, campos magnéticos y ondas de radio."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La difusión de oxígeno a través de la membrana alveolar disminuye si:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Aumenta el área de intercambio"
+        },
+        {
+         "key": "b",
+         "text": "Aumenta el grosor de la membrana"
+        },
+        {
+         "key": "c",
+         "text": "Aumenta la diferencia de presión"
+        },
+        {
+         "key": "d",
+         "text": "Disminuye el grosor"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El flujo por difusión es inversamente proporcional al grosor (ley de Fick).",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "qué empeora la difusión."
+        },
+        {
+         "label": "Ejemplo",
+         "text": "la fibrosis pulmonar engrosa la membrana."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un estrechamiento de una arteria hace que en ese punto la velocidad de la sangre:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Baje y la presión lateral suba"
+        },
+        {
+         "key": "b",
+         "text": "Suba y la presión lateral baje"
+        },
+        {
+         "key": "c",
+         "text": "Suba y la presión lateral suba"
+        },
+        {
+         "key": "d",
+         "text": "No cambie"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Por continuidad la velocidad aumenta y, por Bernoulli, la presión lateral baja.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el efecto de una estenosis."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica con la ley de Ohm aplicada a la circulación por qué una vasodilatación generalizada baja la presión arterial.",
+       "options": null,
+       "answer": null,
+       "explanation": "Presión arterial = gasto cardíaco × resistencia vascular. La vasodilatación aumenta el radio de los vasos y baja mucho la resistencia; si el gasto cardíaco no sube lo suficiente para compensar, la presión cae."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Genética y Biología Molecular Humana",
+   "cards": [
+    {
+     "front": "¿Qué dice el dogma central de la biología molecular?",
+     "back": "La información va del ADN al ARN (transcripción) y del ARN a la proteína (traducción). El ADN se copia a sí mismo por replicación."
+    },
+    {
+     "front": "¿Qué enzima transcribe el ADN a ARN mensajero en eucariontes?",
+     "back": "La ARN polimerasa II."
+    },
+    {
+     "front": "¿Qué es un codón?",
+     "back": "Un triplete de nucleótidos del ARN mensajero que codifica un aminoácido o una señal de término. AUG es el codón de inicio y codifica metionina."
+    },
+    {
+     "front": "¿Qué significa que el código genético sea degenerado?",
+     "back": "Que varios codones codifican el mismo aminoácido: hay 64 codones para 20 aminoácidos."
+    },
+    {
+     "front": "¿Qué es el splicing?",
+     "back": "El corte de los intrones del ARN precursor y la unión de los exones, antes de que el ARN mensajero salga del núcleo."
+    },
+    {
+     "front": "¿Cómo se reconoce una herencia autosómica dominante en una genealogía?",
+     "back": "Aparece en todas las generaciones, afecta igual a hombres y mujeres y un afectado tiene 50 % de probabilidad de transmitirla a cada hijo. Ejemplo: enfermedad de Huntington."
+    },
+    {
+     "front": "¿Cómo se reconoce una herencia autosómica recesiva?",
+     "back": "Suele saltarse generaciones, los padres de un afectado son portadores sanos y cada hijo de dos portadores tiene 25 % de probabilidad de estar afectado. Ejemplo: fibrosis quística."
+    },
+    {
+     "front": "¿Cómo se reconoce una herencia recesiva ligada al X?",
+     "back": "Afecta casi solo a hombres, se transmite por madres portadoras y nunca pasa de padre a hijo varón. Ejemplos: hemofilia A y distrofia muscular de Duchenne."
+    },
+    {
+     "front": "¿Cuál es la causa más frecuente del síndrome de Down?",
+     "back": "La trisomía 21 libre por no disyunción en la meiosis materna, cuyo riesgo aumenta con la edad de la madre."
+    },
+    {
+     "front": "¿Qué es una mutación sin sentido (nonsense)?",
+     "back": "Un cambio de base que transforma un codón de aminoácido en un codón de término, lo que produce una proteína truncada."
+    },
+    {
+     "front": "¿Para qué sirve la PCR?",
+     "back": "Para amplificar millones de copias de un fragmento específico de ADN mediante ciclos de desnaturalización, alineamiento de partidores y extensión con una polimerasa resistente al calor."
+    },
+    {
+     "front": "¿Qué dice el equilibrio de Hardy-Weinberg?",
+     "back": "En una población grande, con apareamiento al azar y sin selección, migración ni mutación, las frecuencias se mantienen: p² + 2pq + q² = 1."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Genética y Biología Molecular Humana",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El codón de inicio de la traducción es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "UAA"
+        },
+        {
+         "key": "b",
+         "text": "AUG"
+        },
+        {
+         "key": "c",
+         "text": "UGA"
+        },
+        {
+         "key": "d",
+         "text": "GGC"
+        }
+       ],
+       "answer": "b",
+       "explanation": "AUG marca el inicio y codifica metionina.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el codón de inicio."
+        },
+        {
+         "label": "Descarta",
+         "text": "UAA y UGA son codones de término."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Dos padres sanos portadores de fibrosis quística tienen un hijo. ¿Qué probabilidad tiene de estar afectado?",
+       "options": [
+        {
+         "key": "a",
+         "text": "0 %"
+        },
+        {
+         "key": "b",
+         "text": "25 %"
+        },
+        {
+         "key": "c",
+         "text": "50 %"
+        },
+        {
+         "key": "d",
+         "text": "100 %"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Cruce Aa × Aa: un cuarto de los hijos es aa.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la probabilidad de un hijo homocigoto recesivo."
+        },
+        {
+         "label": "Cálculo",
+         "text": "(1/2) × (1/2) = 1/4."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un rasgo que afecta casi solo a hombres y nunca pasa de padre a hijo varón sugiere herencia:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Autosómica dominante"
+        },
+        {
+         "key": "b",
+         "text": "Autosómica recesiva"
+        },
+        {
+         "key": "c",
+         "text": "Recesiva ligada al X"
+        },
+        {
+         "key": "d",
+         "text": "Mitocondrial"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El hombre tiene un solo X; el padre le pasa el Y a sus hijos varones.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el patrón de herencia."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "En una población en equilibrio de Hardy-Weinberg, la frecuencia del alelo recesivo es q = 0,1. ¿Qué frecuencia tienen los portadores (heterocigotos)?",
+       "options": [
+        {
+         "key": "a",
+         "text": "0,01"
+        },
+        {
+         "key": "b",
+         "text": "0,09"
+        },
+        {
+         "key": "c",
+         "text": "0,18"
+        },
+        {
+         "key": "d",
+         "text": "0,81"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La frecuencia de heterocigotos es 2pq.",
+       "steps": [
+        {
+         "label": "Datos",
+         "text": "q = 0,1, entonces p = 0,9."
+        },
+        {
+         "label": "Cálculo",
+         "text": "2 × 0,9 × 0,1 = 0,18."
+        },
+        {
+         "label": "Descarta",
+         "text": "0,01 es q², los afectados; 0,81 es p², los homocigotos dominantes."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Una mutación que cambia un codón de aminoácido por uno de término se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Silenciosa"
+        },
+        {
+         "key": "b",
+         "text": "De sentido equivocado"
+        },
+        {
+         "key": "c",
+         "text": "Sin sentido"
+        },
+        {
+         "key": "d",
+         "text": "De corrimiento de marco"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Se llama sin sentido (nonsense) y produce una proteína truncada.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el nombre de la mutación."
+        },
+        {
+         "label": "Descarta",
+         "text": "la de sentido equivocado cambia un aminoácido por otro."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es el splicing y por qué hace que un gen pueda dar más de una proteína.",
+       "options": null,
+       "answer": null,
+       "explanation": "El splicing corta los intrones del ARN precursor y une los exones. Con el splicing alternativo, una célula puede incluir o saltarse distintos exones, así que un mismo gen da varios ARN mensajeros y varias proteínas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Gestión en Salud",
+   "cards": [
+    {
+     "front": "¿Qué es la eficacia, la efectividad y la eficiencia?",
+     "back": "Eficacia: el resultado de una intervención en condiciones ideales (ensayo clínico). Efectividad: el resultado en condiciones reales. Eficiencia: el resultado logrado en relación con los recursos usados."
+    },
+    {
+     "front": "¿Qué componentes tiene el modelo de calidad de Donabedian?",
+     "back": "Estructura (recursos e instalaciones), proceso (lo que se hace) y resultado (efecto en la salud del paciente)."
+    },
+    {
+     "front": "¿Qué es la acreditación de prestadores en Chile?",
+     "back": "El proceso en que la Superintendencia de Salud verifica que un prestador cumple estándares de calidad y seguridad. Es requisito para atender patologías GES."
+    },
+    {
+     "front": "¿Qué es un evento adverso?",
+     "back": "Un daño al paciente causado por la atención de salud y no por su enfermedad."
+    },
+    {
+     "front": "¿Qué es un evento centinela?",
+     "back": "Un evento adverso grave e inesperado que causa muerte o daño serio, como una cirugía en el sitio equivocado. Obliga a analizar la causa."
+    },
+    {
+     "front": "¿Qué es el ciclo PDCA (de Deming)?",
+     "back": "Un método de mejora continua: planificar, hacer, verificar y actuar, en ciclos repetidos."
+    },
+    {
+     "front": "¿Qué es un análisis de causa raíz?",
+     "back": "Un análisis sistemático de un evento adverso que busca las fallas del sistema que lo permitieron, no un culpable individual."
+    },
+    {
+     "front": "¿Qué es el modelo del queso suizo de Reason?",
+     "back": "La idea de que un error llega al paciente cuando se alinean los agujeros de varias barreras de seguridad sucesivas."
+    },
+    {
+     "front": "¿Qué es un GRD (grupo relacionado por diagnóstico)?",
+     "back": "Un sistema que agrupa los egresos hospitalarios con consumo de recursos similar. Se usa para medir la casuística y financiar hospitales."
+    },
+    {
+     "front": "¿Qué es un indicador de gestión?",
+     "back": "Una medida cuantitativa que permite seguir un proceso o resultado, como el promedio de días de estada o la tasa de infecciones asociadas a la atención."
+    },
+    {
+     "front": "¿Qué es la lista de verificación de cirugía segura de la OMS?",
+     "back": "Un checklist en tres momentos (antes de la anestesia, antes de la incisión y antes de salir del pabellón) que redujo complicaciones y mortalidad quirúrgica."
+    },
+    {
+     "front": "¿Qué es el costo de oportunidad?",
+     "back": "El valor de la mejor alternativa a la que se renuncia al usar un recurso en otra cosa. Es clave al priorizar en salud con recursos limitados."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Gestión en Salud",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El resultado de un fármaco en un ensayo clínico controlado mide su:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Eficacia"
+        },
+        {
+         "key": "b",
+         "text": "Efectividad"
+        },
+        {
+         "key": "c",
+         "text": "Eficiencia"
+        },
+        {
+         "key": "d",
+         "text": "Equidad"
+        }
+       ],
+       "answer": "a",
+       "explanation": "En condiciones ideales se mide la eficacia.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la efectividad es en condiciones reales."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En el modelo de Donabedian, la tasa de reingresos a 30 días es un indicador de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Estructura"
+        },
+        {
+         "key": "b",
+         "text": "Proceso"
+        },
+        {
+         "key": "c",
+         "text": "Resultado"
+        },
+        {
+         "key": "d",
+         "text": "Costo"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Mide el efecto de la atención en el paciente.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Operar la rodilla equivocada es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Complicación esperable"
+        },
+        {
+         "key": "b",
+         "text": "Evento centinela"
+        },
+        {
+         "key": "c",
+         "text": "Error sin daño"
+        },
+        {
+         "key": "d",
+         "text": "Efecto secundario"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es un evento adverso grave e inesperado.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El análisis de causa raíz busca:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un culpable individual"
+        },
+        {
+         "key": "b",
+         "text": "Las fallas del sistema"
+        },
+        {
+         "key": "c",
+         "text": "Reducir el presupuesto"
+        },
+        {
+         "key": "d",
+         "text": "Una sanción"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se buscan las fallas del sistema para evitar que se repitan.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La acreditación de prestadores en Chile la realiza:",
+       "options": [
+        {
+         "key": "a",
+         "text": "FONASA"
+        },
+        {
+         "key": "b",
+         "text": "El MINSAL directamente"
+        },
+        {
+         "key": "c",
+         "text": "La Superintendencia de Salud, mediante entidades acreditadoras"
+        },
+        {
+         "key": "d",
+         "text": "El Colegio Médico"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La Superintendencia de Salud conduce el sistema con entidades acreditadoras.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica el modelo del queso suizo de Reason con un ejemplo de error de medicación.",
+       "options": null,
+       "answer": null,
+       "explanation": "Cada barrera de seguridad tiene fallas (agujeros) y el error llega al paciente solo si se alinean. Por ejemplo, un médico prescribe una dosis diez veces mayor, el químico farmacéutico no revisa la receta, la enfermera no verifica la dosis y el paciente no pregunta: el error pasa todas las barreras."
       }
      ]
     }
@@ -6197,6 +14784,910 @@ window.CONTENIDO = {
    ]
   },
   {
+   "subjectName": "Inglés I",
+   "cards": [
+    {
+     "front": "¿Cómo se forma el presente simple en tercera persona singular?",
+     "back": "Se agrega -s o -es al verbo: she works, he watches. En negativo y en preguntas se usa does: she doesn't work, does she work?"
+    },
+    {
+     "front": "¿Cuándo se usa el presente simple?",
+     "back": "Para hábitos, rutinas y verdades generales: I study every day. Water boils at 100 °C."
+    },
+    {
+     "front": "¿Cuándo se usa el presente continuo?",
+     "back": "Para acciones que ocurren ahora o planes cercanos: I am reading now. We are meeting tomorrow."
+    },
+    {
+     "front": "¿Qué diferencia hay entre \"there is\" y \"there are\"?",
+     "back": "There is va con singular o incontable (there is a book, there is water). There are va con plural (there are two books)."
+    },
+    {
+     "front": "¿Cómo se usan \"a\" y \"an\"?",
+     "back": "A va antes de un sonido consonante (a doctor, a university). An va antes de un sonido vocal (an hour, an apple)."
+    },
+    {
+     "front": "¿Cuál es la diferencia entre \"much\" y \"many\"?",
+     "back": "Much va con incontables (much water) y many con contables en plural (many patients). En afirmativas se suele usar a lot of."
+    },
+    {
+     "front": "¿Cómo se forma el pasado simple de un verbo regular?",
+     "back": "Agregando -ed: work → worked, study → studied. En negativo y preguntas se usa did con el verbo base: I didn't work, did you work?"
+    },
+    {
+     "front": "¿Cuál es el pasado de \"go\", \"have\" y \"be\"?",
+     "back": "Went, had, was/were."
+    },
+    {
+     "front": "¿Qué preposición de tiempo va con días, meses y horas?",
+     "back": "On con días y fechas (on Monday), in con meses, años y partes del día (in May, in the morning) y at con horas (at 8 o'clock)."
+    },
+    {
+     "front": "¿Cómo se pregunta la edad y la profesión?",
+     "back": "How old are you? What do you do? (o What is your job?)"
+    },
+    {
+     "front": "¿Qué significa \"How often...?\" y cómo se responde?",
+     "back": "Pregunta por la frecuencia. Se responde con adverbios como always, usually, sometimes, rarely, never."
+    },
+    {
+     "front": "¿Dónde va el adverbio de frecuencia en la oración?",
+     "back": "Antes del verbo principal (I usually study at night) y después del verbo to be (she is always late)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Inglés I",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "My sister ___ in a hospital.",
+       "options": [
+        {
+         "key": "a",
+         "text": "work"
+        },
+        {
+         "key": "b",
+         "text": "works"
+        },
+        {
+         "key": "c",
+         "text": "working"
+        },
+        {
+         "key": "d",
+         "text": "is work"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Tercera persona singular en presente simple: se agrega -s.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Look! The baby ___.",
+       "options": [
+        {
+         "key": "a",
+         "text": "sleeps"
+        },
+        {
+         "key": "b",
+         "text": "sleep"
+        },
+        {
+         "key": "c",
+         "text": "is sleeping"
+        },
+        {
+         "key": "d",
+         "text": "slept"
+        }
+       ],
+       "answer": "c",
+       "explanation": "\"Look!\" indica que ocurre ahora: presente continuo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "There ___ many students in the library.",
+       "options": [
+        {
+         "key": "a",
+         "text": "is"
+        },
+        {
+         "key": "b",
+         "text": "are"
+        },
+        {
+         "key": "c",
+         "text": "be"
+        },
+        {
+         "key": "d",
+         "text": "has"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Students es plural: there are.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "I ___ to the doctor yesterday.",
+       "options": [
+        {
+         "key": "a",
+         "text": "go"
+        },
+        {
+         "key": "b",
+         "text": "goes"
+        },
+        {
+         "key": "c",
+         "text": "went"
+        },
+        {
+         "key": "d",
+         "text": "gone"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Yesterday pide pasado simple; el pasado de go es went.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "gone es el participio."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "The class starts ___ 8 o'clock ___ Monday.",
+       "options": [
+        {
+         "key": "a",
+         "text": "in / at"
+        },
+        {
+         "key": "b",
+         "text": "at / on"
+        },
+        {
+         "key": "c",
+         "text": "on / in"
+        },
+        {
+         "key": "d",
+         "text": "at / in"
+        }
+       ],
+       "answer": "b",
+       "explanation": "At con horas y on con días.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Write a short paragraph (3 sentences) about your daily routine using adverbs of frequency.",
+       "options": null,
+       "answer": null,
+       "explanation": "Ejemplo: I always wake up at 7 o'clock. I usually study in the library in the afternoon. I never go to bed before midnight. Revisa que cada adverbio vaya antes del verbo principal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Inglés II",
+   "cards": [
+    {
+     "front": "¿Cómo se forma el presente perfecto?",
+     "back": "Con have o has más el participio pasado: I have finished, she has seen."
+    },
+    {
+     "front": "¿Qué diferencia al presente perfecto del pasado simple?",
+     "back": "El presente perfecto habla de experiencias o acciones con conexión al presente, sin momento exacto (I have been to Lima). El pasado simple habla de un momento terminado y definido (I went to Lima in 2020)."
+    },
+    {
+     "front": "¿Cuándo se usan \"for\" y \"since\" con el presente perfecto?",
+     "back": "For indica la duración (for three years) y since el punto de inicio (since 2022)."
+    },
+    {
+     "front": "¿Cómo se forma el comparativo de un adjetivo corto y uno largo?",
+     "back": "Corto: se agrega -er y than (taller than). Largo: more ... than (more expensive than)."
+    },
+    {
+     "front": "¿Cómo se forma el superlativo?",
+     "back": "Corto: the + -est (the tallest). Largo: the most + adjetivo (the most important)."
+    },
+    {
+     "front": "¿Cuáles son el comparativo y el superlativo de \"good\" y \"bad\"?",
+     "back": "Good, better, the best. Bad, worse, the worst."
+    },
+    {
+     "front": "¿Qué expresa \"going to\"?",
+     "back": "Planes o intenciones ya decididos (I'm going to study medicine) y predicciones con evidencia (look at those clouds, it's going to rain)."
+    },
+    {
+     "front": "¿Qué expresa \"will\"?",
+     "back": "Decisiones tomadas en el momento, promesas y predicciones sin evidencia: I'll help you. I think it will be difficult."
+    },
+    {
+     "front": "¿Qué expresan \"must\" y \"have to\"?",
+     "back": "Obligación. Must suele expresar una obligación que siente quien habla; have to, una impuesta desde afuera."
+    },
+    {
+     "front": "¿Qué diferencia hay entre \"mustn't\" y \"don't have to\"?",
+     "back": "Mustn't es prohibición (you mustn't smoke here). Don't have to es ausencia de obligación (you don't have to come)."
+    },
+    {
+     "front": "¿Qué expresa \"should\"?",
+     "back": "Un consejo o recomendación: you should drink more water."
+    },
+    {
+     "front": "¿Cómo se forma el primer condicional?",
+     "back": "If + presente simple, will + verbo: If it rains, I will stay home. Habla de situaciones posibles en el futuro."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Inglés II",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "I ___ in Concepción since 2021.",
+       "options": [
+        {
+         "key": "a",
+         "text": "live"
+        },
+        {
+         "key": "b",
+         "text": "lived"
+        },
+        {
+         "key": "c",
+         "text": "have lived"
+        },
+        {
+         "key": "d",
+         "text": "am living"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Since con una acción que empezó en el pasado y sigue: presente perfecto.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "This book is ___ than the other one.",
+       "options": [
+        {
+         "key": "a",
+         "text": "more interesting"
+        },
+        {
+         "key": "b",
+         "text": "interestinger"
+        },
+        {
+         "key": "c",
+         "text": "most interesting"
+        },
+        {
+         "key": "d",
+         "text": "the more interesting"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Interesting es largo: more ... than.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "She is the ___ student in the class.",
+       "options": [
+        {
+         "key": "a",
+         "text": "better"
+        },
+        {
+         "key": "b",
+         "text": "best"
+        },
+        {
+         "key": "c",
+         "text": "good"
+        },
+        {
+         "key": "d",
+         "text": "most good"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Superlativo irregular de good: the best.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "You ___ park here. It's forbidden.",
+       "options": [
+        {
+         "key": "a",
+         "text": "don't have to"
+        },
+        {
+         "key": "b",
+         "text": "mustn't"
+        },
+        {
+         "key": "c",
+         "text": "should"
+        },
+        {
+         "key": "d",
+         "text": "will"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Prohibición: mustn't.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "don't have to significa que no es obligatorio."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "If you study, you ___ the exam.",
+       "options": [
+        {
+         "key": "a",
+         "text": "pass"
+        },
+        {
+         "key": "b",
+         "text": "passed"
+        },
+        {
+         "key": "c",
+         "text": "will pass"
+        },
+        {
+         "key": "d",
+         "text": "would pass"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Primer condicional: if + presente, will + verbo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Write two sentences: one with \"going to\" about your plans and one with \"will\" making a promise.",
+       "options": null,
+       "answer": null,
+       "explanation": "Ejemplo: I'm going to study for the anatomy exam this weekend. I will call you as soon as I finish."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Inglés III",
+   "cards": [
+    {
+     "front": "¿Cómo se forma el segundo condicional y qué expresa?",
+     "back": "If + pasado simple, would + verbo: If I had time, I would travel. Expresa situaciones hipotéticas o improbables en el presente o futuro."
+    },
+    {
+     "front": "¿Qué expresa el tercer condicional?",
+     "back": "Situaciones hipotéticas en el pasado que no ocurrieron: If I had studied, I would have passed. Se forma con if + pasado perfecto, would have + participio."
+    },
+    {
+     "front": "¿Cómo se forma la voz pasiva?",
+     "back": "Con el verbo to be en el tiempo que corresponda más el participio: The patient was examined by the doctor."
+    },
+    {
+     "front": "¿Cuándo se usa la voz pasiva?",
+     "back": "Cuando importa más la acción o quien la recibe que quien la hace, o cuando no se sabe quién la hizo. Es común en textos científicos: The samples were analyzed."
+    },
+    {
+     "front": "¿Cómo se forma el pasado perfecto?",
+     "back": "Had + participio: When I arrived, the class had started. Indica una acción anterior a otra acción pasada."
+    },
+    {
+     "front": "¿Qué diferencia hay entre \"who\", \"which\" y \"that\" en oraciones de relativo?",
+     "back": "Who se usa para personas, which para cosas y that para ambas en oraciones especificativas."
+    },
+    {
+     "front": "¿Cómo se pasa una oración al estilo indirecto?",
+     "back": "Se retrocede un tiempo verbal y se ajustan pronombres: \"I am tired\" → She said (that) she was tired."
+    },
+    {
+     "front": "¿Qué diferencia hay entre \"used to\" y \"be used to\"?",
+     "back": "Used to + verbo habla de hábitos pasados que ya no ocurren (I used to smoke). Be used to + -ing significa estar acostumbrado (I'm used to working at night)."
+    },
+    {
+     "front": "¿Qué conectores expresan contraste?",
+     "back": "However, although, even though, despite (+ sustantivo o -ing), whereas, on the other hand."
+    },
+    {
+     "front": "¿Qué conectores expresan causa y consecuencia?",
+     "back": "Because, since, due to (causa); therefore, so, as a result, consequently (consecuencia)."
+    },
+    {
+     "front": "¿Qué es un \"phrasal verb\"? Da dos ejemplos.",
+     "back": "Un verbo con una partícula que cambia su significado: look up (buscar), give up (rendirse), carry out (llevar a cabo)."
+    },
+    {
+     "front": "¿Qué son los \"false friends\"? Da dos ejemplos.",
+     "back": "Palabras parecidas al español con distinto significado: actually (en realidad, no actualmente), embarrassed (avergonzado, no embarazada)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Inglés III",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "If I ___ more money, I would buy a car.",
+       "options": [
+        {
+         "key": "a",
+         "text": "have"
+        },
+        {
+         "key": "b",
+         "text": "had"
+        },
+        {
+         "key": "c",
+         "text": "will have"
+        },
+        {
+         "key": "d",
+         "text": "would have"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Segundo condicional: if + pasado simple.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "If she had studied, she ___ the exam.",
+       "options": [
+        {
+         "key": "a",
+         "text": "would pass"
+        },
+        {
+         "key": "b",
+         "text": "will pass"
+        },
+        {
+         "key": "c",
+         "text": "would have passed"
+        },
+        {
+         "key": "d",
+         "text": "passed"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Tercer condicional: would have + participio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "The blood samples ___ in the laboratory yesterday.",
+       "options": [
+        {
+         "key": "a",
+         "text": "analyzed"
+        },
+        {
+         "key": "b",
+         "text": "were analyzed"
+        },
+        {
+         "key": "c",
+         "text": "are analyzing"
+        },
+        {
+         "key": "d",
+         "text": "have analyze"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Voz pasiva en pasado: were + participio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "___ it was raining, we went out.",
+       "options": [
+        {
+         "key": "a",
+         "text": "Because"
+        },
+        {
+         "key": "b",
+         "text": "Although"
+        },
+        {
+         "key": "c",
+         "text": "Therefore"
+        },
+        {
+         "key": "d",
+         "text": "Despite"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Although introduce un contraste con una oración completa.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "despite va con sustantivo o -ing, no con una oración."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "\"Actually\" means:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Actualmente"
+        },
+        {
+         "key": "b",
+         "text": "En realidad"
+        },
+        {
+         "key": "c",
+         "text": "Activamente"
+        },
+        {
+         "key": "d",
+         "text": "Ahora mismo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es un falso amigo: significa \"en realidad\".",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Rewrite in reported speech: The doctor said, \"You need to rest for a week.\"",
+       "options": null,
+       "answer": null,
+       "explanation": "The doctor said (that) I needed to rest for a week. El presente \"need\" pasa a pasado y \"you\" pasa a \"I\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Inglés IV",
+   "cards": [
+    {
+     "front": "¿Qué estructura tiene un abstract científico?",
+     "back": "Background (contexto), objective, methods, results y conclusions. Suele tener entre 150 y 300 palabras."
+    },
+    {
+     "front": "¿Qué tiempos verbales se usan en las secciones de un paper?",
+     "back": "Methods y results, en pasado (we measured, patients showed). Introducción y discusión, en presente para hechos establecidos (hypertension is a major risk factor)."
+    },
+    {
+     "front": "¿Qué expresiones sirven para mostrar cautela en un texto académico (hedging)?",
+     "back": "May, might, could, suggest, appear to, it is likely that. Ejemplo: these results suggest that..."
+    },
+    {
+     "front": "¿Qué significan \"randomized\", \"double-blind\" y \"placebo-controlled\"?",
+     "back": "Aleatorizado, doble ciego (ni el paciente ni el investigador saben qué recibe) y controlado con placebo."
+    },
+    {
+     "front": "¿Qué significa \"outcome\" en un estudio?",
+     "back": "El resultado que se mide, como la mortalidad o la presión arterial."
+    },
+    {
+     "front": "¿Qué diferencia hay entre \"affect\" y \"effect\"?",
+     "back": "Affect suele ser verbo (smoking affects the lungs). Effect suele ser sustantivo (the effect of smoking)."
+    },
+    {
+     "front": "¿Qué significa \"bias\"?",
+     "back": "Sesgo: un error sistemático en un estudio."
+    },
+    {
+     "front": "¿Cómo se pregunta por un síntoma en inglés clínico?",
+     "back": "When did it start? Where does it hurt? How would you describe the pain? Does anything make it better or worse?"
+    },
+    {
+     "front": "¿Qué significan \"shortness of breath\", \"chest pain\" y \"dizziness\"?",
+     "back": "Disnea, dolor torácico y mareo."
+    },
+    {
+     "front": "¿Qué significa \"to be on\" un medicamento?",
+     "back": "Estar tomándolo: She is on metformin."
+    },
+    {
+     "front": "¿Cuáles son conectores formales útiles para escribir?",
+     "back": "Furthermore, moreover (además); nevertheless (sin embargo); thus, hence (por lo tanto); in contrast (en cambio)."
+    },
+    {
+     "front": "¿Qué diferencia hay entre \"evidence\" y \"evidences\"?",
+     "back": "Evidence es incontable en inglés: se dice \"the evidence shows\" o \"pieces of evidence\", nunca \"evidences\"."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Inglés IV",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "In the methods section of a paper you usually write:",
+       "options": [
+        {
+         "key": "a",
+         "text": "We will measure"
+        },
+        {
+         "key": "b",
+         "text": "We measured"
+        },
+        {
+         "key": "c",
+         "text": "We measure"
+        },
+        {
+         "key": "d",
+         "text": "We are measuring"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los métodos describen lo que ya se hizo: pasado.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Which expression shows caution (hedging)?",
+       "options": [
+        {
+         "key": "a",
+         "text": "This proves that"
+        },
+        {
+         "key": "b",
+         "text": "These results suggest that"
+        },
+        {
+         "key": "c",
+         "text": "It is certain that"
+        },
+        {
+         "key": "d",
+         "text": "Always"
+        }
+       ],
+       "answer": "b",
+       "explanation": "\"Suggest\" expresa cautela; \"proves\" afirma demasiado.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "\"Shortness of breath\" means:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dolor torácico"
+        },
+        {
+         "key": "b",
+         "text": "Tos"
+        },
+        {
+         "key": "c",
+         "text": "Disnea"
+        },
+        {
+         "key": "d",
+         "text": "Mareo"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Shortness of breath es disnea.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Choose the correct sentence:",
+       "options": [
+        {
+         "key": "a",
+         "text": "The evidences show a benefit"
+        },
+        {
+         "key": "b",
+         "text": "The evidence shows a benefit"
+        },
+        {
+         "key": "c",
+         "text": "The evidence show a benefit"
+        },
+        {
+         "key": "d",
+         "text": "An evidence shows a benefit"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Evidence es incontable y va con verbo en singular.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "\"Smoking ___ the lungs.\"",
+       "options": [
+        {
+         "key": "a",
+         "text": "effects"
+        },
+        {
+         "key": "b",
+         "text": "affects"
+        },
+        {
+         "key": "c",
+         "text": "effect"
+        },
+        {
+         "key": "d",
+         "text": "affect to"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Affect es el verbo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Write three questions you would ask a patient in English about chest pain.",
+       "options": null,
+       "answer": null,
+       "explanation": "Ejemplo: When did the pain start? Does the pain spread to your arm or jaw? Does it get worse when you walk or climb stairs?"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "subjectName": "Instituciones Políticas y Derecho Constitucional Orgánico",
    "cards": [
     {
@@ -6450,6 +15941,2272 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "El poder constituyente originario dicta una Constitución nueva, ya sea al nacer un Estado o tras una ruptura, y no está sujeto a normas jurídicas previas. El derivado reforma la Constitución vigente: actúa por el procedimiento y con los quórums que ella fija, por lo que es un poder limitado."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Integrador I",
+   "cards": [
+    {
+     "front": "Mujer de 25 años, pálida y cansada, con reglas abundantes. Hemoglobina 9 g/dl y VCM 72 fl. ¿Qué sospechas?",
+     "back": "Anemia ferropénica: microcítica, por pérdida crónica de sangre menstrual. Se confirma con ferritina baja."
+    },
+    {
+     "front": "¿Por qué la anemia ferropénica es microcítica?",
+     "back": "Porque sin hierro no se forma suficiente hemoglobina y la célula sigue dividiéndose, lo que da glóbulos rojos más pequeños e hipocrómicos."
+    },
+    {
+     "front": "Hombre de 60 años, vegetariano estricto, con anemia macrocítica y parestesias en los pies. ¿Qué déficit sospechas?",
+     "back": "Déficit de vitamina B12, que causa anemia megaloblástica y daño de los cordones posteriores de la médula."
+    },
+    {
+     "front": "¿Por qué un paciente con EPOC grave puede retener CO₂?",
+     "back": "Porque la obstrucción y la destrucción alveolar reducen la ventilación efectiva, y el CO₂ que no se elimina se acumula (acidosis respiratoria)."
+    },
+    {
+     "front": "Paciente con vómitos repetidos por varios días. ¿Qué trastorno ácido-base esperas?",
+     "back": "Alcalosis metabólica hipoclorémica, por pérdida de ácido clorhídrico gástrico, a menudo con hipokalemia."
+    },
+    {
+     "front": "Paciente con diarrea acuosa profusa. ¿Qué trastorno ácido-base esperas?",
+     "back": "Acidosis metabólica con anión gap normal, por pérdida de bicarbonato intestinal."
+    },
+    {
+     "front": "¿Cómo se calcula el anión gap y para qué sirve?",
+     "back": "Sodio − (cloro + bicarbonato), normal cerca de 8 a 12 mEq/l. Si está elevado en una acidosis metabólica, sugiere un ácido agregado: cetoacidosis, acidosis láctica, insuficiencia renal o tóxicos."
+    },
+    {
+     "front": "Paciente diabético con glicemia 450 mg/dl, cetonemia y pH 7,1. ¿Qué tiene?",
+     "back": "Cetoacidosis diabética: hiperglicemia, cetosis y acidosis metabólica con anión gap elevado, por déficit de insulina."
+    },
+    {
+     "front": "¿Por qué un paciente con cirrosis hace ascitis?",
+     "back": "Por la hipertensión portal, que aumenta la presión hidrostática, y por la hipoalbuminemia, que baja la presión oncótica. A eso se suma la retención renal de sodio."
+    },
+    {
+     "front": "¿Por qué un paciente con síndrome nefrótico tiene edema?",
+     "back": "Porque pierde albúmina por la orina, baja la presión oncótica del plasma y el líquido sale al intersticio."
+    },
+    {
+     "front": "Joven con fiebre, tos con expectoración y crepitaciones en la base derecha. ¿Qué agente es el más frecuente en la neumonía adquirida en la comunidad?",
+     "back": "Streptococcus pneumoniae (neumococo), un diplococo grampositivo."
+    },
+    {
+     "front": "¿Cómo un antibiótico mal usado favorece la resistencia?",
+     "back": "Elimina las bacterias sensibles y deja sobrevivir y multiplicarse a las que tienen mecanismos de resistencia, que además pueden transferirlos a otras bacterias."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Integrador I",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Una mujer con reglas abundantes tiene hemoglobina 9 g/dl y VCM 70 fl. El examen que confirma la causa más probable es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Vitamina B12"
+        },
+        {
+         "key": "b",
+         "text": "Ferritina"
+        },
+        {
+         "key": "c",
+         "text": "Ácido fólico"
+        },
+        {
+         "key": "d",
+         "text": "TSH"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es una anemia microcítica con pérdida crónica de sangre: ferropenia, que se confirma con ferritina baja.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el déficit de B12 o de folato da anemia macrocítica."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un paciente con vómitos de varios días tendrá probablemente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Acidosis metabólica"
+        },
+        {
+         "key": "b",
+         "text": "Alcalosis metabólica"
+        },
+        {
+         "key": "c",
+         "text": "Acidosis respiratoria"
+        },
+        {
+         "key": "d",
+         "text": "pH normal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se pierde ácido clorhídrico gástrico y el bicarbonato queda en exceso.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Na 140, Cl 100 y HCO₃ 10 mEq/l. El anión gap es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10"
+        },
+        {
+         "key": "b",
+         "text": "20"
+        },
+        {
+         "key": "c",
+         "text": "30"
+        },
+        {
+         "key": "d",
+         "text": "40"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Anión gap = Na − (Cl + HCO₃).",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "140 − (100 + 10) = 30."
+        },
+        {
+         "label": "Idea clave",
+         "text": "está elevado, sugiere un ácido agregado."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El edema del síndrome nefrótico se explica principalmente por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Más presión hidrostática"
+        },
+        {
+         "key": "b",
+         "text": "Menos presión oncótica por pérdida de albúmina"
+        },
+        {
+         "key": "c",
+         "text": "Más permeabilidad capilar por inflamación"
+        },
+        {
+         "key": "d",
+         "text": "Obstrucción linfática"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La pérdida de albúmina baja la presión oncótica y el líquido sale al intersticio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El agente más frecuente de la neumonía adquirida en la comunidad es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Staphylococcus aureus"
+        },
+        {
+         "key": "b",
+         "text": "Streptococcus pneumoniae"
+        },
+        {
+         "key": "c",
+         "text": "Pseudomonas aeruginosa"
+        },
+        {
+         "key": "d",
+         "text": "Escherichia coli"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El neumococo es el agente más frecuente.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Un paciente diabético llega con glicemia 450 mg/dl, cetonemia positiva y respiración profunda y rápida. Explica qué ocurre y por qué respira así.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es una cetoacidosis diabética. Sin insulina, la glucosa no entra a las células y la grasa se degrada en cuerpos cetónicos, que son ácidos y producen acidosis metabólica con anión gap elevado. La respiración de Kussmaul es la compensación: elimina CO₂ para subir el pH."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Integrador II",
+   "cards": [
+    {
+     "front": "Hombre de 58 años, fumador, con dolor torácico opresivo de 40 minutos y sudoración. ¿Qué haces primero?",
+     "back": "Un ECG dentro de los primeros 10 minutos, aspirina si no hay contraindicación, monitorización y acceso venoso, mientras se define si hay supradesnivel del ST."
+    },
+    {
+     "front": "Mujer de 30 años con disnea súbita, taquicardia y dolor pleurítico, que usa anticonceptivos y volvió de un viaje largo. ¿Qué sospechas?",
+     "back": "Tromboembolismo pulmonar. Se estima la probabilidad (escala de Wells) y se confirma con angiotomografía."
+    },
+    {
+     "front": "Paciente con fiebre, tos y CURB-65 de 3. ¿Dónde se maneja?",
+     "back": "Hospitalizado, porque un puntaje de 3 o más indica neumonía grave; con 4 o 5 se considera la UCI."
+    },
+    {
+     "front": "Adulto mayor con diarrea, confusión y creatinina elevada que toma un IECA y un diurético. ¿Qué pasó con su riñón?",
+     "back": "Una lesión renal aguda prerrenal por deshidratación, agravada por el IECA y el diurético. Se suspenden transitoriamente y se hidrata."
+    },
+    {
+     "front": "Paciente con cirrosis, fiebre y dolor abdominal difuso con ascitis. ¿Qué sospechas y cómo se confirma?",
+     "back": "Peritonitis bacteriana espontánea. Se confirma con paracentesis: más de 250 neutrófilos/mm³ en el líquido ascítico."
+    },
+    {
+     "front": "Joven con polidipsia, poliuria, baja de peso y glicemia de 380 mg/dl. ¿Qué tipo de diabetes sospechas?",
+     "back": "Diabetes tipo 1, por la edad, el inicio rápido y la baja de peso. Hay que buscar cetoacidosis."
+    },
+    {
+     "front": "Paciente con hemorragia digestiva alta e hipotensión. ¿Qué haces antes de la endoscopía?",
+     "back": "Reanimación: dos vías venosas gruesas, cristaloides, transfusión si es necesario, inhibidor de bomba de protones endovenoso y luego endoscopía dentro de 24 horas."
+    },
+    {
+     "front": "¿Qué combinación de hallazgos sugiere un síndrome nefrítico?",
+     "back": "Hematuria con glóbulos rojos dismórficos o cilindros hemáticos, hipertensión, edema y caída de la función renal."
+    },
+    {
+     "front": "¿Qué combinación sugiere un síndrome nefrótico?",
+     "back": "Proteinuria sobre 3,5 g/día, hipoalbuminemia, edema e hiperlipidemia."
+    },
+    {
+     "front": "Adulto mayor con caída, confusión de días y anticoagulado. ¿Qué descartar?",
+     "back": "Un hematoma subdural, con tomografía de cerebro."
+    },
+    {
+     "front": "Paciente con sepsis de foco urinario y presión que no sube con volumen. ¿Qué vasopresor es de primera línea?",
+     "back": "La noradrenalina."
+    },
+    {
+     "front": "¿Qué medidas preventivas se revisan en todo adulto hospitalizado?",
+     "back": "Profilaxis de trombosis venosa, prevención de úlceras por presión, prevención de caídas y de delirium, y conciliación de fármacos."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Integrador II",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Ante un dolor torácico sugerente de síndrome coronario, el ECG debe tomarse dentro de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 minutos"
+        },
+        {
+         "key": "b",
+         "text": "1 hora"
+        },
+        {
+         "key": "c",
+         "text": "6 horas"
+        },
+        {
+         "key": "d",
+         "text": "24 horas"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Dentro de los primeros 10 minutos de la llegada.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Mujer con disnea súbita, dolor pleurítico, taquicardia y viaje largo reciente. El examen de confirmación es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Radiografía de tórax"
+        },
+        {
+         "key": "b",
+         "text": "Angiotomografía de tórax"
+        },
+        {
+         "key": "c",
+         "text": "Espirometría"
+        },
+        {
+         "key": "d",
+         "text": "Ecografía abdominal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La angiotomografía confirma el tromboembolismo pulmonar.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un paciente cirrótico con ascitis y fiebre tiene 400 neutrófilos/mm³ en el líquido ascítico. Tiene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ascitis no complicada"
+        },
+        {
+         "key": "b",
+         "text": "Peritonitis bacteriana espontánea"
+        },
+        {
+         "key": "c",
+         "text": "Síndrome hepatorrenal"
+        },
+        {
+         "key": "d",
+         "text": "Encefalopatía hepática"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Más de 250 neutrófilos/mm³ confirma la peritonitis bacteriana espontánea.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Proteinuria de 5 g/día, albúmina baja y edema corresponden a un síndrome:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Nefrítico"
+        },
+        {
+         "key": "b",
+         "text": "Nefrótico"
+        },
+        {
+         "key": "c",
+         "text": "Urémico"
+        },
+        {
+         "key": "d",
+         "text": "Hepatorrenal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la definición del síndrome nefrótico.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El vasopresor de primera línea en el shock séptico es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dopamina"
+        },
+        {
+         "key": "b",
+         "text": "Noradrenalina"
+        },
+        {
+         "key": "c",
+         "text": "Adrenalina"
+        },
+        {
+         "key": "d",
+         "text": "Vasopresina"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La noradrenalina.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Un paciente con hemorragia digestiva alta llega hipotenso. Ordena tus primeras acciones.",
+       "options": null,
+       "answer": null,
+       "explanation": "Asegurar la vía aérea si hay compromiso de conciencia o hematemesis masiva, instalar dos vías venosas gruesas, reponer volumen con cristaloides, pedir hemograma, grupo y pruebas de coagulación, transfundir si es necesario, iniciar inhibidor de bomba de protones endovenoso y hacer una endoscopía cuando esté estable, idealmente en las primeras 24 horas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Integrador III",
+   "cards": [
+    {
+     "front": "¿Cómo se ordena una presentación de caso clínico?",
+     "back": "Identificación, motivo de consulta, anamnesis, antecedentes, examen físico, exámenes, hipótesis diagnósticas con su fundamento, plan y evolución."
+    },
+    {
+     "front": "¿Qué es el razonamiento diagnóstico bayesiano?",
+     "back": "Partir de una probabilidad previa de la enfermedad y ajustarla con cada hallazgo o examen según su razón de verosimilitud."
+    },
+    {
+     "front": "¿Qué es el sesgo de anclaje en clínica?",
+     "back": "Quedarse fijo en el primer diagnóstico y no corregirlo aunque aparezcan datos que no calzan."
+    },
+    {
+     "front": "¿Qué es el cierre prematuro?",
+     "back": "Aceptar un diagnóstico antes de confirmarlo, dejando de considerar alternativas. Es una de las causas más frecuentes de error diagnóstico."
+    },
+    {
+     "front": "¿Qué es un diagnóstico diferencial?",
+     "back": "La lista ordenada de diagnósticos posibles que explican el cuadro, priorizando los más probables y los más graves que no se pueden pasar por alto."
+    },
+    {
+     "front": "¿Qué es el SBAR?",
+     "back": "Una forma estructurada de comunicar a un paciente: situación, antecedentes (background), evaluación (assessment) y recomendación."
+    },
+    {
+     "front": "¿Qué es la reanimación cardiopulmonar de alta calidad?",
+     "back": "Compresiones de 5 a 6 cm de profundidad a 100 a 120 por minuto, permitiendo la reexpansión completa del tórax, con mínimas interrupciones."
+    },
+    {
+     "front": "¿Qué ritmos de paro son desfibrilables?",
+     "back": "La fibrilación ventricular y la taquicardia ventricular sin pulso."
+    },
+    {
+     "front": "¿Qué ritmos de paro no son desfibrilables?",
+     "back": "La asistolia y la actividad eléctrica sin pulso. Se tratan con RCP, adrenalina y la búsqueda de causas reversibles."
+    },
+    {
+     "front": "¿Cuáles son las causas reversibles de paro (las 5 H y 5 T)?",
+     "back": "Hipovolemia, hipoxia, hidrogeniones (acidosis), hipo o hiperkalemia, hipotermia; neumotórax a tensión, taponamiento, tóxicos, trombosis pulmonar y trombosis coronaria."
+    },
+    {
+     "front": "¿Cómo se comunica una mala noticia (protocolo SPIKES)?",
+     "back": "Preparar el entorno, explorar qué sabe el paciente, pedir permiso para informar, dar la información en forma clara, acoger las emociones y acordar un plan."
+    },
+    {
+     "front": "¿Qué es la toma de decisiones compartida?",
+     "back": "Un proceso en que médico y paciente revisan las opciones con sus riesgos y beneficios y deciden juntos según la evidencia y los valores del paciente."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Integrador III",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Mantener el diagnóstico inicial de gastritis pese a un ECG con supradesnivel del ST es un sesgo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Disponibilidad"
+        },
+        {
+         "key": "b",
+         "text": "Anclaje"
+        },
+        {
+         "key": "c",
+         "text": "Confirmación del paciente"
+        },
+        {
+         "key": "d",
+         "text": "Publicación"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Quedarse con el primer diagnóstico pese a datos nuevos es anclaje.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Las compresiones torácicas de alta calidad en un adulto se hacen a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "60 a 80 por minuto"
+        },
+        {
+         "key": "b",
+         "text": "100 a 120 por minuto"
+        },
+        {
+         "key": "c",
+         "text": "140 a 160 por minuto"
+        },
+        {
+         "key": "d",
+         "text": "Lo más rápido posible"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Entre 100 y 120 por minuto.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "¿Qué ritmo de paro es desfibrilable?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Asistolia"
+        },
+        {
+         "key": "b",
+         "text": "Actividad eléctrica sin pulso"
+        },
+        {
+         "key": "c",
+         "text": "Fibrilación ventricular"
+        },
+        {
+         "key": "d",
+         "text": "Bradicardia sinusal"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La fibrilación ventricular, junto con la taquicardia ventricular sin pulso.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Cuál NO es una causa reversible de paro (H y T)?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hipovolemia"
+        },
+        {
+         "key": "b",
+         "text": "Neumotórax a tensión"
+        },
+        {
+         "key": "c",
+         "text": "Hiperglicemia leve"
+        },
+        {
+         "key": "d",
+         "text": "Taponamiento cardíaco"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Una hiperglicemia leve no causa un paro.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "En el protocolo SPIKES, antes de dar la mala noticia hay que:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Explorar qué sabe el paciente"
+        },
+        {
+         "key": "b",
+         "text": "Dar todos los datos técnicos"
+        },
+        {
+         "key": "c",
+         "text": "Hablar solo con la familia"
+        },
+        {
+         "key": "d",
+         "text": "Evitar el contacto visual"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Primero se explora qué sabe y qué quiere saber.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Comunica con SBAR el caso de un paciente con sospecha de sepsis a tu residente.",
+       "options": null,
+       "answer": null,
+       "explanation": "Ejemplo: Situación: el paciente de la cama 4 está hipotenso, 85/50, y febril. Antecedentes: 72 años, diabético, ingresó ayer por pielonefritis. Evaluación: creo que es un shock séptico de foco urinario. Recomendación: necesito que lo evalúes ahora; tomé hemocultivos e inicié volumen, y propongo ampliar los antibióticos y pedir lactato."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Internado de Cirugía",
+   "cards": [
+    {
+     "front": "¿Cuánto ayuno se pide antes de una cirugía electiva?",
+     "back": "Habitualmente 6 horas para sólidos y 2 horas para líquidos claros, según las guías de anestesia."
+    },
+    {
+     "front": "¿Qué es la profilaxis antibiótica quirúrgica y cuándo se da?",
+     "back": "Una dosis de antibiótico (por ejemplo, cefazolina) dentro de los 60 minutos antes de la incisión, para reducir la infección de la herida operatoria."
+    },
+    {
+     "front": "¿Cómo se clasifican las heridas quirúrgicas según contaminación?",
+     "back": "Limpia, limpia-contaminada, contaminada y sucia. Mientras más contaminada, más riesgo de infección."
+    },
+    {
+     "front": "¿Cuál es la causa más frecuente de fiebre en las primeras 48 horas después de una cirugía?",
+     "back": "La respuesta inflamatoria al trauma quirúrgico; la atelectasia se menciona clásicamente, pero rara vez es la causa real."
+    },
+    {
+     "front": "¿Qué hace sospechar una filtración de anastomosis intestinal?",
+     "back": "Fiebre, taquicardia, dolor abdominal que aumenta, íleo prolongado o salida de contenido intestinal por el drenaje, generalmente entre el día 3 y 7."
+    },
+    {
+     "front": "¿Qué es una hernia atascada y una estrangulada?",
+     "back": "Atascada: no se puede reducir. Estrangulada: además está comprometida su irrigación. La estrangulada es una urgencia quirúrgica."
+    },
+    {
+     "front": "¿Qué hallazgo radiológico sugiere una perforación de víscera hueca?",
+     "back": "Aire libre subdiafragmático (neumoperitoneo) en la radiografía de tórax de pie."
+    },
+    {
+     "front": "¿Qué muestra la radiografía en una obstrucción intestinal?",
+     "back": "Asas dilatadas con niveles hidroaéreos."
+    },
+    {
+     "front": "¿Qué es la escala de Alvarado?",
+     "back": "Un puntaje que estima la probabilidad de apendicitis con síntomas, signos y laboratorio (leucocitosis y desviación a izquierda)."
+    },
+    {
+     "front": "¿Qué se evalúa en el manejo inicial de un politraumatizado?",
+     "back": "La secuencia ABCDE del ATLS, con control de la columna cervical, control de hemorragias, FAST y radiografías de tórax y pelvis en la reanimación."
+    },
+    {
+     "front": "¿Qué es el FAST?",
+     "back": "Una ecografía rápida en trauma que busca líquido libre en el pericardio, el espacio hepatorrenal, el esplenorrenal y la pelvis."
+    },
+    {
+     "front": "¿Cómo se calcula la reposición de volumen en un gran quemado (fórmula de Parkland)?",
+     "back": "4 ml × peso en kg × porcentaje de superficie quemada, con Ringer lactato en 24 horas: la mitad en las primeras 8 horas."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Internado de Cirugía",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La profilaxis antibiótica quirúrgica se administra:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una semana antes"
+        },
+        {
+         "key": "b",
+         "text": "Dentro de los 60 minutos antes de la incisión"
+        },
+        {
+         "key": "c",
+         "text": "Al terminar la cirugía"
+        },
+        {
+         "key": "d",
+         "text": "Solo si hay fiebre"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Dentro de los 60 minutos antes de la incisión.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Aire libre subdiafragmático en una radiografía de tórax de pie indica:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Obstrucción intestinal"
+        },
+        {
+         "key": "b",
+         "text": "Perforación de víscera hueca"
+        },
+        {
+         "key": "c",
+         "text": "Neumonía"
+        },
+        {
+         "key": "d",
+         "text": "Normalidad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El neumoperitoneo sugiere una perforación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una hernia inguinal irreductible, dolorosa y con piel roja es probablemente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Reductible"
+        },
+        {
+         "key": "b",
+         "text": "Estrangulada"
+        },
+        {
+         "key": "c",
+         "text": "Una hidrocele"
+        },
+        {
+         "key": "d",
+         "text": "Una adenopatía"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Irreductible con signos de isquemia: estrangulada, urgencia quirúrgica.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un paciente de 70 kg tiene 20 % de superficie corporal quemada. Según Parkland, en 24 horas necesita:",
+       "options": [
+        {
+         "key": "a",
+         "text": "2.800 ml"
+        },
+        {
+         "key": "b",
+         "text": "5.600 ml"
+        },
+        {
+         "key": "c",
+         "text": "8.400 ml"
+        },
+        {
+         "key": "d",
+         "text": "14.000 ml"
+        }
+       ],
+       "answer": "b",
+       "explanation": "4 ml × peso × porcentaje quemado.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "4 × 70 × 20 = 5.600 ml."
+        },
+        {
+         "label": "Idea clave",
+         "text": "la mitad, 2.800 ml, en las primeras 8 horas."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El FAST busca:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Fracturas"
+        },
+        {
+         "key": "b",
+         "text": "Líquido libre en cavidades"
+        },
+        {
+         "key": "c",
+         "text": "Lesiones de columna"
+        },
+        {
+         "key": "d",
+         "text": "Neumonía"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Busca líquido libre en el pericardio y el abdomen.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Un paciente operado de colon hace fiebre, taquicardia y aumento del dolor abdominal al quinto día. ¿Qué sospechas y cómo lo estudias?",
+       "options": null,
+       "answer": null,
+       "explanation": "Una filtración de la anastomosis. Se pide hemograma, PCR y lactato, y una tomografía de abdomen con contraste. Si se confirma una peritonitis, el paciente necesita reoperación; colecciones localizadas pueden drenarse en forma percutánea."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Internado de Medicina Interna",
+   "cards": [
+    {
+     "front": "¿Qué es la conciliación de medicamentos?",
+     "back": "Comparar los fármacos que el paciente tomaba con los que se le indican al ingresar, trasladar o dar de alta, para evitar omisiones, duplicaciones o interacciones."
+    },
+    {
+     "front": "¿Cómo se corrige una hipoglicemia en un paciente consciente y en uno inconsciente?",
+     "back": "Consciente: 15 a 20 g de glucosa oral y control a los 15 minutos. Inconsciente: glucosa hipertónica endovenosa o glucagón."
+    },
+    {
+     "front": "¿A qué velocidad se puede corregir una hiponatremia crónica?",
+     "back": "No más de 8 a 10 mEq/l en 24 horas, para evitar la desmielinización osmótica."
+    },
+    {
+     "front": "¿Qué es la escala de Wells para trombosis venosa profunda?",
+     "back": "Un puntaje de probabilidad clínica que, junto al dímero D, decide si se necesita ecografía Doppler."
+    },
+    {
+     "front": "¿Cuándo sirve el dímero D?",
+     "back": "Para descartar una trombosis o un tromboembolismo cuando la probabilidad clínica es baja: si es negativo, prácticamente lo excluye. Si es positivo no confirma nada."
+    },
+    {
+     "front": "¿Qué anticoagulantes orales se usan y cuál requiere controlar el INR?",
+     "back": "El tratamiento antivitamina K (acenocumarol, warfarina) requiere INR. Los anticoagulantes directos (rivaroxabán, apixabán, dabigatrán) no."
+    },
+    {
+     "front": "¿Cuál es el INR objetivo habitual en la fibrilación auricular con acenocumarol?",
+     "back": "Entre 2 y 3."
+    },
+    {
+     "front": "¿Qué hacer ante una crisis hipertensiva sin daño de órgano (urgencia hipertensiva)?",
+     "back": "Bajar la presión en forma gradual, en horas o días, con fármacos orales. No se busca normalizarla de inmediato."
+    },
+    {
+     "front": "¿Qué es una emergencia hipertensiva?",
+     "back": "Una presión muy elevada con daño agudo de órganos (encefalopatía, edema pulmonar, disección aórtica, infarto). Requiere tratamiento endovenoso y monitorización."
+    },
+    {
+     "front": "¿Qué signos sugieren insuficiencia cardíaca descompensada?",
+     "back": "Disnea progresiva, ortopnea, edema, aumento de peso, crepitaciones, ingurgitación yugular y tercer ruido."
+    },
+    {
+     "front": "¿Cómo se maneja inicialmente un edema pulmonar agudo cardiogénico con presión alta?",
+     "back": "Sentar al paciente, oxígeno o ventilación no invasiva, diuréticos de asa endovenosos y nitroglicerina."
+    },
+    {
+     "front": "¿Qué es la epicrisis?",
+     "back": "El informe de alta que resume el motivo de ingreso, los diagnósticos, la evolución, los tratamientos, las indicaciones y los controles. Es un documento clínico y legal."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Internado de Medicina Interna",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un paciente con hiponatremia crónica de 112 mEq/l no debe corregirse más de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "2 mEq/l en 24 horas"
+        },
+        {
+         "key": "b",
+         "text": "8 a 10 mEq/l en 24 horas"
+        },
+        {
+         "key": "c",
+         "text": "20 mEq/l en 24 horas"
+        },
+        {
+         "key": "d",
+         "text": "Hasta normalizar en 6 horas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Corregir más rápido arriesga una desmielinización osmótica.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un dímero D negativo con baja probabilidad clínica de trombosis:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Confirma la trombosis"
+        },
+        {
+         "key": "b",
+         "text": "Prácticamente la descarta"
+        },
+        {
+         "key": "c",
+         "text": "Obliga a anticoagular"
+        },
+        {
+         "key": "d",
+         "text": "No sirve"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Con probabilidad baja, un dímero D negativo excluye la trombosis.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "¿Qué anticoagulante requiere controlar el INR?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Apixabán"
+        },
+        {
+         "key": "b",
+         "text": "Rivaroxabán"
+        },
+        {
+         "key": "c",
+         "text": "Acenocumarol"
+        },
+        {
+         "key": "d",
+         "text": "Dabigatrán"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El acenocumarol es un antivitamina K.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un paciente con presión 220/120 y edema pulmonar agudo tiene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Urgencia hipertensiva"
+        },
+        {
+         "key": "b",
+         "text": "Emergencia hipertensiva"
+        },
+        {
+         "key": "c",
+         "text": "Hipertensión de bata blanca"
+        },
+        {
+         "key": "d",
+         "text": "Hipertensión controlada"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Hay daño agudo de órgano: es una emergencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un diabético inconsciente con glicemia de 35 mg/dl debe recibir:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Jugo azucarado por boca"
+        },
+        {
+         "key": "b",
+         "text": "Glucosa endovenosa o glucagón"
+        },
+        {
+         "key": "c",
+         "text": "Insulina"
+        },
+        {
+         "key": "d",
+         "text": "Observación"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Un paciente inconsciente no puede recibir nada por boca.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Qué es la conciliación de medicamentos y en qué momentos se hace?",
+       "options": null,
+       "answer": null,
+       "explanation": "Es comparar la lista de fármacos que el paciente tomaba con la que se le indica, para evitar omisiones, duplicaciones, dosis erróneas e interacciones. Se hace al ingreso, en cada traslado y al alta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Internado de Medicina Rural y Comunitaria",
+   "cards": [
+    {
+     "front": "¿Qué es el Programa de Salud Cardiovascular (PSCV)?",
+     "back": "El programa de atención primaria que controla a personas con hipertensión, diabetes, dislipidemia y tabaquismo, y estima su riesgo cardiovascular para definir metas."
+    },
+    {
+     "front": "¿Qué es el Examen de Medicina Preventiva del Adulto (EMPA)?",
+     "back": "Un examen de pesquisa gratuito en atención primaria que busca hipertensión, diabetes, obesidad, consumo de riesgo de alcohol y tabaco, entre otros factores, según la edad."
+    },
+    {
+     "front": "¿Qué es una posta de salud rural?",
+     "back": "Un establecimiento de atención primaria en zonas rurales, a cargo de un técnico paramédico, con rondas periódicas del equipo de salud."
+    },
+    {
+     "front": "¿Qué es una ronda médica rural?",
+     "back": "La visita periódica del equipo de salud (médico, enfermera, matrona y otros) a postas y estaciones médico-rurales."
+    },
+    {
+     "front": "¿Qué es la visita domiciliaria integral?",
+     "back": "Una atención en el hogar del paciente y su familia, con objetivos definidos, para pacientes postrados o familias en riesgo."
+    },
+    {
+     "front": "¿Qué es el Programa de Atención Domiciliaria a Personas con Dependencia Severa?",
+     "back": "Un programa de atención primaria que lleva atención al domicilio de personas postradas y apoya a su cuidador."
+    },
+    {
+     "front": "¿Qué es la telemedicina y qué aporta en zonas rurales?",
+     "back": "La atención o interconsulta a distancia con tecnologías de información. Acerca especialistas a lugares alejados y reduce traslados."
+    },
+    {
+     "front": "¿Qué se busca en un diagnóstico participativo de salud?",
+     "back": "Identificar, junto con la comunidad, sus problemas de salud y prioridades, para planificar acciones en conjunto."
+    },
+    {
+     "front": "¿Qué es la referencia y contrarreferencia?",
+     "back": "El sistema de derivación de pacientes entre niveles de atención: la referencia envía al nivel más complejo y la contrarreferencia devuelve al paciente con indicaciones."
+    },
+    {
+     "front": "¿Qué medidas se toman ante un brote de diarrea en una comunidad rural?",
+     "back": "Notificar, investigar la fuente (agua, alimentos), tomar muestras, educar en higiene y manejo del agua, y tratar con rehidratación oral."
+    },
+    {
+     "front": "¿Qué es el plan de salud comunal?",
+     "back": "El plan anual con el que cada comuna organiza sus acciones de atención primaria según las orientaciones del MINSAL y el diagnóstico local."
+    },
+    {
+     "front": "¿Qué hace el médico EDF (Etapa de Destinación y Formación)?",
+     "back": "Trabaja en atención primaria, a menudo rural, por varios años, con derecho preferente a una beca de especialidad al terminar."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Internado de Medicina Rural y Comunitaria",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Qué programa controla a los pacientes hipertensos y diabéticos en atención primaria?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Programa Nacional de Inmunizaciones"
+        },
+        {
+         "key": "b",
+         "text": "Programa de Salud Cardiovascular"
+        },
+        {
+         "key": "c",
+         "text": "Chile Crece Contigo"
+        },
+        {
+         "key": "d",
+         "text": "Programa de la Mujer"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El Programa de Salud Cardiovascular.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una posta de salud rural está habitualmente a cargo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un médico especialista"
+        },
+        {
+         "key": "b",
+         "text": "Un técnico paramédico"
+        },
+        {
+         "key": "c",
+         "text": "Un químico farmacéutico"
+        },
+        {
+         "key": "d",
+         "text": "Un administrativo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Un técnico paramédico, con rondas del equipo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Devolver a un paciente de la especialidad al CESFAM con indicaciones se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Referencia"
+        },
+        {
+         "key": "b",
+         "text": "Contrarreferencia"
+        },
+        {
+         "key": "c",
+         "text": "Interconsulta"
+        },
+        {
+         "key": "d",
+         "text": "Epicrisis"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La contrarreferencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Ante un brote de diarrea en una localidad rural, ¿qué es lo primero?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dar antibióticos a toda la comunidad"
+        },
+        {
+         "key": "b",
+         "text": "Notificar e investigar la fuente"
+        },
+        {
+         "key": "c",
+         "text": "Esperar a ver si se resuelve"
+        },
+        {
+         "key": "d",
+         "text": "Cerrar la escuela sin investigar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Notificar a la autoridad sanitaria e investigar la fuente.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La visita domiciliaria integral se prioriza en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Pacientes sanos jóvenes"
+        },
+        {
+         "key": "b",
+         "text": "Pacientes postrados o familias en riesgo"
+        },
+        {
+         "key": "c",
+         "text": "Controles de rutina"
+        },
+        {
+         "key": "d",
+         "text": "Pacientes hospitalizados"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Pacientes postrados o familias en riesgo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es un diagnóstico participativo y por qué es útil en una comunidad rural.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es identificar los problemas y prioridades de salud junto con la comunidad. Es útil porque la comunidad conoce sus problemas mejor que el equipo, mejora la adherencia a las intervenciones y aprovecha recursos locales como dirigentes y organizaciones."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Internado de Obstetricia y Ginecología",
+   "cards": [
+    {
+     "front": "¿Qué evalúa el monitoreo fetal (registro basal no estresante)?",
+     "back": "La frecuencia cardíaca fetal basal, su variabilidad, las aceleraciones y las desaceleraciones, para estimar el bienestar fetal."
+    },
+    {
+     "front": "¿Cuál es la frecuencia cardíaca fetal normal?",
+     "back": "Entre 110 y 160 latidos por minuto."
+    },
+    {
+     "front": "¿Qué significan las desaceleraciones tardías?",
+     "back": "Caídas de la frecuencia fetal que empiezan después del peak de la contracción. Sugieren insuficiencia placentaria e hipoxia fetal."
+    },
+    {
+     "front": "¿Cuáles son las fases del trabajo de parto?",
+     "back": "Dilatación (latente y activa), expulsivo y alumbramiento."
+    },
+    {
+     "front": "¿Qué es el manejo activo del alumbramiento?",
+     "back": "Administrar oxitocina después del nacimiento, tracción controlada del cordón y masaje uterino. Reduce la hemorragia posparto."
+    },
+    {
+     "front": "¿Cuál es la secuencia de manejo de la inercia uterina?",
+     "back": "Masaje uterino bimanual, uterotónicos (oxitocina, luego metilergonovina, misoprostol o carbetocina según disponibilidad), ácido tranexámico, y si falla, balón o cirugía."
+    },
+    {
+     "front": "¿Para qué se usan corticoides antenatales?",
+     "back": "Para acelerar la madurez pulmonar fetal ante un parto prematuro probable entre las 24 y 34 semanas (betametasona)."
+    },
+    {
+     "front": "¿Qué es la rotura prematura de membranas?",
+     "back": "La rotura de las membranas antes del inicio del trabajo de parto. Se confirma con la especuloscopía; aumenta el riesgo de infección."
+    },
+    {
+     "front": "¿Qué hacer ante una embarazada Rh negativo no sensibilizada?",
+     "back": "Administrar inmunoglobulina anti-D a las 28 semanas y dentro de las 72 horas tras el parto de un recién nacido Rh positivo o tras eventos de sangrado."
+    },
+    {
+     "front": "¿Cómo se trata una crisis hipertensiva en el embarazo?",
+     "back": "Con labetalol endovenoso, nifedipino oral o hidralazina, y sulfato de magnesio si hay preeclampsia grave."
+    },
+    {
+     "front": "¿Qué evaluar ante una metrorragia en la posmenopausia?",
+     "back": "Un cáncer de endometrio hasta demostrar lo contrario: se mide el grosor endometrial con ecografía transvaginal y se biopsia si corresponde."
+    },
+    {
+     "front": "¿Qué método anticonceptivo es el más efectivo?",
+     "back": "Los métodos de larga duración, como el implante subdérmico y los dispositivos intrauterinos, con menos de 1 embarazo por cada 100 mujeres al año."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Internado de Obstetricia y Ginecología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La frecuencia cardíaca fetal normal es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "80 a 100 lpm"
+        },
+        {
+         "key": "b",
+         "text": "110 a 160 lpm"
+        },
+        {
+         "key": "c",
+         "text": "170 a 200 lpm"
+        },
+        {
+         "key": "d",
+         "text": "60 a 80 lpm"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Entre 110 y 160 latidos por minuto.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Las desaceleraciones tardías sugieren:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Compresión del cordón"
+        },
+        {
+         "key": "b",
+         "text": "Compresión de la cabeza fetal"
+        },
+        {
+         "key": "c",
+         "text": "Insuficiencia placentaria"
+        },
+        {
+         "key": "d",
+         "text": "Un feto normal"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Empiezan después del peak de la contracción por mala reserva placentaria.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la compresión del cordón da desaceleraciones variables; la de la cabeza, precoces."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una mujer con 30 semanas y contracciones que modifican el cuello debe recibir para la madurez pulmonar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Oxitocina"
+        },
+        {
+         "key": "b",
+         "text": "Betametasona"
+        },
+        {
+         "key": "c",
+         "text": "Sulfato ferroso"
+        },
+        {
+         "key": "d",
+         "text": "Misoprostol"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los corticoides antenatales aceleran la madurez pulmonar.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Una puérpera Rh negativo con recién nacido Rh positivo debe recibir inmunoglobulina anti-D dentro de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "72 horas"
+        },
+        {
+         "key": "b",
+         "text": "2 semanas"
+        },
+        {
+         "key": "c",
+         "text": "1 mes"
+        },
+        {
+         "key": "d",
+         "text": "No la necesita"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Dentro de las 72 horas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Metrorragia en una mujer de 60 años obliga a descartar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Embarazo"
+        },
+        {
+         "key": "b",
+         "text": "Cáncer de endometrio"
+        },
+        {
+         "key": "c",
+         "text": "Mioma submucoso solamente"
+        },
+        {
+         "key": "d",
+         "text": "Menopausia normal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es un cáncer de endometrio hasta demostrar lo contrario.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Describe el manejo inicial de una hemorragia posparto por inercia uterina.",
+       "options": null,
+       "answer": null,
+       "explanation": "Pedir ayuda, masaje uterino bimanual, dos vías venosas gruesas con cristaloides, oxitocina en infusión y luego otros uterotónicos, ácido tranexámico, vaciar la vejiga, revisar el canal y la placenta, y si no cede, balón intrauterino o cirugía."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Internado de Pediatría",
+   "cards": [
+    {
+     "front": "¿Cómo se calcula el requerimiento hídrico de mantención en un niño (regla de Holliday-Segar)?",
+     "back": "100 ml/kg/día para los primeros 10 kg, 50 ml/kg/día para los siguientes 10 kg y 20 ml/kg/día por cada kg sobre 20."
+    },
+    {
+     "front": "¿Cuál es la dosis de paracetamol en niños?",
+     "back": "Cerca de 10 a 15 mg/kg por dosis cada 6 horas, sin superar la dosis máxima diaria."
+    },
+    {
+     "front": "¿Cuál es la dosis habitual de amoxicilina en una otitis media aguda?",
+     "back": "Dosis altas, de 80 a 90 mg/kg/día divididas en dos o tres tomas."
+    },
+    {
+     "front": "¿Qué signos indican dificultad respiratoria en un lactante?",
+     "back": "Taquipnea, retracción costal, aleteo nasal, quejido, cabeceo y, en casos graves, cianosis o apneas."
+    },
+    {
+     "front": "¿Qué evalúa la escala de Tal en el síndrome bronquial obstructivo?",
+     "back": "La frecuencia respiratoria, las sibilancias, la cianosis y el uso de musculatura accesoria. Orienta la gravedad y el manejo."
+    },
+    {
+     "front": "¿Cuál es el tratamiento de una crisis de asma en un niño?",
+     "back": "Salbutamol inhalado con aerocámara en dosis repetidas, corticoide sistémico si la crisis es moderada o grave y oxígeno si la saturación está baja."
+    },
+    {
+     "front": "¿Qué es la fiebre sin foco en un lactante menor de 3 meses y por qué preocupa?",
+     "back": "Fiebre sin causa evidente al examen. Preocupa porque el riesgo de infección bacteriana grave (urinaria, bacteriemia, meningitis) es mayor y los signos son sutiles."
+    },
+    {
+     "front": "¿Qué datos de la orina orientan a una infección urinaria en un niño?",
+     "back": "Leucocituria, nitritos positivos y bacterias en el sedimento. Se confirma con urocultivo de una muestra bien tomada."
+    },
+    {
+     "front": "¿Qué hacer ante un niño con diarrea y signos de deshidratación grave?",
+     "back": "Rehidratación endovenosa rápida con suero fisiológico o Ringer lactato en bolos, y luego completar el déficit."
+    },
+    {
+     "front": "¿Qué signos sugieren maltrato infantil?",
+     "back": "Lesiones que no calzan con el relato o la edad, fracturas múltiples en distinta evolución, quemaduras con patrón, demora en consultar y relatos cambiantes."
+    },
+    {
+     "front": "¿Qué hacer ante una sospecha de maltrato o abuso infantil?",
+     "back": "Proteger al niño (hospitalizar si es necesario), registrar con detalle y hacer la denuncia según la ley, además de activar a la red de protección."
+    },
+    {
+     "front": "¿Cuándo se controla al niño sano en los primeros meses?",
+     "back": "Al ingreso (díada), al mes, a los 2, 3 (con radiografía de pelvis), 4, 5, 6 y 8 meses, y luego en forma espaciada, según la norma del MINSAL."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Internado de Pediatría",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Según Holliday-Segar, un niño de 15 kg necesita de mantención al día:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1.000 ml"
+        },
+        {
+         "key": "b",
+         "text": "1.250 ml"
+        },
+        {
+         "key": "c",
+         "text": "1.500 ml"
+        },
+        {
+         "key": "d",
+         "text": "2.000 ml"
+        }
+       ],
+       "answer": "b",
+       "explanation": "100 ml/kg por los primeros 10 kg y 50 ml/kg por los siguientes 5 kg.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "1.000 + 250 = 1.250 ml."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un niño de 20 kg necesita paracetamol a 15 mg/kg por dosis. La dosis es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "150 mg"
+        },
+        {
+         "key": "b",
+         "text": "200 mg"
+        },
+        {
+         "key": "c",
+         "text": "300 mg"
+        },
+        {
+         "key": "d",
+         "text": "500 mg"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Dosis = peso × mg/kg.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "20 × 15 = 300 mg."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La primera medida en una crisis de asma en un niño es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Antibiótico"
+        },
+        {
+         "key": "b",
+         "text": "Salbutamol inhalado con aerocámara"
+        },
+        {
+         "key": "c",
+         "text": "Antitusivo"
+        },
+        {
+         "key": "d",
+         "text": "Radiografía de tórax"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El broncodilatador inhalado es la primera línea.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un lactante de 6 semanas con 38,5 °C sin foco evidente necesita:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Paracetamol y alta"
+        },
+        {
+         "key": "b",
+         "text": "Estudio de infección bacteriana grave"
+        },
+        {
+         "key": "c",
+         "text": "Solo control al día siguiente"
+        },
+        {
+         "key": "d",
+         "text": "Antibiótico oral empírico sin exámenes"
+        }
+       ],
+       "answer": "b",
+       "explanation": "En menores de 3 meses el riesgo de infección bacteriana grave es mayor.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Una fractura de fémur en un lactante que aún no camina, con un relato que no calza, debe hacer sospechar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Osteogénesis imperfecta solamente"
+        },
+        {
+         "key": "b",
+         "text": "Maltrato infantil"
+        },
+        {
+         "key": "c",
+         "text": "Raquitismo"
+        },
+        {
+         "key": "d",
+         "text": "Trauma normal de la edad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Una fractura sin mecanismo coherente en un niño que no camina sugiere maltrato.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica cómo calculas la hidratación de mantención de un niño de 25 kg.",
+       "options": null,
+       "answer": null,
+       "explanation": "Primeros 10 kg: 100 × 10 = 1.000 ml. Siguientes 10 kg: 50 × 10 = 500 ml. Últimos 5 kg: 20 × 5 = 100 ml. Total: 1.600 ml al día."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Internado de Psiquiatría",
+   "cards": [
+    {
+     "front": "¿Qué evalúa el examen mental?",
+     "back": "Apariencia y conducta, conciencia y orientación, atención, ánimo y afecto, pensamiento (curso y contenido), sensopercepción, memoria, juicio de realidad e introspección."
+    },
+    {
+     "front": "¿Cómo se maneja un paciente agitado?",
+     "back": "Primero contención verbal y ambiental, luego contención farmacológica (antipsicótico o benzodiazepina), y la contención física solo como último recurso, registrada y supervisada."
+    },
+    {
+     "front": "¿Qué fármacos se usan para la sedación de un paciente agitado?",
+     "back": "Antipsicóticos como haloperidol u olanzapina, o benzodiazepinas como lorazepam o midazolam, según la causa."
+    },
+    {
+     "front": "¿Qué es la acatisia?",
+     "back": "Una inquietud motora interna con necesidad de moverse, efecto adverso de los antipsicóticos."
+    },
+    {
+     "front": "¿Qué es una distonía aguda y cómo se trata?",
+     "back": "Contracciones musculares sostenidas (tortícolis, crisis oculógiras) tras iniciar un antipsicótico. Se trata con biperideno o difenhidramina."
+    },
+    {
+     "front": "¿Qué controles necesita un paciente con clozapina?",
+     "back": "Hemogramas periódicos, por el riesgo de agranulocitosis."
+    },
+    {
+     "front": "¿Qué controles metabólicos requieren los antipsicóticos atípicos?",
+     "back": "Peso, perímetro de cintura, glicemia y perfil lipídico, por el riesgo de síndrome metabólico."
+    },
+    {
+     "front": "¿Cómo se maneja la abstinencia alcohólica?",
+     "back": "Con benzodiazepinas según los síntomas, tiamina antes de dar glucosa e hidratación. El delirium tremens es una emergencia."
+    },
+    {
+     "front": "¿Por qué se da tiamina en un paciente alcohólico?",
+     "back": "Para prevenir o tratar la encefalopatía de Wernicke (confusión, ataxia, oftalmoplejía)."
+    },
+    {
+     "front": "¿Qué establece la ley chilena sobre la hospitalización involuntaria?",
+     "back": "Que es excepcional, para personas con trastorno mental grave que representan un riesgo inminente para sí o terceros, con resguardos y revisión de la autoridad sanitaria."
+    },
+    {
+     "front": "¿Qué es el síndrome serotoninérgico?",
+     "back": "Una toxicidad por exceso de serotonina (combinación de antidepresivos, tramadol, etc.): agitación, hipertermia, diarrea, clonus e hiperreflexia."
+    },
+    {
+     "front": "¿Qué factores aumentan el riesgo suicida?",
+     "back": "Intento previo, trastorno mental (sobre todo depresión), consumo de sustancias, desesperanza, acceso a medios letales, aislamiento y antecedente familiar."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Internado de Psiquiatría",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Ante un paciente agitado, lo primero es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Contención física"
+        },
+        {
+         "key": "b",
+         "text": "Contención verbal y ambiental"
+        },
+        {
+         "key": "c",
+         "text": "Sedación endovenosa"
+        },
+        {
+         "key": "d",
+         "text": "Llamar a carabineros"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se empieza por lo menos invasivo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un paciente con tortícolis súbita tras recibir haloperidol se trata con:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Más haloperidol"
+        },
+        {
+         "key": "b",
+         "text": "Biperideno"
+        },
+        {
+         "key": "c",
+         "text": "Litio"
+        },
+        {
+         "key": "d",
+         "text": "Clozapina"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es una distonía aguda; se trata con un anticolinérgico.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El paciente con clozapina necesita hemogramas por el riesgo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Anemia ferropénica"
+        },
+        {
+         "key": "b",
+         "text": "Agranulocitosis"
+        },
+        {
+         "key": "c",
+         "text": "Trombocitosis"
+        },
+        {
+         "key": "d",
+         "text": "Policitemia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La clozapina puede causar agranulocitosis.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "A un paciente alcohólico desnutrido se le debe dar tiamina:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Después de la glucosa"
+        },
+        {
+         "key": "b",
+         "text": "Antes de la glucosa"
+        },
+        {
+         "key": "c",
+         "text": "Solo si tiene convulsiones"
+        },
+        {
+         "key": "d",
+         "text": "No es necesario"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La glucosa sin tiamina puede precipitar una encefalopatía de Wernicke.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Agitación, hipertermia, clonus y diarrea en un paciente que toma sertralina y tramadol sugieren:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Síndrome neuroléptico maligno"
+        },
+        {
+         "key": "b",
+         "text": "Síndrome serotoninérgico"
+        },
+        {
+         "key": "c",
+         "text": "Abstinencia alcohólica"
+        },
+        {
+         "key": "d",
+         "text": "Hipotiroidismo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Dos fármacos serotoninérgicos y clonus sugieren síndrome serotoninérgico.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el neuroléptico maligno da rigidez, no clonus, y se asocia a antipsicóticos."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Nombra los elementos del examen mental.",
+       "options": null,
+       "answer": null,
+       "explanation": "Apariencia y conducta, conciencia y orientación, atención, ánimo y afecto, curso y contenido del pensamiento, sensopercepción, memoria, juicio de realidad e introspección o conciencia de enfermedad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Interpretación y Argumentación",
+   "cards": [
+    {
+     "front": "¿Qué establece el artículo 19 del Código Civil?",
+     "back": "Que cuando el sentido de la ley es claro, no se desatenderá su tenor literal a pretexto de consultar su espíritu. Si es oscuro, se puede recurrir a su intención o espíritu y a la historia de su establecimiento."
+    },
+    {
+     "front": "¿Cómo se entienden las palabras de la ley según el artículo 20?",
+     "back": "En su sentido natural y obvio, según el uso general. Pero si el legislador las definió para ciertas materias, se les da su significado legal."
+    },
+    {
+     "front": "¿Cuáles son los elementos de interpretación de Savigny recogidos en el Código Civil?",
+     "back": "Gramatical, histórico, lógico y sistemático."
+    },
+    {
+     "front": "¿Qué es el elemento sistemático (artículo 22)?",
+     "back": "Interpretar un pasaje considerando el contexto de la ley y otras leyes sobre la misma materia, para que haya entre todas la debida correspondencia y armonía."
+    },
+    {
+     "front": "¿Qué hace el juez si los otros elementos no bastan (artículo 24)?",
+     "back": "Interpreta los pasajes oscuros o contradictorios del modo que más conforme parezca al espíritu general de la legislación y a la equidad natural."
+    },
+    {
+     "front": "¿Qué es la analogía?",
+     "back": "Aplicar a un caso no regulado la norma de un caso semejante, por existir la misma razón. Se expresa en \"donde existe la misma razón, debe existir la misma disposición\"."
+    },
+    {
+     "front": "¿Qué es el argumento a fortiori?",
+     "back": "\"Quien puede lo más, puede lo menos\" (a maiori ad minus) o \"si se prohíbe lo menos, se prohíbe lo más\" (a minori ad maius)."
+    },
+    {
+     "front": "¿Qué es el argumento a contrario?",
+     "back": "Concluir que si la norma regula una hipótesis, los casos no comprendidos en ella reciben la solución contraria."
+    },
+    {
+     "front": "¿Qué diferencia a las reglas de los principios según Dworkin y Alexy?",
+     "back": "Las reglas se aplican \"todo o nada\". Los principios son mandatos de optimización que se cumplen en distintos grados y se ponderan cuando chocan."
+    },
+    {
+     "front": "¿Qué es la ponderación?",
+     "back": "El método para resolver colisiones de principios: se pesa la intensidad de la afectación de uno frente a la importancia de satisfacer el otro en el caso concreto."
+    },
+    {
+     "front": "¿Cuáles son los elementos del modelo argumentativo de Toulmin?",
+     "back": "Pretensión (claim), razones (data), garantía (warrant), respaldo (backing), cualificador modal y condiciones de refutación."
+    },
+    {
+     "front": "¿Qué criterios resuelven antinomias entre normas?",
+     "back": "Jerarquía (la superior prevalece), especialidad (la especial prevalece sobre la general) y temporalidad (la posterior deroga a la anterior)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Interpretación y Argumentación",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Según el artículo 19, si el sentido de la ley es claro:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se debe buscar siempre su espíritu"
+        },
+        {
+         "key": "b",
+         "text": "No se desatenderá su tenor literal"
+        },
+        {
+         "key": "c",
+         "text": "Se aplica la equidad"
+        },
+        {
+         "key": "d",
+         "text": "Se consulta al legislador"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la regla del artículo 19.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "\"Si se permite construir un edificio de diez pisos, se permite construir uno de cinco.\" Es un argumento:",
+       "options": [
+        {
+         "key": "a",
+         "text": "A contrario"
+        },
+        {
+         "key": "b",
+         "text": "A fortiori (a maiori ad minus)"
+        },
+        {
+         "key": "c",
+         "text": "Por analogía"
+        },
+        {
+         "key": "d",
+         "text": "Ad hominem"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Quien puede lo más, puede lo menos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una ley especial y una general regulan el mismo caso en forma incompatible. Según el criterio de especialidad:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Prevalece la general"
+        },
+        {
+         "key": "b",
+         "text": "Prevalece la especial"
+        },
+        {
+         "key": "c",
+         "text": "Las dos se anulan"
+        },
+        {
+         "key": "d",
+         "text": "Decide el Congreso"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La norma especial prevalece sobre la general.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Según Alexy, los principios son:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Normas que se aplican todo o nada"
+        },
+        {
+         "key": "b",
+         "text": "Mandatos de optimización"
+        },
+        {
+         "key": "c",
+         "text": "Costumbres"
+        },
+        {
+         "key": "d",
+         "text": "Opiniones de la doctrina"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se cumplen en diversos grados y se ponderan.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Interpretar una norma considerando el contexto de la ley y otras leyes sobre la misma materia es el elemento:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Gramatical"
+        },
+        {
+         "key": "b",
+         "text": "Histórico"
+        },
+        {
+         "key": "c",
+         "text": "Sistemático"
+        },
+        {
+         "key": "d",
+         "text": "Teleológico"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Es el elemento sistemático del artículo 22.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre analogía e interpretación extensiva.",
+       "options": null,
+       "answer": null,
+       "explanation": "La interpretación extensiva da a una norma un alcance mayor que el de su letra, pero dentro de su sentido: el caso ya estaba comprendido. La analogía aplica una norma a un caso que no está comprendido en ella, porque hay una laguna y existe la misma razón. En materia penal la analogía en perjuicio del imputado está prohibida."
       }
      ]
     }
@@ -6721,6 +18478,5239 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "La ley puede solo disponer para lo futuro y no tendrá jamás efecto retroactivo. Esa regla es una ley más, así que obliga al juez, que no puede darle efecto retroactivo a una ley por su cuenta. El legislador sí puede dictar leyes retroactivas, salvo donde la Constitución lo prohíbe, como en materia penal desfavorable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Litigación Oral",
+   "cards": [
+    {
+     "front": "¿Qué es la teoría del caso?",
+     "back": "La versión de los hechos y del derecho que una parte propone al tribunal, sostenida por la prueba. Debe ser simple, creíble y cubrir todos los elementos que la parte necesita probar."
+    },
+    {
+     "front": "¿Qué busca el alegato de apertura?",
+     "back": "Presentar la teoría del caso y anunciar lo que la prueba va a demostrar. No es momento de argumentar sobre prueba que todavía no se rinde."
+    },
+    {
+     "front": "¿Qué es el examen directo?",
+     "back": "El interrogatorio que hace la parte que presentó al testigo, para que este relate los hechos que apoyan su teoría del caso."
+    },
+    {
+     "front": "¿Se permiten preguntas sugestivas en el examen directo?",
+     "back": "No. El artículo 330 del Código Procesal Penal las prohíbe en el interrogatorio de la parte que presentó al testigo."
+    },
+    {
+     "front": "¿Para qué sirve el contraexamen?",
+     "back": "Para restar credibilidad al testigo o a su relato, o para obtener datos que favorecen la teoría del caso propia. En él se permiten las preguntas sugestivas."
+    },
+    {
+     "front": "¿Qué es una pregunta sugestiva?",
+     "back": "La que contiene o insinúa la respuesta, por ejemplo: «¿Usted vio al acusado salir con el bolso, verdad?»."
+    },
+    {
+     "front": "¿Qué es una objeción?",
+     "back": "La oposición que plantea una parte a una pregunta o actuación de la contraria por ser improcedente, por ejemplo por sugestiva, capciosa, confusa o impertinente."
+    },
+    {
+     "front": "¿Qué permite el artículo 332 del Código Procesal Penal?",
+     "back": "Leer parte de declaraciones anteriores del testigo o perito para apoyar su memoria o para demostrar o superar contradicciones."
+    },
+    {
+     "front": "¿Qué es el alegato de clausura?",
+     "back": "El argumento final, en que la parte conecta la prueba efectivamente rendida con su teoría del caso y pide una decisión al tribunal."
+    },
+    {
+     "front": "¿Dónde se excluye la prueba obtenida con inobservancia de garantías fundamentales?",
+     "back": "En la audiencia de preparación del juicio oral, ante el juez de garantía (artículo 276 del Código Procesal Penal)."
+    },
+    {
+     "front": "¿Qué son la inmediación y la contradicción?",
+     "back": "La inmediación exige que el tribunal perciba directamente la prueba. La contradicción permite a cada parte controvertir la prueba de la otra."
+    },
+    {
+     "front": "¿Qué es acreditar un objeto o documento?",
+     "back": "Hacer que un testigo lo reconozca y explique qué es, antes de incorporarlo como prueba en el juicio."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Litigación Oral",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En el examen directo, una pregunta sugestiva:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Está permitida"
+        },
+        {
+         "key": "b",
+         "text": "Está prohibida"
+        },
+        {
+         "key": "c",
+         "text": "Es obligatoria"
+        },
+        {
+         "key": "d",
+         "text": "Solo la hace el juez"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 330 del Código Procesal Penal.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En el contraexamen, las preguntas sugestivas:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Están prohibidas"
+        },
+        {
+         "key": "b",
+         "text": "Están permitidas"
+        },
+        {
+         "key": "c",
+         "text": "Anulan el juicio"
+        },
+        {
+         "key": "d",
+         "text": "Requieren permiso de la víctima"
+        }
+       ],
+       "answer": "b",
+       "explanation": "En el contraexamen se permiten.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La versión de los hechos y del derecho que una parte propone, sostenida en la prueba, es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Teoría del caso"
+        },
+        {
+         "key": "b",
+         "text": "Acusación"
+        },
+        {
+         "key": "c",
+         "text": "Querella"
+        },
+        {
+         "key": "d",
+         "text": "Sentencia"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Teoría del caso.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Cuál es una pregunta sugestiva?",
+       "options": [
+        {
+         "key": "a",
+         "text": "¿Qué vio esa noche?"
+        },
+        {
+         "key": "b",
+         "text": "¿Dónde estaba usted?"
+        },
+        {
+         "key": "c",
+         "text": "Usted vio al acusado con el arma, ¿verdad?"
+        },
+        {
+         "key": "d",
+         "text": "¿Qué pasó después?"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Contiene la respuesta que se busca.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La exclusión de prueba ilícita se discute en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La audiencia de preparación del juicio oral"
+        },
+        {
+         "key": "b",
+         "text": "El alegato de clausura"
+        },
+        {
+         "key": "c",
+         "text": "La lectura de sentencia"
+        },
+        {
+         "key": "d",
+         "text": "El recurso de reposición"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Artículo 276 del Código Procesal Penal.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia de objetivos entre el alegato de apertura y el de clausura.",
+       "options": null,
+       "answer": null,
+       "explanation": "La apertura presenta la teoría del caso y anuncia lo que la prueba demostrará. La clausura argumenta sobre la prueba ya rendida, la conecta con la teoría del caso y pide una decisión concreta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Medicina Basada en la Evidencia",
+   "cards": [
+    {
+     "front": "¿Qué es la medicina basada en la evidencia según Sackett?",
+     "back": "El uso consciente, explícito y juicioso de la mejor evidencia disponible para decidir sobre el cuidado de cada paciente, integrada con la experiencia clínica y los valores del paciente."
+    },
+    {
+     "front": "¿Cuáles son los pasos de la MBE?",
+     "back": "Formular una pregunta (PICO), buscar la evidencia, evaluarla críticamente, aplicarla al paciente y evaluar el resultado."
+    },
+    {
+     "front": "¿Qué tipo de estudio está en la cima de la pirámide de evidencia para tratamientos?",
+     "back": "Las revisiones sistemáticas de ensayos clínicos aleatorizados, seguidas de los ensayos clínicos individuales."
+    },
+    {
+     "front": "¿Qué es GRADE?",
+     "back": "Un sistema para calificar la certeza de la evidencia (alta, moderada, baja o muy baja) y la fuerza de las recomendaciones (fuerte o condicional). Lo usan las guías del MINSAL."
+    },
+    {
+     "front": "¿Qué es la reducción absoluta del riesgo (RAR)?",
+     "back": "La diferencia entre el riesgo del grupo control y el del grupo tratado."
+    },
+    {
+     "front": "¿Qué es la reducción relativa del riesgo (RRR)?",
+     "back": "La RAR dividida por el riesgo del grupo control. Suele parecer más impresionante que la absoluta."
+    },
+    {
+     "front": "¿Por qué la reducción relativa puede engañar?",
+     "back": "Porque una reducción de 2 % a 1 % es un 50 % relativo, pero solo un 1 % absoluto (NNT de 100)."
+    },
+    {
+     "front": "¿Qué es un forest plot?",
+     "back": "El gráfico de un metaanálisis: cada estudio aparece como un punto con su intervalo de confianza, y el rombo final muestra el efecto combinado."
+    },
+    {
+     "front": "¿Qué es la heterogeneidad en un metaanálisis?",
+     "back": "La variación de los resultados entre estudios mayor a la esperable por azar. Se mide con I², y si es alta combinar los estudios es dudoso."
+    },
+    {
+     "front": "¿Qué es la razón de verosimilitud positiva?",
+     "back": "Cuánto más probable es un resultado positivo en un enfermo que en un sano: sensibilidad / (1 − especificidad). Sobre 10 cambia mucho la probabilidad."
+    },
+    {
+     "front": "¿Qué es el sesgo de publicación?",
+     "back": "Que se publiquen más los estudios con resultados positivos, lo que sobreestima los efectos. Se busca con un gráfico de embudo (funnel plot)."
+    },
+    {
+     "front": "¿Qué preguntas básicas evalúan la validez de un ensayo clínico?",
+     "back": "¿Fue aleatorizado con asignación oculta? ¿Fue ciego? ¿Los grupos eran similares al inicio? ¿Hubo pocas pérdidas? ¿Se analizó por intención de tratar?"
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Medicina Basada en la Evidencia",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un fármaco baja la mortalidad de 4 % a 3 %. La reducción relativa del riesgo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 %"
+        },
+        {
+         "key": "b",
+         "text": "25 %"
+        },
+        {
+         "key": "c",
+         "text": "33 %"
+        },
+        {
+         "key": "d",
+         "text": "75 %"
+        }
+       ],
+       "answer": "b",
+       "explanation": "RRR = RAR / riesgo control.",
+       "steps": [
+        {
+         "label": "Datos",
+         "text": "RAR = 4 % − 3 % = 1 %."
+        },
+        {
+         "label": "Cálculo",
+         "text": "1 / 4 = 0,25."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En el mismo caso, el NNT es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "4"
+        },
+        {
+         "key": "b",
+         "text": "25"
+        },
+        {
+         "key": "c",
+         "text": "33"
+        },
+        {
+         "key": "d",
+         "text": "100"
+        }
+       ],
+       "answer": "d",
+       "explanation": "NNT = 1 / RAR.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "1 / 0,01 = 100."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para una pregunta de tratamiento, la evidencia de mayor nivel es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una serie de casos"
+        },
+        {
+         "key": "b",
+         "text": "Un estudio de cohorte"
+        },
+        {
+         "key": "c",
+         "text": "Una revisión sistemática de ensayos aleatorizados"
+        },
+        {
+         "key": "d",
+         "text": "La opinión de expertos"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Las revisiones sistemáticas de ensayos aleatorizados están en la cima.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un I² alto en un metaanálisis indica:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sesgo de publicación"
+        },
+        {
+         "key": "b",
+         "text": "Heterogeneidad importante"
+        },
+        {
+         "key": "c",
+         "text": "Que el efecto es grande"
+        },
+        {
+         "key": "d",
+         "text": "Que el estudio es ciego"
+        }
+       ],
+       "answer": "b",
+       "explanation": "I² mide la heterogeneidad entre estudios.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un examen tiene sensibilidad 90 % y especificidad 90 %. Su razón de verosimilitud positiva es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1"
+        },
+        {
+         "key": "b",
+         "text": "4,5"
+        },
+        {
+         "key": "c",
+         "text": "9"
+        },
+        {
+         "key": "d",
+         "text": "90"
+        }
+       ],
+       "answer": "c",
+       "explanation": "RV+ = sensibilidad / (1 − especificidad).",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "0,9 / 0,1 = 9."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica por qué un laboratorio podría preferir comunicar la reducción relativa del riesgo y no la absoluta.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque la reducción relativa da cifras más grandes. Bajar el riesgo de 2 % a 1 % es \"reducir el riesgo a la mitad\", pero en términos absolutos es solo 1 %, y hay que tratar a 100 personas para evitar un evento. La absoluta y el NNT dicen más sobre el beneficio real."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Medicina Familiar y Comunitaria",
+   "cards": [
+    {
+     "front": "¿Qué es la atención primaria de salud según Alma-Ata (1978)?",
+     "back": "La asistencia sanitaria esencial, accesible a todos, con participación de la comunidad, que es el primer contacto con el sistema de salud."
+    },
+    {
+     "front": "¿Cuáles son los atributos de la atención primaria según Starfield?",
+     "back": "Primer contacto, longitudinalidad, integralidad y coordinación."
+    },
+    {
+     "front": "¿Qué es el Modelo de Atención Integral de Salud Familiar y Comunitaria (MAIS)?",
+     "back": "El modelo de la atención primaria chilena: centrado en las personas, con enfoque familiar, integral y continuo, y con participación de la comunidad."
+    },
+    {
+     "front": "¿Qué es un CESFAM?",
+     "back": "Un Centro de Salud Familiar: establecimiento de atención primaria que trabaja con el modelo de salud familiar, con equipos de cabecera por sector."
+    },
+    {
+     "front": "¿Qué es el ciclo vital familiar?",
+     "back": "Las etapas por las que pasa una familia (formación, crianza de hijos pequeños, hijos adolescentes, plataforma de lanzamiento, nido vacío, adulto mayor), cada una con tareas y crisis esperables."
+    },
+    {
+     "front": "¿Qué es un genograma?",
+     "back": "Una representación gráfica de la familia en al menos tres generaciones, con su estructura, sus relaciones y sus antecedentes de salud."
+    },
+    {
+     "front": "¿Qué evalúa el APGAR familiar?",
+     "back": "La percepción de funcionalidad familiar en cinco áreas: adaptación, participación, ganancia (crecimiento), afecto y recursos."
+    },
+    {
+     "front": "¿Qué es una crisis normativa y una no normativa?",
+     "back": "La normativa es esperable en el ciclo vital, como el nacimiento de un hijo. La no normativa es inesperada, como una enfermedad grave o una muerte temprana."
+    },
+    {
+     "front": "¿Qué es la prevención primaria?",
+     "back": "Evitar que aparezca la enfermedad, actuando sobre los factores de riesgo. Ejemplos: vacunas, consejería para dejar de fumar."
+    },
+    {
+     "front": "¿Qué es la prevención secundaria?",
+     "back": "Detectar la enfermedad en etapa temprana, antes de los síntomas. Ejemplos: PAP, mamografía, Examen de Medicina Preventiva (EMP)."
+    },
+    {
+     "front": "¿Qué es la prevención terciaria?",
+     "back": "Reducir las complicaciones y secuelas de una enfermedad ya establecida. Ejemplo: rehabilitación tras un ACV."
+    },
+    {
+     "front": "¿Qué es la prevención cuaternaria?",
+     "back": "Evitar el daño por exceso de intervención médica: sobrediagnóstico, sobretratamiento y exámenes innecesarios."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Medicina Familiar y Comunitaria",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La declaración que definió la atención primaria de salud en 1978 fue la de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Helsinki"
+        },
+        {
+         "key": "b",
+         "text": "Ottawa"
+        },
+        {
+         "key": "c",
+         "text": "Alma-Ata"
+        },
+        {
+         "key": "d",
+         "text": "Ginebra"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La Conferencia de Alma-Ata de 1978 propuso \"salud para todos\" mediante la atención primaria.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "Ottawa (1986) es sobre promoción de la salud."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Cuál es un atributo de la atención primaria según Starfield?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hiperespecialización"
+        },
+        {
+         "key": "b",
+         "text": "Longitudinalidad"
+        },
+        {
+         "key": "c",
+         "text": "Atención solo hospitalaria"
+        },
+        {
+         "key": "d",
+         "text": "Pago por prestación"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La longitudinalidad es la relación sostenida en el tiempo con el mismo equipo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una mamografía de tamizaje en una mujer sin síntomas es prevención:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Primaria"
+        },
+        {
+         "key": "b",
+         "text": "Secundaria"
+        },
+        {
+         "key": "c",
+         "text": "Terciaria"
+        },
+        {
+         "key": "d",
+         "text": "Cuaternaria"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Busca detectar la enfermedad en etapa temprana, antes de los síntomas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Evitar pedir una resonancia innecesaria a un paciente con lumbago simple es prevención:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Primaria"
+        },
+        {
+         "key": "b",
+         "text": "Secundaria"
+        },
+        {
+         "key": "c",
+         "text": "Terciaria"
+        },
+        {
+         "key": "d",
+         "text": "Cuaternaria"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Evitar exámenes innecesarios protege del sobrediagnóstico.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El nacimiento del primer hijo es, para la familia, una crisis:",
+       "options": [
+        {
+         "key": "a",
+         "text": "No normativa"
+        },
+        {
+         "key": "b",
+         "text": "Normativa"
+        },
+        {
+         "key": "c",
+         "text": "Patológica"
+        },
+        {
+         "key": "d",
+         "text": "Accidental"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es esperable dentro del ciclo vital familiar.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Nombra los cinco componentes que evalúa el APGAR familiar.",
+       "options": null,
+       "answer": null,
+       "explanation": "Adaptación, participación, ganancia o crecimiento, afecto y recursos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Medicina Legal y Forense",
+   "cards": [
+    {
+     "front": "¿Qué institución hace las pericias médico-legales en Chile?",
+     "back": "El Servicio Médico Legal (SML), que depende del Ministerio de Justicia."
+    },
+    {
+     "front": "¿Qué son los fenómenos cadavéricos tempranos?",
+     "back": "El enfriamiento (algor mortis), la rigidez (rigor mortis), las livideces (livor mortis) y la deshidratación."
+    },
+    {
+     "front": "¿Cuándo aparecen y se fijan las livideces?",
+     "back": "Aparecen a las 2 a 4 horas en las zonas declives. Se fijan cerca de las 12 a 15 horas: después ya no cambian si se mueve el cuerpo."
+    },
+    {
+     "front": "¿Cómo evoluciona la rigidez cadavérica?",
+     "back": "Empieza a las 2 a 4 horas por la mandíbula y avanza hacia abajo, es completa a las 12 horas y desaparece entre las 24 y 48 horas."
+    },
+    {
+     "front": "¿Qué diferencia a una herida de entrada de una de salida de un proyectil?",
+     "back": "La de entrada suele ser más pequeña, con anillo contuso-erosivo y, en disparos cercanos, tatuaje de pólvora. La de salida es más irregular y sin esos elementos."
+    },
+    {
+     "front": "¿Qué es una herida contuso-cortante?",
+     "back": "Una herida producida por un objeto con filo y peso, como un hacha, que combina corte y contusión."
+    },
+    {
+     "front": "¿Qué debe hacer un médico que atiende a una víctima de un delito?",
+     "back": "Atenderla, registrar las lesiones con detalle en el dato de atención de urgencia y hacer la denuncia cuando la ley lo obliga, como en lesiones por delitos."
+    },
+    {
+     "front": "¿Quiénes están obligados a denunciar delitos según el Código Procesal Penal?",
+     "back": "Entre otros, los jefes de establecimientos de salud y los profesionales de la salud que noten señales de delitos en las personas que atienden (artículo 175)."
+    },
+    {
+     "front": "¿En qué plazo debe hacerse la denuncia obligatoria?",
+     "back": "Dentro de las 24 horas siguientes a conocer el hecho (artículo 176 del Código Procesal Penal)."
+    },
+    {
+     "front": "¿Cómo se clasifican las lesiones según su gravedad en el Código Penal?",
+     "back": "Leves, menos graves y graves (simplemente graves o gravísimas), según los días de enfermedad o incapacidad y las secuelas."
+    },
+    {
+     "front": "¿Qué es la cadena de custodia?",
+     "back": "El registro de quién tuvo y manipuló una evidencia desde que se recoge hasta el juicio, para garantizar que no fue alterada."
+    },
+    {
+     "front": "¿Qué es la autopsia médico-legal?",
+     "back": "Un examen del cadáver ordenado por la justicia en muertes violentas, sospechosas o sin causa clara, para determinar la causa y la manera de muerte."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Medicina Legal y Forense",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Las livideces cadavéricas se fijan aproximadamente a las:",
+       "options": [
+        {
+         "key": "a",
+         "text": "30 minutos"
+        },
+        {
+         "key": "b",
+         "text": "2 horas"
+        },
+        {
+         "key": "c",
+         "text": "12 a 15 horas"
+        },
+        {
+         "key": "d",
+         "text": "72 horas"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Se fijan cerca de las 12 a 15 horas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La rigidez cadavérica comienza por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Los pies"
+        },
+        {
+         "key": "b",
+         "text": "La mandíbula"
+        },
+        {
+         "key": "c",
+         "text": "Las manos"
+        },
+        {
+         "key": "d",
+         "text": "El tronco"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Empieza por la mandíbula y avanza en sentido descendente.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El tatuaje de pólvora alrededor de una herida de bala indica:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Herida de salida"
+        },
+        {
+         "key": "b",
+         "text": "Disparo a corta distancia"
+        },
+        {
+         "key": "c",
+         "text": "Disparo a más de 10 metros"
+        },
+        {
+         "key": "d",
+         "text": "Bala de goma"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los granos de pólvora se incrustan en la piel en disparos cercanos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Según el Código Procesal Penal, un profesional de la salud debe denunciar un delito dentro de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "24 horas"
+        },
+        {
+         "key": "b",
+         "text": "7 días"
+        },
+        {
+         "key": "c",
+         "text": "30 días"
+        },
+        {
+         "key": "d",
+         "text": "No tiene plazo"
+        }
+       ],
+       "answer": "a",
+       "explanation": "El artículo 176 fija 24 horas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La institución que hace las pericias médico-legales en Chile es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La PDI"
+        },
+        {
+         "key": "b",
+         "text": "El Servicio Médico Legal"
+        },
+        {
+         "key": "c",
+         "text": "El Instituto de Salud Pública"
+        },
+        {
+         "key": "d",
+         "text": "La Fiscalía"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El Servicio Médico Legal.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es la cadena de custodia y por qué importa en un juicio.",
+       "options": null,
+       "answer": null,
+       "explanation": "Es el registro de quién recogió, guardó, trasladó y analizó cada evidencia. Si se rompe, la defensa puede cuestionar que la prueba sea la misma o que no haya sido alterada, y el tribunal puede restarle valor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Medicina y Sociedad",
+   "cards": [
+    {
+     "front": "¿Qué es el rol de enfermo según Talcott Parsons?",
+     "back": "Un rol social que exime al enfermo de sus obligaciones habituales y no lo culpa de su estado, a cambio de que quiera mejorar y busque ayuda médica competente."
+    },
+    {
+     "front": "¿Qué es la medicalización?",
+     "back": "El proceso por el que problemas de la vida cotidiana o sociales pasan a definirse y tratarse como problemas médicos."
+    },
+    {
+     "front": "¿Qué diferencia a \"disease\", \"illness\" y \"sickness\"?",
+     "back": "Disease es la enfermedad como alteración biológica que ve el médico; illness, la experiencia subjetiva del paciente; sickness, el reconocimiento social de estar enfermo."
+    },
+    {
+     "front": "¿Qué es el gradiente social en salud?",
+     "back": "La observación de que la salud mejora en cada escalón de la posición socioeconómica, no solo entre pobres y no pobres."
+    },
+    {
+     "front": "¿Qué diferencia a una desigualdad de una inequidad en salud?",
+     "back": "La desigualdad es cualquier diferencia medible. La inequidad es una diferencia evitable e injusta, como la que produce la pobreza."
+    },
+    {
+     "front": "¿Qué es la interculturalidad en salud?",
+     "back": "El reconocimiento y respeto de la forma en que distintas culturas entienden la salud y la enfermedad, incorporándola a la atención. En Chile, el sistema reconoce la medicina de los pueblos originarios."
+    },
+    {
+     "front": "¿Qué establece la Ley 20.584 sobre los pueblos indígenas?",
+     "back": "El derecho de las personas de pueblos originarios a recibir una atención con pertinencia cultural en los territorios con alta concentración indígena."
+    },
+    {
+     "front": "¿Qué es la transición epidemiológica?",
+     "back": "El cambio de un perfil de muertes por enfermedades infecciosas y materno-infantiles a uno dominado por enfermedades crónicas no transmisibles, como ha ocurrido en Chile."
+    },
+    {
+     "front": "¿Qué es la transición demográfica?",
+     "back": "El paso de altas tasas de natalidad y mortalidad a tasas bajas, que envejece la población. Chile está en una etapa avanzada."
+    },
+    {
+     "front": "¿Qué es el modelo de Lalonde (1974)?",
+     "back": "Un modelo que agrupa los determinantes de la salud en cuatro campos: biología humana, medio ambiente, estilos de vida y organización de la atención de salud."
+    },
+    {
+     "front": "¿Qué es el estigma en salud?",
+     "back": "Un atributo que desacredita socialmente a una persona por su condición (VIH, enfermedad mental, obesidad), lo que la discrimina y la aleja de la atención."
+    },
+    {
+     "front": "¿Qué es la alfabetización en salud?",
+     "back": "La capacidad de una persona para obtener, entender y usar información de salud para tomar decisiones. Si es baja, empeora la adherencia y los resultados."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Medicina y Sociedad",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El concepto de \"rol de enfermo\" se le atribuye a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Michel Foucault"
+        },
+        {
+         "key": "b",
+         "text": "Talcott Parsons"
+        },
+        {
+         "key": "c",
+         "text": "Erving Goffman"
+        },
+        {
+         "key": "d",
+         "text": "Marc Lalonde"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Parsons lo describió en 1951 como un rol con derechos y deberes.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "Goffman trabajó el estigma."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Tratar la timidez normal de un niño como un trastorno que requiere fármacos es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Interculturalidad"
+        },
+        {
+         "key": "b",
+         "text": "Medicalización"
+        },
+        {
+         "key": "c",
+         "text": "Transición demográfica"
+        },
+        {
+         "key": "d",
+         "text": "Gradiente social"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Un rasgo normal pasa a tratarse como problema médico.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una diferencia de salud evitable e injusta entre grupos se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Desigualdad"
+        },
+        {
+         "key": "b",
+         "text": "Inequidad"
+        },
+        {
+         "key": "c",
+         "text": "Variabilidad"
+        },
+        {
+         "key": "d",
+         "text": "Prevalencia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La inequidad suma a la diferencia un juicio de injusticia y evitabilidad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El cambio de un perfil de muertes infecciosas a uno de enfermedades crónicas se llama transición:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Demográfica"
+        },
+        {
+         "key": "b",
+         "text": "Epidemiológica"
+        },
+        {
+         "key": "c",
+         "text": "Nutricional"
+        },
+        {
+         "key": "d",
+         "text": "Sanitaria"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la transición epidemiológica.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la demográfica se refiere a natalidad, mortalidad y envejecimiento."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Cuál NO es un campo del modelo de Lalonde?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Biología humana"
+        },
+        {
+         "key": "b",
+         "text": "Medio ambiente"
+        },
+        {
+         "key": "c",
+         "text": "Estilos de vida"
+        },
+        {
+         "key": "d",
+         "text": "Ingreso nacional bruto"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Los cuatro campos son biología humana, medio ambiente, estilos de vida y organización de la atención de salud.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre \"disease\" e \"illness\" con un ejemplo clínico.",
+       "options": null,
+       "answer": null,
+       "explanation": "Disease es la alteración biológica que el médico diagnostica; illness, cómo la vive el paciente. Por ejemplo, una hipertensión (disease) puede no causar ninguna molestia, y el paciente no se siente enfermo (illness ausente), lo que dificulta que tome sus fármacos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Microbiología y Parasitología",
+   "cards": [
+    {
+     "front": "¿En qué se diferencian las bacterias grampositivas de las gramnegativas?",
+     "back": "Las grampositivas tienen una pared gruesa de peptidoglicán y se tiñen violeta. Las gramnegativas tienen una pared delgada con membrana externa con lipopolisacárido (endotoxina) y se tiñen rosado."
+    },
+    {
+     "front": "¿Qué es el lipopolisacárido?",
+     "back": "La endotoxina de la membrana externa de las gramnegativas. Su lípido A desencadena fiebre y puede causar shock séptico."
+    },
+    {
+     "front": "¿Qué bacterias no se tiñen bien con Gram y cómo se ven?",
+     "back": "Las micobacterias, por los ácidos micólicos de su pared. Se tiñen con Ziehl-Neelsen (bacilos ácido-alcohol resistentes)."
+    },
+    {
+     "front": "¿Cuáles son las fases de la curva de crecimiento bacteriano?",
+     "back": "Latencia, exponencial (logarítmica), estacionaria y muerte."
+    },
+    {
+     "front": "¿Qué es una espora bacteriana?",
+     "back": "Una forma latente muy resistente al calor y a los desinfectantes que forman Bacillus y Clostridium. Para destruirla se necesita esterilización, como el autoclave."
+    },
+    {
+     "front": "¿Qué diferencia a la esterilización de la desinfección?",
+     "back": "La esterilización elimina toda forma de vida, incluidas las esporas. La desinfección elimina la mayoría de los microorganismos, pero no necesariamente las esporas."
+    },
+    {
+     "front": "¿Cómo actúan los betalactámicos?",
+     "back": "Inhiben las proteínas que unen penicilina (PBP), que sintetizan el peptidoglicán de la pared bacteriana."
+    },
+    {
+     "front": "¿Qué es un virus envuelto?",
+     "back": "Uno con una envoltura lipídica sacada de la membrana de la célula huésped. Son más sensibles al alcohol y al jabón que los virus desnudos."
+    },
+    {
+     "front": "¿Qué parásito causa la enfermedad de Chagas y cómo se transmite?",
+     "back": "Trypanosoma cruzi. Se transmite por las deposiciones de la vinchuca (Triatoma infestans), por vía congénita, transfusiones y trasplantes."
+    },
+    {
+     "front": "¿Qué parásito causa la hidatidosis y cuál es su ciclo?",
+     "back": "Echinococcus granulosus. El perro tiene el gusano adulto y el humano se infecta al ingerir sus huevos, que forman quistes en el hígado y el pulmón."
+    },
+    {
+     "front": "¿Qué produce Toxoplasma gondii en una embarazada que se infecta por primera vez?",
+     "back": "Puede transmitirse al feto y causar toxoplasmosis congénita (coriorretinitis, hidrocefalia, calcificaciones cerebrales). El huésped definitivo es el gato."
+    },
+    {
+     "front": "¿Qué hongo causa la mayoría de las candidiasis?",
+     "back": "Candida albicans, una levadura comensal que causa infección en mucosas cuando cambian las defensas o la flora, como con antibióticos o inmunosupresión."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Microbiología y Parasitología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El lipopolisacárido (endotoxina) está en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La pared de las grampositivas"
+        },
+        {
+         "key": "b",
+         "text": "La membrana externa de las gramnegativas"
+        },
+        {
+         "key": "c",
+         "text": "La cápsula de los hongos"
+        },
+        {
+         "key": "d",
+         "text": "La envoltura de los virus"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Está en la membrana externa, que solo tienen las gramnegativas.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la ubicación de la endotoxina."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Para teñir Mycobacterium tuberculosis se usa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Gram"
+        },
+        {
+         "key": "b",
+         "text": "Ziehl-Neelsen"
+        },
+        {
+         "key": "c",
+         "text": "Tinta china"
+        },
+        {
+         "key": "d",
+         "text": "Giemsa"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los ácidos micólicos impiden la tinción de Gram; se usa Ziehl-Neelsen.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la tinción adecuada."
+        },
+        {
+         "label": "Descarta",
+         "text": "la tinta china es para Cryptococcus."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Para eliminar las esporas de Clostridium en un instrumento quirúrgico se debe:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Lavar con alcohol"
+        },
+        {
+         "key": "b",
+         "text": "Desinfectar con cloro"
+        },
+        {
+         "key": "c",
+         "text": "Esterilizar en autoclave"
+        },
+        {
+         "key": "d",
+         "text": "Usar jabón antiséptico"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Solo la esterilización destruye las esporas.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el método que elimina esporas."
+        },
+        {
+         "label": "Descarta",
+         "text": "alcohol, cloro y jabón desinfectan pero no esterilizan."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El vector de la enfermedad de Chagas en Chile es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El mosquito Aedes"
+        },
+        {
+         "key": "b",
+         "text": "La vinchuca"
+        },
+        {
+         "key": "c",
+         "text": "La garrapata"
+        },
+        {
+         "key": "d",
+         "text": "La pulga"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Triatoma infestans, la vinchuca, transmite Trypanosoma cruzi por sus deposiciones.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "En la hidatidosis, el ser humano se infecta al:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Comer carne de cerdo cruda"
+        },
+        {
+         "key": "b",
+         "text": "Ingerir huevos de Echinococcus eliminados por el perro"
+        },
+        {
+         "key": "c",
+         "text": "Ser picado por un mosquito"
+        },
+        {
+         "key": "d",
+         "text": "Bañarse en agua dulce"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El perro elimina los huevos en sus deposiciones y la persona los ingiere.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la carne de cerdo cruda transmite Taenia solium y triquinosis."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica por qué los betalactámicos no actúan sobre los micoplasmas.",
+       "options": null,
+       "answer": null,
+       "explanation": "Los betalactámicos actúan inhibiendo la síntesis del peptidoglicán de la pared celular. Los micoplasmas no tienen pared, así que el antibiótico no tiene dónde actuar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Métodos de Investigación",
+   "cards": [
+    {
+     "front": "¿Qué es una pregunta de investigación en formato PICO?",
+     "back": "Una pregunta que define el paciente o población (P), la intervención (I), la comparación (C) y el resultado (outcome, O)."
+    },
+    {
+     "front": "¿Qué diferencia a un estudio observacional de uno experimental?",
+     "back": "En el observacional el investigador solo observa la exposición. En el experimental la asigna él, como en un ensayo clínico."
+    },
+    {
+     "front": "¿Para qué sirve la aleatorización en un ensayo clínico?",
+     "back": "Para repartir al azar los factores de confusión, conocidos y desconocidos, entre los grupos y que sean comparables."
+    },
+    {
+     "front": "¿Para qué sirve el enmascaramiento (ciego)?",
+     "back": "Para evitar que el conocimiento del tratamiento asignado influya en los participantes, en los tratantes o en quienes evalúan los resultados."
+    },
+    {
+     "front": "¿Qué es el análisis por intención de tratar?",
+     "back": "Analizar a cada participante en el grupo al que fue asignado, aunque no haya completado o recibido el tratamiento. Conserva los beneficios de la aleatorización."
+    },
+    {
+     "front": "¿Qué es un estudio transversal?",
+     "back": "Uno que mide exposición y resultado en un mismo momento. Sirve para estimar prevalencia, pero no establece la secuencia temporal."
+    },
+    {
+     "front": "¿Qué es una revisión sistemática?",
+     "back": "Una revisión que busca, selecciona y evalúa toda la evidencia sobre una pregunta con un método explícito y reproducible."
+    },
+    {
+     "front": "¿Qué es un metaanálisis?",
+     "back": "La combinación estadística de los resultados de varios estudios, generalmente dentro de una revisión sistemática."
+    },
+    {
+     "front": "¿Qué es el tamaño muestral y de qué depende?",
+     "back": "El número de participantes necesario para detectar un efecto. Depende del tamaño del efecto esperado, la variabilidad, el alfa y la potencia deseada."
+    },
+    {
+     "front": "¿Qué es el sesgo de información?",
+     "back": "Un error sistemático en la medición de la exposición o del resultado. Ejemplo: el sesgo de recuerdo en los estudios de casos y controles."
+    },
+    {
+     "front": "¿Qué es la validez interna y la externa?",
+     "back": "La interna: que los resultados sean correctos para la población estudiada, sin sesgos. La externa: que se puedan generalizar a otras poblaciones."
+    },
+    {
+     "front": "¿Qué debe incluir un protocolo de investigación?",
+     "back": "Pregunta y objetivos, marco teórico, diseño, población y muestra, variables, análisis estadístico, consideraciones éticas, cronograma y presupuesto."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Métodos de Investigación",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Qué diseño permite al investigador asignar la exposición?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cohorte"
+        },
+        {
+         "key": "b",
+         "text": "Casos y controles"
+        },
+        {
+         "key": "c",
+         "text": "Ensayo clínico"
+        },
+        {
+         "key": "d",
+         "text": "Transversal"
+        }
+       ],
+       "answer": "c",
+       "explanation": "En el ensayo clínico el investigador asigna la intervención.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La aleatorización sirve para:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Que los participantes no sepan qué reciben"
+        },
+        {
+         "key": "b",
+         "text": "Repartir los factores de confusión entre los grupos"
+        },
+        {
+         "key": "c",
+         "text": "Aumentar el tamaño muestral"
+        },
+        {
+         "key": "d",
+         "text": "Evitar las pérdidas de seguimiento"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Reparte al azar los confundentes conocidos y desconocidos.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "que no sepan qué reciben es el enmascaramiento."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un estudio que mide en un mismo momento el consumo de sal y la presión arterial es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una cohorte"
+        },
+        {
+         "key": "b",
+         "text": "Un transversal"
+        },
+        {
+         "key": "c",
+         "text": "Un ensayo clínico"
+        },
+        {
+         "key": "d",
+         "text": "Un metaanálisis"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Mide exposición y resultado a la vez.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Las madres de niños con malformaciones recuerdan mejor los fármacos que tomaron en el embarazo que las madres de niños sanos. Es un sesgo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Selección"
+        },
+        {
+         "key": "b",
+         "text": "Recuerdo"
+        },
+        {
+         "key": "c",
+         "text": "Publicación"
+        },
+        {
+         "key": "d",
+         "text": "Confusión"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es un sesgo de información por recuerdo diferencial.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Analizar a cada participante en el grupo al que fue asignado, aunque no haya tomado el tratamiento, se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Análisis por protocolo"
+        },
+        {
+         "key": "b",
+         "text": "Análisis por intención de tratar"
+        },
+        {
+         "key": "c",
+         "text": "Análisis de subgrupos"
+        },
+        {
+         "key": "d",
+         "text": "Análisis interino"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El análisis por intención de tratar conserva la aleatorización.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Formula una pregunta PICO para comparar dos tratamientos de la hipertensión.",
+       "options": null,
+       "answer": null,
+       "explanation": "Ejemplo: en adultos con hipertensión arterial esencial (P), ¿el amlodipino (I), comparado con la hidroclorotiazida (C), reduce más los eventos cardiovasculares a cinco años (O)?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Negociación y Mediación",
+   "cards": [
+    {
+     "front": "¿Cuáles son los principios de la negociación de Harvard?",
+     "back": "Separar a las personas del problema, centrarse en los intereses y no en las posiciones, crear opciones de beneficio mutuo y usar criterios objetivos."
+    },
+    {
+     "front": "¿Qué diferencia hay entre posición e interés?",
+     "back": "La posición es lo que una parte dice que quiere. El interés es la razón de fondo por la que lo quiere."
+    },
+    {
+     "front": "¿Qué es el MAAN (en inglés, BATNA)?",
+     "back": "La mejor alternativa a un acuerdo negociado: lo que una parte hará si no hay acuerdo. Fija el punto bajo el cual no conviene aceptar."
+    },
+    {
+     "front": "¿Qué es la zona de posible acuerdo?",
+     "back": "El rango entre lo mínimo que una parte acepta y lo máximo que la otra está dispuesta a dar. Si no existe, no hay acuerdo posible."
+    },
+    {
+     "front": "¿Qué diferencia a la negociación distributiva de la integrativa?",
+     "back": "La distributiva reparte un valor fijo, lo que gana uno lo pierde el otro. La integrativa busca ampliar el valor para que ambos ganen."
+    },
+    {
+     "front": "¿Qué es la mediación?",
+     "back": "Un método en que un tercero imparcial, sin poder de decisión, ayuda a las partes a comunicarse y a llegar a su propio acuerdo."
+    },
+    {
+     "front": "¿En qué se diferencia la mediación del arbitraje?",
+     "back": "En el arbitraje un tercero decide el conflicto con una sentencia obligatoria. En la mediación las partes deciden."
+    },
+    {
+     "front": "¿Qué es la conciliación judicial?",
+     "back": "Un acuerdo entre las partes promovido por el juez dentro del juicio. En el juicio ordinario civil, el llamado a conciliación es obligatorio en la mayoría de los casos."
+    },
+    {
+     "front": "¿Qué es la transacción?",
+     "back": "Un contrato en que las partes terminan extrajudicialmente un litigio pendiente o precaven uno eventual, haciéndose concesiones recíprocas (artículo 2446 del Código Civil)."
+    },
+    {
+     "front": "¿Qué principios rigen la mediación?",
+     "back": "Voluntariedad, imparcialidad del mediador, confidencialidad e igualdad de las partes."
+    },
+    {
+     "front": "¿Dónde se regula la mediación por daños en salud?",
+     "back": "En la Ley 19.966. Para prestadores públicos se hace ante el Consejo de Defensa del Estado y es previa a la demanda."
+    },
+    {
+     "front": "¿Qué es la escucha activa?",
+     "back": "Prestar atención completa al otro, parafrasear lo que dice y preguntar para entender sus intereses antes de responder."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Negociación y Mediación",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Lo que una parte hará si no hay acuerdo se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Posición"
+        },
+        {
+         "key": "b",
+         "text": "MAAN"
+        },
+        {
+         "key": "c",
+         "text": "Concesión"
+        },
+        {
+         "key": "d",
+         "text": "Ancla"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El MAAN.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En la mediación, el tercero:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dicta sentencia"
+        },
+        {
+         "key": "b",
+         "text": "Ayuda a que las partes acuerden, sin decidir"
+        },
+        {
+         "key": "c",
+         "text": "Representa a una parte"
+        },
+        {
+         "key": "d",
+         "text": "Impone una multa"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El mediador no decide.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "«Quiero 10 millones» es una:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Posición"
+        },
+        {
+         "key": "b",
+         "text": "Interés"
+        },
+        {
+         "key": "c",
+         "text": "Transacción"
+        },
+        {
+         "key": "d",
+         "text": "Mediación"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Es una posición.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El contrato que termina extrajudicialmente un litigio pendiente es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Novación"
+        },
+        {
+         "key": "b",
+         "text": "Transacción"
+        },
+        {
+         "key": "c",
+         "text": "Compraventa"
+        },
+        {
+         "key": "d",
+         "text": "Fianza"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Transacción, artículo 2446 del Código Civil.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un reclamo por daño en un hospital público requiere mediación previa ante:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El Consejo de Defensa del Estado"
+        },
+        {
+         "key": "b",
+         "text": "La Corte Suprema"
+        },
+        {
+         "key": "c",
+         "text": "El Registro Civil"
+        },
+        {
+         "key": "d",
+         "text": "La Contraloría"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ley 19.966.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Dos hermanos discuten por una naranja. Explica con este ejemplo la diferencia entre posiciones e intereses.",
+       "options": null,
+       "answer": null,
+       "explanation": "Ambos tienen la misma posición: «quiero la naranja». Pero uno quiere el jugo y el otro la cáscara para un pastel. Si negocian por intereses, cada uno obtiene todo lo que necesita en vez de media naranja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Negocio Jurídico y Teoría General de las Obligaciones",
+   "cards": [
+    {
+     "front": "¿Cuáles son los vicios del consentimiento (artículo 1451)?",
+     "back": "Error, fuerza y dolo. La doctrina agrega la lesión en ciertos casos."
+    },
+    {
+     "front": "¿Qué es el error esencial (artículo 1453)?",
+     "back": "El que recae sobre la especie de acto o contrato que se ejecuta o celebra, o sobre la identidad de la cosa. Se discute si produce nulidad absoluta o inexistencia."
+    },
+    {
+     "front": "¿Cuándo vicia el consentimiento el error sustancial (artículo 1454)?",
+     "back": "Cuando la sustancia o calidad esencial del objeto es diversa de lo que se cree, como comprar una barra de plata creyendo que es de oro."
+    },
+    {
+     "front": "¿Qué requisitos tiene la fuerza para viciar el consentimiento?",
+     "back": "Debe ser grave (capaz de producir una impresión fuerte en una persona de sano juicio), injusta y determinante."
+    },
+    {
+     "front": "¿Cuándo vicia el consentimiento el dolo en los actos bilaterales (artículo 1458)?",
+     "back": "Cuando es obra de una de las partes y aparece claramente que sin él no se habría contratado."
+    },
+    {
+     "front": "¿Cuándo hay nulidad absoluta (artículo 1682)?",
+     "back": "Por objeto o causa ilícita, por omisión de requisitos que la ley exige en consideración a la naturaleza del acto, y por actos de absolutamente incapaces."
+    },
+    {
+     "front": "¿En qué plazo se sanea la nulidad absoluta y la relativa?",
+     "back": "La absoluta, por el transcurso de 10 años. La relativa, en 4 años, y además puede ratificarse."
+    },
+    {
+     "front": "¿Cuáles son las fuentes de las obligaciones según el artículo 1437?",
+     "back": "Contrato, cuasicontrato, delito, cuasidelito y la ley."
+    },
+    {
+     "front": "¿Qué es una obligación natural (artículo 1470)?",
+     "back": "La que no confiere acción para exigir su cumplimiento, pero que, cumplida, autoriza para retener lo pagado. Ejemplo: una deuda prescrita."
+    },
+    {
+     "front": "¿Qué diferencia a la condición del plazo?",
+     "back": "La condición es un hecho futuro e incierto; el plazo, un hecho futuro y cierto."
+    },
+    {
+     "front": "¿Qué es una obligación solidaria?",
+     "back": "Aquella en que, habiendo varios deudores o acreedores, cada deudor puede ser obligado a pagar el total y cada acreedor puede exigirlo. La solidaridad debe pactarse expresamente o la establece la ley o el testamento."
+    },
+    {
+     "front": "¿Qué es la causa según el artículo 1467?",
+     "back": "El motivo que induce al acto o contrato. No puede haber obligación sin una causa real y lícita, aunque no es necesario expresarla."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Negocio Jurídico y Teoría General de las Obligaciones",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Pedro compra una barra que cree de oro y es de bronce dorado. Hay error:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Esencial"
+        },
+        {
+         "key": "b",
+         "text": "Sustancial"
+        },
+        {
+         "key": "c",
+         "text": "Accidental"
+        },
+        {
+         "key": "d",
+         "text": "En la persona"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La sustancia de la cosa es distinta de lo que se cree (artículo 1454).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La fuerza que vicia el consentimiento debe ser:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Física solamente"
+        },
+        {
+         "key": "b",
+         "text": "Grave, injusta y determinante"
+        },
+        {
+         "key": "c",
+         "text": "Ejercida solo por la contraparte"
+        },
+        {
+         "key": "d",
+         "text": "Leve"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Grave, injusta y determinante.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un contrato con objeto ilícito adolece de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Nulidad relativa"
+        },
+        {
+         "key": "b",
+         "text": "Nulidad absoluta"
+        },
+        {
+         "key": "c",
+         "text": "Inoponibilidad"
+        },
+        {
+         "key": "d",
+         "text": "Ninguna sanción"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El objeto ilícito produce nulidad absoluta (artículo 1682).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La nulidad relativa se sanea por el transcurso de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 año"
+        },
+        {
+         "key": "b",
+         "text": "4 años"
+        },
+        {
+         "key": "c",
+         "text": "10 años"
+        },
+        {
+         "key": "d",
+         "text": "15 años"
+        }
+       ],
+       "answer": "b",
+       "explanation": "4 años (artículo 1691).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Una deuda prescrita que el deudor paga voluntariamente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Puede recuperarse"
+        },
+        {
+         "key": "b",
+         "text": "No puede repetirse: es una obligación natural"
+        },
+        {
+         "key": "c",
+         "text": "Es nula"
+        },
+        {
+         "key": "d",
+         "text": "Genera intereses"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Autoriza a retener lo pagado (artículo 1470).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica cuándo el dolo vicia el consentimiento en un contrato bilateral y qué ocurre si no cumple esos requisitos.",
+       "options": null,
+       "answer": null,
+       "explanation": "Debe ser obra de una de las partes y determinante: debe aparecer claramente que sin él no se habría contratado (artículo 1458). Si no cumple estos requisitos, no anula el contrato, pero da acción de indemnización de perjuicios contra quienes lo fraguaron o se aprovecharon de él."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Neurología",
+   "cards": [
+    {
+     "front": "¿Qué diferencia a un accidente cerebrovascular isquémico de uno hemorrágico?",
+     "back": "El isquémico (cerca del 80 %) se debe a la obstrucción de una arteria. El hemorrágico, a la rotura de un vaso. Se distinguen con una tomografía sin contraste."
+    },
+    {
+     "front": "¿Cuál es la ventana para la trombolisis intravenosa en el ACV isquémico?",
+     "back": "Hasta 4,5 horas desde el inicio de los síntomas (o la última vez visto sano), si no hay contraindicaciones y la tomografía descarta hemorragia."
+    },
+    {
+     "front": "¿Qué evalúa la escala FAST o similar para reconocer un ACV?",
+     "back": "Cara caída (face), debilidad de un brazo (arm), alteración del habla (speech) y la hora de inicio (time) para consultar de inmediato."
+    },
+    {
+     "front": "¿Qué es una crisis isquémica transitoria (TIA)?",
+     "back": "Un déficit neurológico focal por isquemia que se resuelve sin infarto en las imágenes. Tiene alto riesgo de ACV en los días siguientes."
+    },
+    {
+     "front": "¿Qué signos distinguen una lesión de motoneurona superior?",
+     "back": "Debilidad con espasticidad, hiperreflexia, signo de Babinski y poca atrofia."
+    },
+    {
+     "front": "¿Qué signos distinguen una lesión de motoneurona inferior?",
+     "back": "Debilidad con flacidez, hiporreflexia o arreflexia, atrofia y fasciculaciones."
+    },
+    {
+     "front": "¿Qué es el signo de Babinski?",
+     "back": "La extensión del ortejo mayor al estimular el borde externo de la planta. En adultos indica lesión de la vía piramidal."
+    },
+    {
+     "front": "¿Cuáles son los signos meníngeos?",
+     "back": "Rigidez de nuca, signo de Kernig y signo de Brudzinski. Sugieren meningitis o hemorragia subaracnoidea."
+    },
+    {
+     "front": "¿Qué sugiere una cefalea súbita, la \"peor de la vida\"?",
+     "back": "Una hemorragia subaracnoidea, frecuentemente por rotura de un aneurisma. Requiere tomografía urgente."
+    },
+    {
+     "front": "¿Cuál es la tríada clásica de la enfermedad de Parkinson?",
+     "back": "Temblor de reposo, rigidez y bradicinesia. A esto se suma la inestabilidad postural."
+    },
+    {
+     "front": "¿Qué es un estado epiléptico?",
+     "back": "Una crisis que dura 5 minutos o más, o crisis repetidas sin recuperar la conciencia entre ellas. Es una emergencia; el primer fármaco es una benzodiazepina."
+    },
+    {
+     "front": "¿Qué tiene de característico el síndrome de Guillain-Barré?",
+     "back": "Una debilidad ascendente y simétrica, con arreflexia, a menudo después de una infección. Puede comprometer la respiración."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Neurología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El primer examen ante la sospecha de un ACV agudo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Resonancia con contraste"
+        },
+        {
+         "key": "b",
+         "text": "Tomografía de cerebro sin contraste"
+        },
+        {
+         "key": "c",
+         "text": "Electroencefalograma"
+        },
+        {
+         "key": "d",
+         "text": "Punción lumbar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La tomografía sin contraste es rápida y descarta hemorragia antes de trombolizar.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Hasta cuántas horas desde el inicio se puede hacer trombolisis intravenosa en un ACV isquémico?",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 hora"
+        },
+        {
+         "key": "b",
+         "text": "4,5 horas"
+        },
+        {
+         "key": "c",
+         "text": "12 horas"
+        },
+        {
+         "key": "d",
+         "text": "24 horas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La ventana es de 4,5 horas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Debilidad con hiperreflexia y Babinski indican lesión de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Motoneurona inferior"
+        },
+        {
+         "key": "b",
+         "text": "Motoneurona superior"
+        },
+        {
+         "key": "c",
+         "text": "Unión neuromuscular"
+        },
+        {
+         "key": "d",
+         "text": "Músculo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La hiperreflexia y el Babinski son signos piramidales.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un paciente con cefalea súbita, la peor de su vida, y rigidez de nuca probablemente tiene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Migraña"
+        },
+        {
+         "key": "b",
+         "text": "Cefalea tensional"
+        },
+        {
+         "key": "c",
+         "text": "Hemorragia subaracnoidea"
+        },
+        {
+         "key": "d",
+         "text": "Sinusitis"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Cefalea en trueno con signos meníngeos sugiere hemorragia subaracnoidea.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El primer fármaco en un estado epiléptico es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una benzodiazepina"
+        },
+        {
+         "key": "b",
+         "text": "Paracetamol"
+        },
+        {
+         "key": "c",
+         "text": "Un antipsicótico"
+        },
+        {
+         "key": "d",
+         "text": "Un betabloqueador"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Una benzodiazepina, como lorazepam o midazolam.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Qué diferencias al examen físico esperas entre una lesión de motoneurona superior y una de motoneurona inferior?",
+       "options": null,
+       "answer": null,
+       "explanation": "La superior da debilidad con espasticidad, hiperreflexia, Babinski y poca atrofia. La inferior da debilidad con flacidez, hiporreflexia o arreflexia, atrofia marcada y fasciculaciones."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Nociones de Economía",
+   "cards": [
+    {
+     "front": "¿Qué es el costo de oportunidad?",
+     "back": "El valor de la mejor alternativa a la que se renuncia al tomar una decisión."
+    },
+    {
+     "front": "¿Qué dice la ley de la demanda?",
+     "back": "Manteniendo lo demás constante, cuando sube el precio de un bien, la cantidad demandada baja."
+    },
+    {
+     "front": "¿Qué dice la ley de la oferta?",
+     "back": "Manteniendo lo demás constante, cuando sube el precio, la cantidad ofrecida sube."
+    },
+    {
+     "front": "¿Qué es el precio de equilibrio?",
+     "back": "El precio en que la cantidad demandada es igual a la ofrecida."
+    },
+    {
+     "front": "¿Qué pasa si el Estado fija un precio máximo bajo el equilibrio?",
+     "back": "Se produce escasez: la cantidad demandada supera a la ofrecida, y aparecen filas o mercados negros."
+    },
+    {
+     "front": "¿Qué es la elasticidad precio de la demanda?",
+     "back": "La sensibilidad de la cantidad demandada ante cambios en el precio. Los bienes de primera necesidad, como los medicamentos esenciales, suelen ser inelásticos."
+    },
+    {
+     "front": "¿Qué es una externalidad?",
+     "back": "Un efecto de una actividad sobre terceros que no se refleja en el precio. La contaminación es una externalidad negativa; la vacunación, una positiva."
+    },
+    {
+     "front": "¿Qué es un bien público en sentido económico?",
+     "back": "Un bien no rival (su uso por uno no reduce el de otro) y no excluible (no se puede impedir su uso), como la defensa nacional o el alumbrado público."
+    },
+    {
+     "front": "¿Qué es un monopolio y qué problema genera?",
+     "back": "Un mercado con un solo oferente. Tiende a producir menos y cobrar más que en competencia, lo que reduce el bienestar."
+    },
+    {
+     "front": "¿Qué institución chilena protege la libre competencia?",
+     "back": "La Fiscalía Nacional Económica investiga y el Tribunal de Defensa de la Libre Competencia resuelve (Decreto Ley 211)."
+    },
+    {
+     "front": "¿Qué es la inflación y cómo se mide en Chile?",
+     "back": "El alza sostenida del nivel general de precios. Se mide con el Índice de Precios al Consumidor (IPC), que calcula el INE."
+    },
+    {
+     "front": "¿Qué hace el Banco Central de Chile?",
+     "back": "Es un organismo autónomo de rango constitucional encargado de velar por la estabilidad de la moneda y el normal funcionamiento de los pagos. Usa la tasa de política monetaria."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Nociones de Economía",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Si el Estado fija el precio del arriendo por debajo del equilibrio, se espera:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Exceso de oferta"
+        },
+        {
+         "key": "b",
+         "text": "Escasez de viviendas en arriendo"
+        },
+        {
+         "key": "c",
+         "text": "Que el mercado no cambie"
+        },
+        {
+         "key": "d",
+         "text": "Que bajen las filas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Al precio máximo la cantidad demandada supera a la ofrecida.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una fábrica que contamina un río sin pagar por el daño genera:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Una externalidad positiva"
+        },
+        {
+         "key": "b",
+         "text": "Una externalidad negativa"
+        },
+        {
+         "key": "c",
+         "text": "Un bien público"
+        },
+        {
+         "key": "d",
+         "text": "Un monopolio natural"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Impone un costo a terceros que no se refleja en el precio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El alumbrado público es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Bien privado"
+        },
+        {
+         "key": "b",
+         "text": "Bien público"
+        },
+        {
+         "key": "c",
+         "text": "Bien de lujo"
+        },
+        {
+         "key": "d",
+         "text": "Bien inferior"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es no rival y no excluible.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Qué organismo investiga las conductas contra la libre competencia en Chile?",
+       "options": [
+        {
+         "key": "a",
+         "text": "El SERNAC"
+        },
+        {
+         "key": "b",
+         "text": "La Fiscalía Nacional Económica"
+        },
+        {
+         "key": "c",
+         "text": "El Banco Central"
+        },
+        {
+         "key": "d",
+         "text": "La Contraloría"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Fiscalía Nacional Económica investiga; el Tribunal de Defensa de la Libre Competencia resuelve.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el SERNAC protege a los consumidores."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Qué objetivo tiene el Banco Central de Chile?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Fijar los sueldos"
+        },
+        {
+         "key": "b",
+         "text": "Velar por la estabilidad de la moneda y los pagos"
+        },
+        {
+         "key": "c",
+         "text": "Cobrar impuestos"
+        },
+        {
+         "key": "d",
+         "text": "Administrar las pensiones"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es su objetivo constitucional.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué es el costo de oportunidad usando el ejemplo de estudiar Derecho.",
+       "options": null,
+       "answer": null,
+       "explanation": "El costo de oportunidad de estudiar Derecho es lo que se deja de hacer por estudiar: por ejemplo, el sueldo que se habría ganado trabajando esos años o la otra carrera que se habría estudiado. No es el arancel, sino la mejor alternativa sacrificada."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Normas Comunes a Todo Procedimiento",
+   "cards": [
+    {
+     "front": "¿Dónde están las disposiciones comunes a todo procedimiento?",
+     "back": "En el Libro I del Código de Procedimiento Civil (artículos 1 a 252)."
+    },
+    {
+     "front": "¿Cómo se computan los plazos del Código de Procedimiento Civil?",
+     "back": "Son de días hábiles, es decir, se suspenden durante los feriados, salvo que el tribunal disponga expresamente otra cosa (artículo 66)."
+    },
+    {
+     "front": "¿Qué es un plazo fatal?",
+     "back": "Aquel en que la posibilidad de ejercer el derecho o realizar el acto se extingue al vencimiento, sin necesidad de declaración. En el CPC, los plazos que establece el código son fatales, salvo los para actuaciones del tribunal."
+    },
+    {
+     "front": "¿Qué es la notificación personal?",
+     "back": "La entrega en persona al notificado de copia íntegra de la resolución y de la solicitud. Es la que se usa para la primera notificación al demandado."
+    },
+    {
+     "front": "¿Cuándo procede la notificación del artículo 44?",
+     "back": "Cuando el demandado no es habido en dos días distintos en su habitación o lugar de trabajo, y se acredita que está en el lugar del juicio y cuál es su morada. Se entrega la copia a cualquier persona adulta o se fija en la puerta."
+    },
+    {
+     "front": "¿Cómo se notifican la mayoría de las resoluciones?",
+     "back": "Por el estado diario (artículo 50), que se publica electrónicamente."
+    },
+    {
+     "front": "¿Qué es un incidente?",
+     "back": "Toda cuestión accesoria a un juicio que requiere pronunciamiento especial del tribunal, con audiencia de las partes (artículo 82)."
+    },
+    {
+     "front": "¿Qué es el abandono del procedimiento?",
+     "back": "La sanción que se produce cuando todas las partes que figuran en el juicio han cesado en su prosecución durante seis meses desde la última resolución recaída en gestión útil (artículo 152)."
+    },
+    {
+     "front": "¿Qué es una medida precautoria?",
+     "back": "Una medida para asegurar el resultado de la acción, como el secuestro, el nombramiento de interventor, la retención de bienes y la prohibición de celebrar actos y contratos (artículo 290)."
+    },
+    {
+     "front": "¿Cómo se clasifican las resoluciones judiciales (artículo 158)?",
+     "back": "Sentencias definitivas, sentencias interlocutorias, autos y decretos (providencias o proveídos)."
+    },
+    {
+     "front": "¿Qué es una sentencia definitiva?",
+     "back": "La que pone fin a la instancia resolviendo la cuestión o asunto que ha sido objeto del juicio."
+    },
+    {
+     "front": "¿Qué son las costas?",
+     "back": "Los gastos del juicio: procesales (del tribunal y sus auxiliares) y personales (honorarios de abogados). Por regla general las paga la parte totalmente vencida."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Normas Comunes a Todo Procedimiento",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Los plazos de días del Código de Procedimiento Civil:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Son de días corridos"
+        },
+        {
+         "key": "b",
+         "text": "Se suspenden durante los feriados"
+        },
+        {
+         "key": "c",
+         "text": "Se cuentan en horas"
+        },
+        {
+         "key": "d",
+         "text": "Nunca son fatales"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Son de días hábiles: se suspenden durante los feriados (artículo 66).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La primera notificación al demandado se hace normalmente en forma:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Personal"
+        },
+        {
+         "key": "b",
+         "text": "Por el estado diario"
+        },
+        {
+         "key": "c",
+         "text": "Por cédula"
+        },
+        {
+         "key": "d",
+         "text": "Tácita"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La primera notificación a quien debe ser notificado se hace en forma personal.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El abandono del procedimiento opera cuando las partes no hacen gestiones útiles durante:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 mes"
+        },
+        {
+         "key": "b",
+         "text": "3 meses"
+        },
+        {
+         "key": "c",
+         "text": "6 meses"
+        },
+        {
+         "key": "d",
+         "text": "1 año"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Seis meses (artículo 152).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La resolución que pone fin a la instancia resolviendo la cuestión de fondo es una:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sentencia interlocutoria"
+        },
+        {
+         "key": "b",
+         "text": "Sentencia definitiva"
+        },
+        {
+         "key": "c",
+         "text": "Auto"
+        },
+        {
+         "key": "d",
+         "text": "Decreto"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es una sentencia definitiva (artículo 158).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La mayoría de las resoluciones se notifican:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Personalmente"
+        },
+        {
+         "key": "b",
+         "text": "Por el estado diario"
+        },
+        {
+         "key": "c",
+         "text": "Por avisos en un diario"
+        },
+        {
+         "key": "d",
+         "text": "Por carta certificada"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Por el estado diario (artículo 50).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica cuándo procede la notificación del artículo 44 y cómo se realiza.",
+       "options": null,
+       "answer": null,
+       "explanation": "Procede cuando el notificado no es habido en su habitación o en el lugar donde ejerce su actividad en dos días distintos, y se acredita que está en el lugar del juicio y cuál es su morada. El tribunal ordena la notificación y el receptor entrega la copia a cualquier persona adulta del domicilio o, si no hay nadie, la fija en la puerta, y envía después una carta certificada avisando."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Obstetricia y Ginecología",
+   "cards": [
+    {
+     "front": "¿Cómo se calcula la fecha probable de parto con la regla de Naegele?",
+     "back": "Al primer día de la última menstruación se le suman 7 días, se le restan 3 meses y se le suma un año."
+    },
+    {
+     "front": "¿Cuánto dura un embarazo de término?",
+     "back": "Entre las 37 y 41 semanas y 6 días."
+    },
+    {
+     "front": "¿Qué es la preeclampsia?",
+     "back": "Hipertensión que aparece después de las 20 semanas de embarazo con proteinuria o daño de órganos (plaquetas bajas, alteración hepática o renal, síntomas neurológicos)."
+    },
+    {
+     "front": "¿Qué fármaco previene las convulsiones en la preeclampsia grave?",
+     "back": "El sulfato de magnesio."
+    },
+    {
+     "front": "¿Cuál es el tratamiento definitivo de la preeclampsia?",
+     "back": "La interrupción del embarazo (el parto); el momento depende de la gravedad y la edad gestacional."
+    },
+    {
+     "front": "¿Qué es un embarazo ectópico y cuál es su localización más frecuente?",
+     "back": "La implantación fuera de la cavidad uterina, casi siempre en la trompa. Da dolor, sangrado y atraso menstrual, y puede romperse y causar shock."
+    },
+    {
+     "front": "¿Qué diferencia a la placenta previa del desprendimiento prematuro de placenta?",
+     "back": "La previa sangra rojo, sin dolor y con útero blando. El desprendimiento da dolor intenso, útero duro (hipertónico) y sufrimiento fetal."
+    },
+    {
+     "front": "¿Cuál es la principal causa de hemorragia posparto?",
+     "back": "La inercia uterina: el útero no se contrae bien después del parto."
+    },
+    {
+     "front": "¿Qué tamizaje de cáncer cervicouterino se hace en Chile?",
+     "back": "El PAP (Papanicolaou) y, cada vez más, el test de VPH, en mujeres de 25 a 64 años."
+    },
+    {
+     "front": "¿Qué virus causa la mayoría de los cánceres de cuello uterino?",
+     "back": "El virus papiloma humano de alto riesgo, sobre todo los tipos 16 y 18. La vacuna se aplica en el colegio."
+    },
+    {
+     "front": "¿Qué es el síndrome de ovario poliquístico?",
+     "back": "Un trastorno con al menos dos de tres: ciclos irregulares o anovulación, signos de hiperandrogenismo y ovarios de aspecto poliquístico en la ecografía (criterios de Rotterdam)."
+    },
+    {
+     "front": "¿Qué es la menopausia?",
+     "back": "El cese definitivo de las menstruaciones por agotamiento folicular, diagnosticado tras 12 meses de amenorrea. En promedio ocurre cerca de los 50 años."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Obstetricia y Ginecología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La última menstruación empezó el 10 de marzo. Según Naegele, la fecha probable de parto es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 de diciembre"
+        },
+        {
+         "key": "b",
+         "text": "17 de diciembre"
+        },
+        {
+         "key": "c",
+         "text": "3 de diciembre"
+        },
+        {
+         "key": "d",
+         "text": "17 de noviembre"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se suman 7 días, se restan 3 meses y se suma un año.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "10 de marzo + 7 días = 17 de marzo; menos 3 meses = 17 de diciembre."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El fármaco que previene las convulsiones en la preeclampsia grave es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Diazepam"
+        },
+        {
+         "key": "b",
+         "text": "Sulfato de magnesio"
+        },
+        {
+         "key": "c",
+         "text": "Fenitoína"
+        },
+        {
+         "key": "d",
+         "text": "Labetalol"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El sulfato de magnesio.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el labetalol baja la presión, pero no previene las convulsiones."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Sangrado rojo indoloro en el tercer trimestre con útero blando sugiere:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Desprendimiento de placenta"
+        },
+        {
+         "key": "b",
+         "text": "Placenta previa"
+        },
+        {
+         "key": "c",
+         "text": "Rotura uterina"
+        },
+        {
+         "key": "d",
+         "text": "Parto prematuro"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La placenta previa sangra sin dolor.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La causa más frecuente de hemorragia posparto es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Desgarro del canal"
+        },
+        {
+         "key": "b",
+         "text": "Inercia uterina"
+        },
+        {
+         "key": "c",
+         "text": "Retención de placenta"
+        },
+        {
+         "key": "d",
+         "text": "Coagulopatía"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La inercia uterina.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La mayoría de los cánceres cervicouterinos se deben al:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Virus herpes"
+        },
+        {
+         "key": "b",
+         "text": "Virus papiloma humano"
+        },
+        {
+         "key": "c",
+         "text": "VIH"
+        },
+        {
+         "key": "d",
+         "text": "Citomegalovirus"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El VPH de alto riesgo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Una mujer con atraso menstrual, dolor abdominal y sangrado escaso tiene test de embarazo positivo. ¿Qué diagnóstico debes descartar primero y por qué?",
+       "options": null,
+       "answer": null,
+       "explanation": "Un embarazo ectópico, porque puede romperse y causar una hemorragia interna con shock. Se estudia con ecografía transvaginal y β-hCG cuantitativa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Oftalmología",
+   "cards": [
+    {
+     "front": "¿Qué diferencia la conjuntivitis bacteriana de la viral?",
+     "back": "La bacteriana tiene secreción purulenta y pegajosa. La viral tiene secreción acuosa, adenopatía preauricular y es muy contagiosa (adenovirus)."
+    },
+    {
+     "front": "¿Qué sugiere un ojo rojo con dolor intenso, visión borrosa, halos y pupila en midriasis media?",
+     "back": "Un glaucoma agudo de ángulo cerrado, una urgencia oftalmológica."
+    },
+    {
+     "front": "¿Qué es el glaucoma crónico de ángulo abierto?",
+     "back": "Una neuropatía óptica progresiva, generalmente con presión intraocular elevada, que daña el campo visual periférico sin síntomas hasta etapas avanzadas."
+    },
+    {
+     "front": "¿Qué es la catarata?",
+     "back": "La opacidad del cristalino. Causa visión borrosa progresiva y se trata con cirugía, que tiene garantía GES."
+    },
+    {
+     "front": "¿Qué es la retinopatía diabética y cómo se pesquisa?",
+     "back": "El daño de los vasos de la retina por la diabetes. Se pesquisa con fondo de ojo periódico, porque al inicio no da síntomas."
+    },
+    {
+     "front": "¿Qué sugiere ver \"una cortina\" que tapa parte de la visión con destellos y moscas volantes?",
+     "back": "Un desprendimiento de retina, que requiere evaluación urgente."
+    },
+    {
+     "front": "¿Qué es la miopía y cómo se corrige?",
+     "back": "El ojo enfoca las imágenes delante de la retina y la visión lejana es borrosa. Se corrige con lentes divergentes (negativos)."
+    },
+    {
+     "front": "¿Qué es la hipermetropía?",
+     "back": "El ojo enfoca detrás de la retina; cuesta ver de cerca. Se corrige con lentes convergentes (positivos)."
+    },
+    {
+     "front": "¿Qué es la presbicia?",
+     "back": "La pérdida de la capacidad de acomodación del cristalino con la edad, desde los 40 años, que dificulta ver de cerca."
+    },
+    {
+     "front": "¿Qué hacer ante una quemadura química del ojo?",
+     "back": "Irrigar de inmediato y en abundancia con agua o suero por al menos 15 a 30 minutos, antes de cualquier otra cosa."
+    },
+    {
+     "front": "¿Qué indica un defecto pupilar aferente relativo (pupila de Marcus Gunn)?",
+     "back": "Una lesión del nervio óptico o de la retina de ese ojo: al pasar la luz al ojo enfermo, ambas pupilas se dilatan."
+    },
+    {
+     "front": "¿Qué es el estrabismo y por qué se trata temprano en niños?",
+     "back": "La desviación de un ojo. Se trata temprano porque puede causar ambliopía (ojo flojo), que solo se corrige en la infancia."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Oftalmología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Ojo rojo doloroso, visión borrosa, halos y pupila en midriasis media sugieren:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Conjuntivitis viral"
+        },
+        {
+         "key": "b",
+         "text": "Glaucoma agudo de ángulo cerrado"
+        },
+        {
+         "key": "c",
+         "text": "Hemorragia subconjuntival"
+        },
+        {
+         "key": "d",
+         "text": "Orzuelo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es el cuadro típico del glaucoma agudo, una urgencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una conjuntivitis con secreción acuosa y adenopatía preauricular es probablemente:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Bacteriana"
+        },
+        {
+         "key": "b",
+         "text": "Viral"
+        },
+        {
+         "key": "c",
+         "text": "Alérgica"
+        },
+        {
+         "key": "d",
+         "text": "Química"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La secreción acuosa y la adenopatía preauricular sugieren adenovirus.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un paciente refiere destellos, moscas volantes y una sombra como cortina. Debe:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Esperar a que pase"
+        },
+        {
+         "key": "b",
+         "text": "Ser evaluado de urgencia por posible desprendimiento de retina"
+        },
+        {
+         "key": "c",
+         "text": "Usar lágrimas artificiales"
+        },
+        {
+         "key": "d",
+         "text": "Cambiar sus lentes"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la tríada de un desprendimiento de retina.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Ante una quemadura química del ojo, lo primero es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Poner un parche"
+        },
+        {
+         "key": "b",
+         "text": "Irrigar abundantemente"
+        },
+        {
+         "key": "c",
+         "text": "Aplicar corticoides"
+        },
+        {
+         "key": "d",
+         "text": "Pedir una tomografía"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Irrigar de inmediato limita el daño.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La miopía se corrige con lentes:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Convergentes"
+        },
+        {
+         "key": "b",
+         "text": "Divergentes"
+        },
+        {
+         "key": "c",
+         "text": "Bifocales siempre"
+        },
+        {
+         "key": "d",
+         "text": "Prismáticos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Lentes divergentes o negativos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Por qué un paciente diabético sin molestias visuales necesita fondo de ojo periódico?",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque la retinopatía diabética no da síntomas hasta etapas avanzadas, cuando ya puede haber pérdida de visión. Detectarla temprano permite tratarla (con láser o antiangiogénicos) antes del daño."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Otorrinolaringología",
+   "cards": [
+    {
+     "front": "¿Qué muestra la otoscopia en una otitis media aguda?",
+     "back": "Un tímpano abombado, rojo y opaco, con poca movilidad. Es más frecuente en niños, a menudo tras un resfrío."
+    },
+    {
+     "front": "¿Qué diferencia a la otitis externa de la otitis media?",
+     "back": "La externa afecta el conducto auditivo: duele al traccionar el pabellón o presionar el trago, y es común tras bañarse. La media afecta el oído medio, detrás del tímpano."
+    },
+    {
+     "front": "¿Qué diferencia a una hipoacusia de conducción de una sensorioneural?",
+     "back": "La de conducción se debe a un problema del oído externo o medio (tapón, otitis). La sensorioneural, del oído interno o el nervio (presbiacusia, ruido)."
+    },
+    {
+     "front": "¿Qué indica la prueba de Rinne?",
+     "back": "Compara la conducción aérea con la ósea. Normal (positivo): se oye mejor por vía aérea. Si se oye mejor por vía ósea, sugiere hipoacusia de conducción en ese oído."
+    },
+    {
+     "front": "¿Qué indica la prueba de Weber?",
+     "back": "El diapasón en la línea media del cráneo se lateraliza al oído enfermo en la hipoacusia de conducción y al oído sano en la sensorioneural."
+    },
+    {
+     "front": "¿Qué es el vértigo posicional paroxístico benigno?",
+     "back": "Un vértigo breve, de segundos, al cambiar la posición de la cabeza, por otolitos sueltos en un canal semicircular. Se diagnostica con la maniobra de Dix-Hallpike y se trata con la de Epley."
+    },
+    {
+     "front": "¿Qué caracteriza a la enfermedad de Ménière?",
+     "back": "Crisis de vértigo de minutos a horas, con hipoacusia sensorioneural fluctuante, tinnitus y plenitud ótica."
+    },
+    {
+     "front": "¿Cuándo sospechar una sinusitis bacteriana en vez de viral?",
+     "back": "Síntomas por más de 10 días sin mejorar, empeoramiento después de una mejoría inicial, o fiebre alta con secreción purulenta al inicio."
+    },
+    {
+     "front": "¿Qué criterios de Centor orientan a una faringoamigdalitis estreptocócica?",
+     "back": "Fiebre, exudado amigdalino, adenopatías cervicales anteriores dolorosas y ausencia de tos."
+    },
+    {
+     "front": "¿Cuál es el sitio más frecuente de una epistaxis?",
+     "back": "El área de Kiesselbach, en la parte anterior del tabique nasal."
+    },
+    {
+     "front": "¿Qué hacer ante una disfonía que dura más de 3 semanas en un fumador?",
+     "back": "Examinar la laringe (laringoscopía) para descartar un cáncer de laringe."
+    },
+    {
+     "front": "¿Qué es el colesteatoma?",
+     "back": "Una acumulación de epitelio escamoso en el oído medio que destruye estructuras vecinas. Da otorrea fétida crónica y requiere cirugía."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Otorrinolaringología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un niño con fiebre y otalgia tiene un tímpano rojo y abombado. El diagnóstico es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Otitis externa"
+        },
+        {
+         "key": "b",
+         "text": "Otitis media aguda"
+        },
+        {
+         "key": "c",
+         "text": "Tapón de cerumen"
+        },
+        {
+         "key": "d",
+         "text": "Colesteatoma"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Tímpano rojo y abombado es otitis media aguda.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "En la prueba de Weber, el sonido se lateraliza al oído izquierdo, que tiene un tapón de cerumen. Esto indica:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hipoacusia sensorioneural izquierda"
+        },
+        {
+         "key": "b",
+         "text": "Hipoacusia de conducción izquierda"
+        },
+        {
+         "key": "c",
+         "text": "Audición normal"
+        },
+        {
+         "key": "d",
+         "text": "Hipoacusia sensorioneural derecha"
+        }
+       ],
+       "answer": "b",
+       "explanation": "En la hipoacusia de conducción, Weber se lateraliza al oído enfermo.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Vértigo de segundos al darse vuelta en la cama sugiere:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Enfermedad de Ménière"
+        },
+        {
+         "key": "b",
+         "text": "Neuritis vestibular"
+        },
+        {
+         "key": "c",
+         "text": "Vértigo posicional paroxístico benigno"
+        },
+        {
+         "key": "d",
+         "text": "ACV"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Es breve y gatillado por cambios de posición.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el Ménière dura minutos a horas y trae hipoacusia y tinnitus."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Cuál NO es un criterio de Centor?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Fiebre"
+        },
+        {
+         "key": "b",
+         "text": "Exudado amigdalino"
+        },
+        {
+         "key": "c",
+         "text": "Tos"
+        },
+        {
+         "key": "d",
+         "text": "Adenopatías cervicales anteriores"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El criterio es la ausencia de tos; la tos orienta a una causa viral.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La mayoría de las epistaxis se originan en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El cornete inferior"
+        },
+        {
+         "key": "b",
+         "text": "El área de Kiesselbach"
+        },
+        {
+         "key": "c",
+         "text": "La arteria esfenopalatina"
+        },
+        {
+         "key": "d",
+         "text": "El seno maxilar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El área de Kiesselbach, en el tabique anterior.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Cuándo sospecharías que una sinusitis es bacteriana y no viral?",
+       "options": null,
+       "answer": null,
+       "explanation": "Si los síntomas duran más de 10 días sin mejorar, si empeoran después de una mejoría inicial (doble empeoramiento) o si al inicio hay fiebre alta con secreción purulenta y dolor facial por 3 o 4 días."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Parte Especial del Derecho Penal",
+   "cards": [
+    {
+     "front": "¿Qué es el homicidio simple (artículo 391 N.° 2)?",
+     "back": "Matar a otro sin que concurran las circunstancias del parricidio, femicidio, infanticidio u homicidio calificado."
+    },
+    {
+     "front": "¿Qué circunstancias califican el homicidio (artículo 391 N.° 1)?",
+     "back": "Alevosía, premio o promesa remuneratoria, veneno, ensañamiento y premeditación conocida."
+    },
+    {
+     "front": "¿Qué es el femicidio en el Código Penal tras la Ley 21.212?",
+     "back": "El homicidio de una mujer por quien es o ha sido su cónyuge o conviviente, o con quien tiene o ha tenido un hijo en común, y también el cometido en razón de su género."
+    },
+    {
+     "front": "¿Qué diferencia al hurto del robo?",
+     "back": "El hurto es la apropiación de una cosa mueble ajena sin la voluntad de su dueño, con ánimo de lucro y sin violencia, intimidación ni fuerza en las cosas. El robo incluye violencia, intimidación o fuerza en las cosas."
+    },
+    {
+     "front": "¿Qué es la estafa?",
+     "back": "Un fraude en que, mediante engaño, se induce a error a otro, que realiza una disposición patrimonial que le causa perjuicio."
+    },
+    {
+     "front": "¿Cómo se clasifican las lesiones en el Código Penal?",
+     "back": "Gravísimas (artículo 397 N.° 1), simplemente graves (más de 30 días de enfermedad o incapacidad), menos graves (artículo 399) y leves (artículo 494 N.° 5)."
+    },
+    {
+     "front": "¿Qué es la violación según el artículo 361?",
+     "back": "El acceso carnal por vía vaginal, anal o bucal a una persona mayor de 14 años usando fuerza o intimidación, cuando está privada de sentido o incapaz de oponerse, o abusando de su enajenación mental."
+    },
+    {
+     "front": "¿Qué ocurre si la víctima es menor de 14 años?",
+     "back": "Es violación de menor de 14 años (artículo 362) aunque no concurran fuerza ni las otras circunstancias."
+    },
+    {
+     "front": "¿Qué es la receptación (artículo 456 bis A)?",
+     "back": "Tener en su poder, transportar, comprar o vender especies hurtadas o robadas sabiendo o no pudiendo menos que conocer su origen."
+    },
+    {
+     "front": "¿Qué es el cohecho?",
+     "back": "El delito del empleado público que solicita o acepta un beneficio económico para realizar u omitir actos de su cargo, y del particular que se lo ofrece o da (soborno)."
+    },
+    {
+     "front": "¿Qué es la malversación de caudales públicos?",
+     "back": "La sustracción o el uso indebido de fondos o efectos públicos por el empleado que los tiene a su cargo."
+    },
+    {
+     "front": "¿Qué ley regula los delitos de drogas?",
+     "back": "La Ley 20.000, que sanciona el tráfico, la elaboración y otras conductas."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Parte Especial del Derecho Penal",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Matar a otro con veneno es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Homicidio simple"
+        },
+        {
+         "key": "b",
+         "text": "Homicidio calificado"
+        },
+        {
+         "key": "c",
+         "text": "Parricidio"
+        },
+        {
+         "key": "d",
+         "text": "Lesiones gravísimas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El veneno es una circunstancia que califica el homicidio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Sacar una billetera del bolso de otro sin que lo note es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Robo con violencia"
+        },
+        {
+         "key": "b",
+         "text": "Hurto"
+        },
+        {
+         "key": "c",
+         "text": "Estafa"
+        },
+        {
+         "key": "d",
+         "text": "Apropiación indebida"
+        }
+       ],
+       "answer": "b",
+       "explanation": "No hay violencia, intimidación ni fuerza.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Romper una ventana para entrar a una casa y llevarse un televisor es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hurto"
+        },
+        {
+         "key": "b",
+         "text": "Robo con fuerza en las cosas"
+        },
+        {
+         "key": "c",
+         "text": "Receptación"
+        },
+        {
+         "key": "d",
+         "text": "Daños"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La fractura de una ventana es fuerza en las cosas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Comprar un celular sabiendo que es robado constituye:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hurto"
+        },
+        {
+         "key": "b",
+         "text": "Receptación"
+        },
+        {
+         "key": "c",
+         "text": "Estafa"
+        },
+        {
+         "key": "d",
+         "text": "Ningún delito"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 456 bis A.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un funcionario que pide dinero para aprobar un permiso comete:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Malversación"
+        },
+        {
+         "key": "b",
+         "text": "Cohecho"
+        },
+        {
+         "key": "c",
+         "text": "Fraude al fisco"
+        },
+        {
+         "key": "d",
+         "text": "Prevaricación"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es cohecho del empleado público.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica los elementos de la estafa con un ejemplo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Engaño, error en la víctima, disposición patrimonial y perjuicio, unidos por causalidad. Ejemplo: alguien publica un auto que no existe, la víctima cree que es real (error), transfiere la reserva (disposición) y pierde su dinero (perjuicio)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Parte General del Derecho Penal",
+   "cards": [
+    {
+     "front": "¿Cuáles son los elementos del delito en la teoría del delito?",
+     "back": "Acción (u omisión), típica, antijurídica y culpable. Algunos autores agregan la punibilidad."
+    },
+    {
+     "front": "¿Qué es la tipicidad?",
+     "back": "La adecuación de la conducta a la descripción de un delito en la ley."
+    },
+    {
+     "front": "¿Qué diferencia al dolo directo del dolo eventual?",
+     "back": "En el directo el autor quiere el resultado. En el eventual se lo representa como posible y lo acepta o le es indiferente."
+    },
+    {
+     "front": "¿Qué diferencia al dolo eventual de la culpa consciente?",
+     "back": "En ambos el autor prevé el resultado. En el dolo eventual lo acepta; en la culpa consciente confía en que no ocurrirá."
+    },
+    {
+     "front": "¿Cuáles son los requisitos de la legítima defensa propia (artículo 10 N.° 4)?",
+     "back": "Agresión ilegítima, necesidad racional del medio empleado para impedirla o repelerla y falta de provocación suficiente por parte de quien se defiende."
+    },
+    {
+     "front": "¿Qué es una causal de justificación?",
+     "back": "Una circunstancia que hace lícita una conducta típica, como la legítima defensa, el estado de necesidad justificante o el cumplimiento de un deber."
+    },
+    {
+     "front": "¿Qué es una causal de exculpación?",
+     "back": "Una circunstancia en que la conducta sigue siendo antijurídica, pero no se le puede reprochar al autor, como el miedo insuperable o el estado de necesidad exculpante."
+    },
+    {
+     "front": "¿Qué etapas del iter criminis distingue el artículo 7 del Código Penal?",
+     "back": "Tentativa, frustración y consumación."
+    },
+    {
+     "front": "¿Qué diferencia a la tentativa de la frustración?",
+     "back": "En la tentativa el autor da principio a la ejecución por hechos directos, pero faltan uno o más para completarla. En la frustración pone de su parte todo lo necesario para que el delito se consume, y no se verifica por causas independientes de su voluntad."
+    },
+    {
+     "front": "¿Quiénes son autores según el artículo 15 del Código Penal?",
+     "back": "Los que toman parte inmediata y directa en la ejecución, los que fuerzan o inducen directamente a otro a ejecutarlo y los que, concertados, facilitan los medios o lo presencian sin tomar parte inmediata."
+    },
+    {
+     "front": "¿Cómo se rige la responsabilidad penal de los adolescentes?",
+     "back": "Por la Ley 20.084, para quienes tenían entre 14 y 17 años al momento del delito. Los menores de 14 no son penalmente responsables."
+    },
+    {
+     "front": "¿Qué es el error de prohibición?",
+     "back": "El error sobre la ilicitud de la conducta: el autor cree que actúa conforme a derecho. Si es invencible excluye la culpabilidad; si es vencible puede atenuar la pena."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Parte General del Derecho Penal",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿Cuál NO es requisito de la legítima defensa propia?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Agresión ilegítima"
+        },
+        {
+         "key": "b",
+         "text": "Necesidad racional del medio"
+        },
+        {
+         "key": "c",
+         "text": "Falta de provocación suficiente"
+        },
+        {
+         "key": "d",
+         "text": "Que el agresor sea mayor de edad"
+        }
+       ],
+       "answer": "d",
+       "explanation": "La edad del agresor no es requisito.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un conductor ve gente en la vereda y acelera pensando \"si alguno muere, me da lo mismo\". Actúa con:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dolo directo"
+        },
+        {
+         "key": "b",
+         "text": "Dolo eventual"
+        },
+        {
+         "key": "c",
+         "text": "Culpa consciente"
+        },
+        {
+         "key": "d",
+         "text": "Caso fortuito"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se representa el resultado y lo acepta.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un sujeto dispara a su víctima, que sobrevive solo porque llega una ambulancia a tiempo. El delito está:",
+       "options": [
+        {
+         "key": "a",
+         "text": "En tentativa"
+        },
+        {
+         "key": "b",
+         "text": "Frustrado"
+        },
+        {
+         "key": "c",
+         "text": "Consumado"
+        },
+        {
+         "key": "d",
+         "text": "En actos preparatorios"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Puso de su parte todo lo necesario y el resultado no se produjo por causas ajenas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La legítima defensa es una causal de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Exculpación"
+        },
+        {
+         "key": "b",
+         "text": "Justificación"
+        },
+        {
+         "key": "c",
+         "text": "Inimputabilidad"
+        },
+        {
+         "key": "d",
+         "text": "Extinción de la responsabilidad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Hace lícita la conducta.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un joven de 16 años que comete un delito se rige por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El Código Penal como un adulto"
+        },
+        {
+         "key": "b",
+         "text": "La Ley 20.084"
+        },
+        {
+         "key": "c",
+         "text": "Ninguna ley: es inimputable"
+        },
+        {
+         "key": "d",
+         "text": "La Ley 18.216"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Ley 20.084 de responsabilidad penal adolescente.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre dolo eventual y culpa consciente con un ejemplo.",
+       "options": null,
+       "answer": null,
+       "explanation": "En ambos el autor prevé el resultado. En el dolo eventual lo acepta: un conductor que corre a alta velocidad frente a un colegio pensando \"si atropello a alguien, que pase\". En la culpa consciente confía en evitarlo: el mismo conductor cree que, por su habilidad, no atropellará a nadie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Pediatría y Cirugía Infantil",
+   "cards": [
+    {
+     "front": "¿Cuánto peso pierde un recién nacido en los primeros días y cuándo lo recupera?",
+     "back": "Hasta cerca del 7 a 10 % de su peso de nacimiento, y lo recupera alrededor de los 10 a 14 días."
+    },
+    {
+     "front": "¿A qué edad se esperan los hitos motores gruesos básicos?",
+     "back": "Sostén cefálico a los 3 meses, sentarse sin apoyo a los 6 a 8, gatear cerca de los 9 y caminar solo entre los 12 y 18 meses."
+    },
+    {
+     "front": "¿Hasta qué edad se recomienda la lactancia materna exclusiva?",
+     "back": "Hasta los 6 meses, y luego complementada con otros alimentos hasta los 2 años o más."
+    },
+    {
+     "front": "¿Cuál es la causa más frecuente de bronquiolitis?",
+     "back": "El virus respiratorio sincicial, en menores de 2 años, sobre todo en invierno."
+    },
+    {
+     "front": "¿Qué evalúa la puntuación de Apgar?",
+     "back": "La frecuencia cardíaca, el esfuerzo respiratorio, el tono muscular, la irritabilidad refleja y el color, al minuto y a los 5 minutos de vida."
+    },
+    {
+     "front": "¿Cuándo una ictericia neonatal es patológica?",
+     "back": "Si aparece en las primeras 24 horas, sube muy rápido, supera los niveles para la edad en horas, dura más de 2 semanas o tiene bilirrubina directa elevada."
+    },
+    {
+     "front": "¿Cómo se maneja una deshidratación leve a moderada por diarrea en un niño?",
+     "back": "Con sales de rehidratación oral en pequeñas cantidades frecuentes, manteniendo la alimentación."
+    },
+    {
+     "front": "¿Qué es la estenosis hipertrófica del píloro?",
+     "back": "El engrosamiento del músculo pilórico en lactantes de 2 a 8 semanas. Da vómitos explosivos no biliosos después de comer y alcalosis metabólica hipoclorémica."
+    },
+    {
+     "front": "¿Qué es la invaginación intestinal?",
+     "back": "La introducción de un segmento del intestino en el siguiente, típica entre los 6 meses y los 2 años. Da dolor cólico intermitente, vómitos y deposiciones \"en jalea de grosella\"."
+    },
+    {
+     "front": "¿Qué sugieren vómitos biliosos en un recién nacido?",
+     "back": "Una obstrucción intestinal, como la malrotación con vólvulo, que es una urgencia quirúrgica."
+    },
+    {
+     "front": "¿Cuáles son las convulsiones febriles simples?",
+     "back": "Crisis generalizadas, de menos de 15 minutos, una sola en 24 horas, en niños de 6 meses a 5 años con fiebre y sin infección del sistema nervioso."
+    },
+    {
+     "front": "¿Qué protege la vacuna hexavalente del calendario chileno?",
+     "back": "Difteria, tétanos, tos convulsiva, poliomielitis, Haemophilus influenzae tipo b y hepatitis B."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Pediatría y Cirugía Infantil",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "¿A qué edad camina solo la mayoría de los niños?",
+       "options": [
+        {
+         "key": "a",
+         "text": "6 a 9 meses"
+        },
+        {
+         "key": "b",
+         "text": "12 a 18 meses"
+        },
+        {
+         "key": "c",
+         "text": "24 a 30 meses"
+        },
+        {
+         "key": "d",
+         "text": "36 meses"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Entre los 12 y 18 meses.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un lactante de 4 semanas tiene vómitos explosivos no biliosos después de cada comida. Sospechas:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Reflujo fisiológico"
+        },
+        {
+         "key": "b",
+         "text": "Estenosis hipertrófica del píloro"
+        },
+        {
+         "key": "c",
+         "text": "Invaginación"
+        },
+        {
+         "key": "d",
+         "text": "Gastroenteritis"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Edad y vómitos explosivos no biliosos son típicos de la estenosis pilórica.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un niño de 1 año con dolor cólico intermitente y deposiciones en jalea de grosella probablemente tiene:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Apendicitis"
+        },
+        {
+         "key": "b",
+         "text": "Invaginación intestinal"
+        },
+        {
+         "key": "c",
+         "text": "Gastroenteritis viral"
+        },
+        {
+         "key": "d",
+         "text": "Constipación"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es la presentación clásica de la invaginación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Qué ictericia neonatal es patológica?",
+       "options": [
+        {
+         "key": "a",
+         "text": "La que aparece al tercer día"
+        },
+        {
+         "key": "b",
+         "text": "La que aparece en las primeras 24 horas"
+        },
+        {
+         "key": "c",
+         "text": "La leve que desaparece a la semana"
+        },
+        {
+         "key": "d",
+         "text": "La de un niño amamantado sin otros síntomas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La ictericia de las primeras 24 horas sugiere hemólisis u otra causa patológica.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El agente más frecuente de la bronquiolitis es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Rinovirus"
+        },
+        {
+         "key": "b",
+         "text": "Virus respiratorio sincicial"
+        },
+        {
+         "key": "c",
+         "text": "Neumococo"
+        },
+        {
+         "key": "d",
+         "text": "Mycoplasma"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El virus respiratorio sincicial.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Por qué los vómitos biliosos en un recién nacido son una urgencia?",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque la bilis indica una obstrucción después de la ampolla de Vater. La causa más grave es la malrotación con vólvulo, que puede necrosar todo el intestino medio en horas, así que requiere estudio y cirugía urgentes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Pensamiento Crítico",
+   "cards": [
+    {
+     "front": "¿Qué es un argumento?",
+     "back": "Un conjunto de afirmaciones (premisas) que se ofrecen como razones para aceptar otra (la conclusión)."
+    },
+    {
+     "front": "¿Qué diferencia a un argumento deductivo de uno inductivo?",
+     "back": "En el deductivo, si las premisas son verdaderas, la conclusión lo es necesariamente. En el inductivo, las premisas solo hacen probable la conclusión."
+    },
+    {
+     "front": "¿Qué es un argumento válido y uno sólido?",
+     "back": "Válido: la conclusión se sigue de las premisas, aunque estas sean falsas. Sólido: válido y con premisas verdaderas."
+    },
+    {
+     "front": "¿Qué es la falacia ad hominem?",
+     "back": "Atacar a la persona en vez de su argumento: \"no le creas, es abogado\"."
+    },
+    {
+     "front": "¿Qué es la falacia del hombre de paja?",
+     "back": "Deformar el argumento del otro para refutar una versión más débil que la que defendió."
+    },
+    {
+     "front": "¿Qué es la falacia de autoridad?",
+     "back": "Dar por cierto algo solo porque lo dice alguien con prestigio, sobre todo fuera de su área de conocimiento."
+    },
+    {
+     "front": "¿Qué es la falacia post hoc?",
+     "back": "Concluir que algo causó otra cosa solo porque ocurrió antes: \"me vacuné y después me resfrié, la vacuna me resfrió\"."
+    },
+    {
+     "front": "¿Qué es un falso dilema?",
+     "back": "Presentar solo dos opciones cuando existen más: \"o estás conmigo o contra mí\"."
+    },
+    {
+     "front": "¿Qué es la falacia de pendiente resbaladiza?",
+     "back": "Afirmar sin pruebas que un primer paso llevará inevitablemente a una cadena de consecuencias extremas."
+    },
+    {
+     "front": "¿Qué es la falacia genética?",
+     "back": "Juzgar una idea por su origen y no por su contenido: rechazarla por quién la propuso o dónde surgió."
+    },
+    {
+     "front": "¿Qué es el sesgo de confirmación?",
+     "back": "La tendencia a buscar, interpretar y recordar la información que confirma lo que ya creemos y a ignorar la que lo contradice."
+    },
+    {
+     "front": "¿Qué preguntas sirven para evaluar una fuente?",
+     "back": "¿Quién la escribe y con qué experiencia? ¿Qué evidencia ofrece? ¿Tiene conflictos de interés? ¿Es reciente? ¿Otras fuentes independientes dicen lo mismo?"
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Pensamiento Crítico",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "\"No hay que hacerle caso a su propuesta de reforma: es de otro partido.\" Es una falacia:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Post hoc"
+        },
+        {
+         "key": "b",
+         "text": "Ad hominem"
+        },
+        {
+         "key": "c",
+         "text": "Falso dilema"
+        },
+        {
+         "key": "d",
+         "text": "Pendiente resbaladiza"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ataca a quien propone y no a la propuesta.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "\"Si permitimos que los estudiantes usen calculadora, después no sabrán sumar y el país se hundirá.\" Es una falacia:",
+       "options": [
+        {
+         "key": "a",
+         "text": "De autoridad"
+        },
+        {
+         "key": "b",
+         "text": "Pendiente resbaladiza"
+        },
+        {
+         "key": "c",
+         "text": "Hombre de paja"
+        },
+        {
+         "key": "d",
+         "text": "Genética"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Encadena consecuencias extremas sin pruebas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "\"Todos los mamíferos vuelan. El perro es mamífero. Luego, el perro vuela.\" El argumento es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Válido y sólido"
+        },
+        {
+         "key": "b",
+         "text": "Válido pero no sólido"
+        },
+        {
+         "key": "c",
+         "text": "Inválido y sólido"
+        },
+        {
+         "key": "d",
+         "text": "Inductivo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La conclusión se sigue de las premisas (válido), pero una premisa es falsa (no sólido).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "\"Desde que se instaló la antena empezaron mis dolores de cabeza; la antena los causa.\" Es una falacia:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Post hoc"
+        },
+        {
+         "key": "b",
+         "text": "Ad hominem"
+        },
+        {
+         "key": "c",
+         "text": "De autoridad"
+        },
+        {
+         "key": "d",
+         "text": "Falso dilema"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Supone causalidad solo por el orden temporal.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Buscar solo las noticias que confirman lo que uno ya piensa es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Pensamiento crítico"
+        },
+        {
+         "key": "b",
+         "text": "Sesgo de confirmación"
+        },
+        {
+         "key": "c",
+         "text": "Inducción"
+        },
+        {
+         "key": "d",
+         "text": "Falacia genética"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es el sesgo de confirmación.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre un argumento válido y uno sólido con un ejemplo de cada uno.",
+       "options": null,
+       "answer": null,
+       "explanation": "Válido no sólido: \"todos los peces son mamíferos; el salmón es pez; luego, el salmón es mamífero\": la forma es correcta pero una premisa es falsa. Sólido: \"todos los humanos son mortales; Sócrates es humano; luego, Sócrates es mortal\": forma válida y premisas verdaderas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Principios Fundamentales del Derecho Penal y de la Pena",
+   "cards": [
+    {
+     "front": "¿Qué es el principio de legalidad penal?",
+     "back": "Ningún delito se castigará con otra pena que la señalada por una ley promulgada con anterioridad a su perpetración (artículo 19 N.° 3 de la Constitución). Se resume en nullum crimen, nulla poena sine lege."
+    },
+    {
+     "front": "¿Qué exigencias derivan del principio de legalidad?",
+     "back": "Ley escrita (no costumbre), previa (irretroactividad), estricta (sin analogía en perjuicio) y cierta (tipicidad: la conducta debe estar expresamente descrita)."
+    },
+    {
+     "front": "¿Cuándo puede aplicarse retroactivamente una ley penal?",
+     "back": "Cuando es más favorable al afectado (artículo 18 del Código Penal y 19 N.° 3 de la Constitución)."
+    },
+    {
+     "front": "¿Qué es el principio de culpabilidad?",
+     "back": "No hay pena sin culpabilidad: solo se puede castigar a quien actuó con dolo o culpa y pudo comportarse de otra manera. Excluye la responsabilidad objetiva."
+    },
+    {
+     "front": "¿Qué es el principio de lesividad (ofensividad)?",
+     "back": "Solo pueden castigarse conductas que lesionen o pongan en peligro un bien jurídico."
+    },
+    {
+     "front": "¿Qué es el principio de ultima ratio?",
+     "back": "El derecho penal solo debe intervenir cuando otros medios de control social o jurídico no bastan, por ser el más grave."
+    },
+    {
+     "front": "¿Qué es el principio non bis in idem?",
+     "back": "Nadie puede ser juzgado ni sancionado dos veces por el mismo hecho."
+    },
+    {
+     "front": "¿Qué sostienen las teorías absolutas de la pena?",
+     "back": "Que la pena se justifica como retribución por el mal causado, sin buscar un fin futuro (Kant, Hegel)."
+    },
+    {
+     "front": "¿Qué es la prevención general?",
+     "back": "El fin de la pena de influir sobre la sociedad: negativa, intimidando a los potenciales delincuentes; positiva, reafirmando la vigencia de la norma."
+    },
+    {
+     "front": "¿Qué es la prevención especial?",
+     "back": "El fin de la pena de actuar sobre el condenado: negativa, neutralizándolo; positiva, resocializándolo."
+    },
+    {
+     "front": "¿Cómo define el delito el artículo 1 del Código Penal?",
+     "back": "\"Es delito toda acción u omisión voluntaria penada por la ley.\" Las acciones u omisiones penadas por la ley se reputan siempre voluntarias, a no ser que conste lo contrario."
+    },
+    {
+     "front": "¿Qué ley regula las penas sustitutivas en Chile?",
+     "back": "La Ley 18.216, que establece penas como la remisión condicional, la reclusión parcial, la libertad vigilada y la prestación de servicios en beneficio de la comunidad."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Principios Fundamentales del Derecho Penal y de la Pena",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Castigar una conducta no descrita en la ley porque se parece a un delito vulnera:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La culpabilidad"
+        },
+        {
+         "key": "b",
+         "text": "La prohibición de analogía in malam partem"
+        },
+        {
+         "key": "c",
+         "text": "La lesividad"
+        },
+        {
+         "key": "d",
+         "text": "El non bis in idem"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La analogía en perjuicio del imputado está prohibida.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una ley posterior que baja la pena de un delito:",
+       "options": [
+        {
+         "key": "a",
+         "text": "No se aplica a hechos anteriores"
+        },
+        {
+         "key": "b",
+         "text": "Se aplica retroactivamente por ser más favorable"
+        },
+        {
+         "key": "c",
+         "text": "Requiere un indulto"
+        },
+        {
+         "key": "d",
+         "text": "Solo se aplica a los procesos nuevos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 18 del Código Penal: la ley más favorable se aplica retroactivamente.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La teoría que justifica la pena como retribución del mal causado es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Prevención general"
+        },
+        {
+         "key": "b",
+         "text": "Prevención especial"
+        },
+        {
+         "key": "c",
+         "text": "Absoluta"
+        },
+        {
+         "key": "d",
+         "text": "Mixta"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Las teorías absolutas son retributivas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Buscar la resocialización del condenado corresponde a la prevención:",
+       "options": [
+        {
+         "key": "a",
+         "text": "General negativa"
+        },
+        {
+         "key": "b",
+         "text": "General positiva"
+        },
+        {
+         "key": "c",
+         "text": "Especial positiva"
+        },
+        {
+         "key": "d",
+         "text": "Especial negativa"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Especial positiva.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Las penas sustitutivas están reguladas en la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 18.216"
+        },
+        {
+         "key": "b",
+         "text": "Ley 20.000"
+        },
+        {
+         "key": "c",
+         "text": "Ley 19.696"
+        },
+        {
+         "key": "d",
+         "text": "Ley 21.030"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La Ley 18.216.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la 20.000 es la ley de drogas; la 19.696, el Código Procesal Penal."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica el principio de culpabilidad y por qué excluye la responsabilidad objetiva.",
+       "options": null,
+       "answer": null,
+       "explanation": "Solo se puede castigar a quien actuó con dolo o culpa y pudo comportarse conforme a derecho. Por eso no basta con causar un resultado: si alguien produce un daño sin dolo ni culpa, por un caso fortuito, no hay pena. La responsabilidad objetiva, que castiga solo por el resultado, es incompatible con este principio."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Procedimientos Declarativos",
+   "cards": [
+    {
+     "front": "¿Qué es el juicio ordinario?",
+     "back": "El procedimiento declarativo de lato conocimiento del Libro II del Código de Procedimiento Civil. Se aplica a toda gestión que no tenga una regla especial (artículo 3)."
+    },
+    {
+     "front": "¿Qué requisitos debe tener una demanda (artículo 254)?",
+     "back": "La designación del tribunal, la individualización del demandante, de su representante y del demandado, la exposición clara de los hechos y fundamentos de derecho, y las peticiones concretas."
+    },
+    {
+     "front": "¿En qué plazo se contesta la demanda en el juicio ordinario?",
+     "back": "15 días si el demandado es notificado en la comuna del tribunal (artículo 258), con aumentos según dónde se le notifica."
+    },
+    {
+     "front": "¿Qué son las excepciones dilatorias?",
+     "back": "Las que se refieren a la corrección del procedimiento sin afectar el fondo, como la incompetencia del tribunal o la ineptitud del libelo. Se oponen antes de contestar (artículo 303)."
+    },
+    {
+     "front": "¿Qué son los escritos de réplica y dúplica?",
+     "back": "La réplica es la respuesta del demandante a la contestación; la dúplica, la respuesta del demandado a la réplica. Con ellos termina el período de discusión."
+    },
+    {
+     "front": "¿Qué es la conciliación obligatoria?",
+     "back": "El llamado del juez a las partes a un acuerdo después de la dúplica, en los juicios en que es admisible la transacción (artículo 262)."
+    },
+    {
+     "front": "¿Qué es el auto de prueba?",
+     "back": "La resolución que recibe la causa a prueba y fija los hechos sustanciales, pertinentes y controvertidos sobre los que debe rendirse."
+    },
+    {
+     "front": "¿Cuánto dura el término probatorio ordinario?",
+     "back": "20 días (artículo 328)."
+    },
+    {
+     "front": "¿Cuáles son los medios de prueba del Código de Procedimiento Civil (artículo 341)?",
+     "back": "Instrumentos, testigos, confesión de parte, inspección personal del tribunal, informe de peritos y presunciones."
+    },
+    {
+     "front": "¿Qué es la citación para oír sentencia?",
+     "back": "La resolución que cierra el debate después de los escritos de observaciones a la prueba. Desde ese momento no se admiten más escritos ni pruebas, salvo excepciones."
+    },
+    {
+     "front": "¿Cuándo se aplica el juicio sumario (artículo 680)?",
+     "back": "En los casos en que la acción deducida requiere, por su naturaleza, tramitación rápida para ser eficaz, y en los demás casos que la ley señala."
+    },
+    {
+     "front": "¿Qué recursos proceden contra una sentencia definitiva de primera instancia?",
+     "back": "El recurso de apelación y el de casación en la forma, entre otros."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Procedimientos Declarativos",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El plazo para contestar la demanda notificada en la comuna del tribunal es de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "5 días"
+        },
+        {
+         "key": "b",
+         "text": "10 días"
+        },
+        {
+         "key": "c",
+         "text": "15 días"
+        },
+        {
+         "key": "d",
+         "text": "30 días"
+        }
+       ],
+       "answer": "c",
+       "explanation": "15 días (artículo 258).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La incompetencia del tribunal se alega como:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Excepción perentoria"
+        },
+        {
+         "key": "b",
+         "text": "Excepción dilatoria"
+        },
+        {
+         "key": "c",
+         "text": "Recurso de casación"
+        },
+        {
+         "key": "d",
+         "text": "Reconvención"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es una excepción dilatoria (artículo 303).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El término probatorio ordinario dura:",
+       "options": [
+        {
+         "key": "a",
+         "text": "10 días"
+        },
+        {
+         "key": "b",
+         "text": "15 días"
+        },
+        {
+         "key": "c",
+         "text": "20 días"
+        },
+        {
+         "key": "d",
+         "text": "30 días"
+        }
+       ],
+       "answer": "c",
+       "explanation": "20 días (artículo 328).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Cuál NO es un medio de prueba del artículo 341?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Testigos"
+        },
+        {
+         "key": "b",
+         "text": "Confesión de parte"
+        },
+        {
+         "key": "c",
+         "text": "Informe de peritos"
+        },
+        {
+         "key": "d",
+         "text": "Opinión del abogado"
+        }
+       ],
+       "answer": "d",
+       "explanation": "La opinión del abogado no es un medio de prueba.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El auto de prueba fija:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Las costas"
+        },
+        {
+         "key": "b",
+         "text": "Los hechos sustanciales, pertinentes y controvertidos"
+        },
+        {
+         "key": "c",
+         "text": "La sentencia"
+        },
+        {
+         "key": "d",
+         "text": "El monto de la demanda"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los hechos sustanciales, pertinentes y controvertidos.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Enumera las etapas del juicio ordinario de mayor cuantía.",
+       "options": null,
+       "answer": null,
+       "explanation": "Discusión (demanda, contestación, réplica y dúplica), conciliación obligatoria, prueba (auto de prueba y término probatorio), observaciones a la prueba, citación para oír sentencia y sentencia definitiva."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Psicología Médica",
+   "cards": [
+    {
+     "front": "¿Cuáles son las etapas del duelo según Kübler-Ross?",
+     "back": "Negación, ira, negociación, depresión y aceptación. No siempre ocurren en ese orden ni todas."
+    },
+    {
+     "front": "¿Qué es la transferencia en la relación médico-paciente?",
+     "back": "Cuando el paciente proyecta en el médico sentimientos o expectativas de relaciones pasadas, como las que tuvo con sus padres."
+    },
+    {
+     "front": "¿Qué es la contratransferencia?",
+     "back": "Las reacciones emocionales del médico hacia el paciente. Reconocerlas evita que distorsionen las decisiones clínicas."
+    },
+    {
+     "front": "¿Qué es un mecanismo de defensa?",
+     "back": "Un proceso psicológico, mayormente inconsciente, que protege al yo de la ansiedad. Ejemplos: negación, proyección, racionalización, regresión, sublimación."
+    },
+    {
+     "front": "¿Qué es la negación como mecanismo de defensa?",
+     "back": "No aceptar una realidad dolorosa, como el paciente que actúa como si no tuviera el diagnóstico que se le dio."
+    },
+    {
+     "front": "¿Qué es la regresión?",
+     "back": "Volver a conductas de etapas anteriores del desarrollo ante el estrés. Es común en pacientes hospitalizados."
+    },
+    {
+     "front": "¿Qué es el efecto placebo?",
+     "back": "La mejoría producida por la expectativa de recibir un tratamiento, sin un efecto farmacológico propio. Su opuesto, el efecto nocebo, son los efectos adversos causados por la expectativa negativa."
+    },
+    {
+     "front": "¿Qué es la adherencia terapéutica?",
+     "back": "El grado en que la conducta del paciente coincide con lo acordado con el equipo de salud: tomar los fármacos, seguir la dieta, asistir a controles."
+    },
+    {
+     "front": "¿Qué describe el modelo transteórico del cambio de Prochaska y DiClemente?",
+     "back": "Las etapas por las que pasa alguien al cambiar una conducta: precontemplación, contemplación, preparación, acción y mantenimiento, con posibles recaídas."
+    },
+    {
+     "front": "¿Qué es la entrevista motivacional?",
+     "back": "Un estilo de conversación centrado en el paciente que busca resolver su ambivalencia y reforzar su propia motivación para cambiar, sin confrontarlo."
+    },
+    {
+     "front": "¿Qué es el burnout?",
+     "back": "Un síndrome por estrés laboral crónico con agotamiento emocional, despersonalización (cinismo) y baja realización personal."
+    },
+    {
+     "front": "¿Qué es el estrés según el modelo de Lazarus?",
+     "back": "Una relación entre la persona y su entorno que ella evalúa como amenazante o desbordante de sus recursos. Depende de cómo se evalúa la situación, no solo de la situación."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Psicología Médica",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un paciente recién diagnosticado de cáncer dice: \"seguro que se equivocaron con los exámenes\". Muestra:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Proyección"
+        },
+        {
+         "key": "b",
+         "text": "Negación"
+        },
+        {
+         "key": "c",
+         "text": "Sublimación"
+        },
+        {
+         "key": "d",
+         "text": "Racionalización"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Rechaza una realidad dolorosa que no puede aceptar todavía.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el mecanismo de defensa."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un adulto hospitalizado empieza a exigir que lo alimenten y llora como un niño. Es un ejemplo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Regresión"
+        },
+        {
+         "key": "b",
+         "text": "Formación reactiva"
+        },
+        {
+         "key": "c",
+         "text": "Desplazamiento"
+        },
+        {
+         "key": "d",
+         "text": "Intelectualización"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Vuelve a conductas de una etapa anterior del desarrollo ante el estrés de la hospitalización.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el mecanismo de defensa."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un fumador dice que sabe que fumar le hace daño y que está pensando dejarlo en los próximos meses. Está en la etapa de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Precontemplación"
+        },
+        {
+         "key": "b",
+         "text": "Contemplación"
+        },
+        {
+         "key": "c",
+         "text": "Acción"
+        },
+        {
+         "key": "d",
+         "text": "Mantenimiento"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Reconoce el problema y piensa cambiar, pero aún no tiene un plan concreto.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "la etapa del cambio."
+        },
+        {
+         "label": "Descarta",
+         "text": "en precontemplación no ve el problema; en acción ya dejó de fumar."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Los efectos adversos causados por la expectativa negativa de un paciente se llaman:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Efecto placebo"
+        },
+        {
+         "key": "b",
+         "text": "Efecto nocebo"
+        },
+        {
+         "key": "c",
+         "text": "Efecto Hawthorne"
+        },
+        {
+         "key": "d",
+         "text": "Iatrogenia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es el efecto nocebo, el opuesto del placebo.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "el nombre del efecto."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El burnout se caracteriza por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Agotamiento emocional, despersonalización y baja realización personal"
+        },
+        {
+         "key": "b",
+         "text": "Alucinaciones auditivas"
+        },
+        {
+         "key": "c",
+         "text": "Euforia y menor necesidad de dormir"
+        },
+        {
+         "key": "d",
+         "text": "Miedo intenso a situaciones sociales"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Son las tres dimensiones descritas por Maslach.",
+       "steps": [
+        {
+         "label": "Qué te piden",
+         "text": "los rasgos del burnout."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica la diferencia entre transferencia y contratransferencia, con un ejemplo de cada una.",
+       "options": null,
+       "answer": null,
+       "explanation": "La transferencia va del paciente al médico: por ejemplo, un paciente que trata al médico con la desconfianza que sentía hacia su padre. La contratransferencia va del médico al paciente: por ejemplo, un médico que se irrita con un paciente porque le recuerda a alguien difícil de su vida. Reconocer ambas evita que influyan en las decisiones clínicas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Psiquiatría",
+   "cards": [
+    {
+     "front": "¿Cuáles son los síntomas centrales de un episodio depresivo mayor?",
+     "back": "Ánimo deprimido o anhedonia la mayor parte del día, casi todos los días, por al menos dos semanas, con otros síntomas: cambios de sueño y apetito, fatiga, culpa, poca concentración e ideas de muerte."
+    },
+    {
+     "front": "¿Qué fármacos son de primera línea en la depresión?",
+     "back": "Los inhibidores selectivos de la recaptación de serotonina (ISRS), como sertralina, fluoxetina o escitalopram. Tardan 2 a 4 semanas en mostrar efecto."
+    },
+    {
+     "front": "¿Qué caracteriza a un episodio maníaco?",
+     "back": "Ánimo elevado o irritable con más energía por al menos una semana: menos necesidad de dormir, grandiosidad, verborrea, fuga de ideas y conductas de riesgo."
+    },
+    {
+     "front": "¿Por qué hay que tener cuidado al dar un antidepresivo solo a un paciente bipolar?",
+     "back": "Porque puede precipitar un episodio maníaco o un viraje."
+    },
+    {
+     "front": "¿Qué fármaco estabilizador del ánimo requiere controlar niveles plasmáticos?",
+     "back": "El litio, por su índice terapéutico estrecho. Se controlan también la función renal y tiroidea."
+    },
+    {
+     "front": "¿Qué son los síntomas positivos de la esquizofrenia?",
+     "back": "Alucinaciones (sobre todo auditivas), delirios, lenguaje y conducta desorganizados."
+    },
+    {
+     "front": "¿Qué son los síntomas negativos de la esquizofrenia?",
+     "back": "Aplanamiento afectivo, abulia, alogia, anhedonia y aislamiento social."
+    },
+    {
+     "front": "¿Qué caracteriza al trastorno de pánico?",
+     "back": "Crisis de angustia recurrentes e inesperadas (palpitaciones, disnea, miedo a morir) y preocupación persistente por tener nuevas crisis."
+    },
+    {
+     "front": "¿Qué preguntar para evaluar el riesgo suicida?",
+     "back": "Ideación, plan, medios, intentos previos e intencionalidad, junto con factores de riesgo y protección. Preguntar directamente no aumenta el riesgo."
+    },
+    {
+     "front": "¿Qué es el delirium?",
+     "back": "Un síndrome agudo y fluctuante de alteración de la atención y la conciencia, con causa orgánica (infección, fármacos, alteraciones metabólicas). Es frecuente en adultos mayores hospitalizados."
+    },
+    {
+     "front": "¿Qué diferencia al delirium de la demencia?",
+     "back": "El delirium es agudo, fluctuante y altera la atención. La demencia es progresiva, de meses o años, con conciencia conservada."
+    },
+    {
+     "front": "¿Qué es el síndrome neuroléptico maligno?",
+     "back": "Una reacción grave a los antipsicóticos con fiebre, rigidez muscular, alteración de conciencia, inestabilidad autonómica y CK elevada."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Psiquiatría",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Para diagnosticar un episodio depresivo mayor, los síntomas deben durar al menos:",
+       "options": [
+        {
+         "key": "a",
+         "text": "3 días"
+        },
+        {
+         "key": "b",
+         "text": "2 semanas"
+        },
+        {
+         "key": "c",
+         "text": "2 meses"
+        },
+        {
+         "key": "d",
+         "text": "6 meses"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Al menos dos semanas.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Cuál es un síntoma negativo de la esquizofrenia?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Alucinaciones auditivas"
+        },
+        {
+         "key": "b",
+         "text": "Delirio de persecución"
+        },
+        {
+         "key": "c",
+         "text": "Aplanamiento afectivo"
+        },
+        {
+         "key": "d",
+         "text": "Lenguaje desorganizado"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El aplanamiento afectivo es un síntoma negativo.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "alucinaciones, delirios y lenguaje desorganizado son positivos."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un paciente en tratamiento con litio necesita controles de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Litemia, función renal y tiroidea"
+        },
+        {
+         "key": "b",
+         "text": "Solo glicemia"
+        },
+        {
+         "key": "c",
+         "text": "Solo hemograma"
+        },
+        {
+         "key": "d",
+         "text": "Ninguno"
+        }
+       ],
+       "answer": "a",
+       "explanation": "El litio tiene un índice terapéutico estrecho y afecta el riñón y la tiroides.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un adulto mayor hospitalizado se vuelve confuso en horas, con atención fluctuante. Lo más probable es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Demencia"
+        },
+        {
+         "key": "b",
+         "text": "Delirium"
+        },
+        {
+         "key": "c",
+         "text": "Depresión"
+        },
+        {
+         "key": "d",
+         "text": "Esquizofrenia"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El inicio agudo y la atención fluctuante son típicos del delirium.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Preguntar directamente a un paciente si piensa en suicidarse:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Aumenta el riesgo"
+        },
+        {
+         "key": "b",
+         "text": "Es necesario y no aumenta el riesgo"
+        },
+        {
+         "key": "c",
+         "text": "Solo lo debe hacer un psiquiatra"
+        },
+        {
+         "key": "d",
+         "text": "Es ilegal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Preguntarlo directamente es parte de la evaluación y no induce la conducta.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica por qué un antidepresivo solo puede ser peligroso en un paciente con trastorno bipolar.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque puede gatillar un viraje a manía o hipomanía, o ciclos rápidos. En el bipolar se usa un estabilizador del ánimo, y si se agrega un antidepresivo es junto a él."
       }
      ]
     }
@@ -7235,6 +24225,2722 @@ window.CONTENIDO = {
        "options": null,
        "answer": null,
        "explanation": "Por regla de tres: si 250 mg están en 5 mL, 375 mg están en $\\dfrac{375 \\times 5}{250} = 7{,}5\\ \\mathrm{mL}$."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Redacción Forense",
+   "cards": [
+    {
+     "front": "¿Qué partes tiene un escrito judicial?",
+     "back": "La suma, la designación del tribunal, la individualización de quien presenta, el cuerpo con los fundamentos, la petición (el «por tanto») y los otrosíes."
+    },
+    {
+     "front": "¿Qué exige el artículo 30 del Código de Procedimiento Civil?",
+     "back": "Que todo escrito se encabece con una suma que indique su contenido o el trámite de que se trata."
+    },
+    {
+     "front": "¿Qué es un otrosí?",
+     "back": "Una petición accesoria que se agrega después de la principal, por ejemplo acompañar documentos o conferir patrocinio y poder."
+    },
+    {
+     "front": "¿Qué requisitos tiene la demanda según el artículo 254 del Código de Procedimiento Civil?",
+     "back": "Designación del tribunal, individualización del demandante y del demandado, exposición clara de los hechos y fundamentos de derecho, y enunciación precisa y clara de las peticiones."
+    },
+    {
+     "front": "¿Qué partes tiene una sentencia definitiva (artículo 170 del Código de Procedimiento Civil)?",
+     "back": "Una parte expositiva, una considerativa con los fundamentos de hecho y de derecho, y una resolutiva con la decisión."
+    },
+    {
+     "front": "¿Por qué conviene una frase por idea?",
+     "back": "Porque el juez lee muchos escritos. Las frases cortas se entienden a la primera y reducen el riesgo de ambigüedad."
+    },
+    {
+     "front": "¿Qué problema tienen los arcaísmos como «vengo en» o «a US. respetuosamente digo»?",
+     "back": "No agregan contenido y alargan el texto. Muchas fórmulas se pueden simplificar sin perder respeto."
+    },
+    {
+     "front": "¿Cómo se ordenan los hechos en una demanda?",
+     "back": "En orden cronológico, numerados, con fechas, montos y personas, y vinculados con la prueba que se ofrecerá."
+    },
+    {
+     "front": "¿Cómo se cita una sentencia?",
+     "back": "Con el tribunal, el rol de la causa y la fecha, por ejemplo: Corte Suprema, rol N.° 1234-2024, 10 de marzo de 2025."
+    },
+    {
+     "front": "¿Qué es la tramitación electrónica?",
+     "back": "La presentación y gestión de escritos por la Oficina Judicial Virtual, obligatoria por la Ley 20.886 (2015)."
+    },
+    {
+     "front": "¿Qué es un recurso de reposición?",
+     "back": "Un recurso para pedir al mismo tribunal que dictó una resolución que la modifique o la deje sin efecto."
+    },
+    {
+     "front": "¿Qué diferencia hay entre los hechos y los fundamentos de derecho?",
+     "back": "Los hechos relatan qué ocurrió. Los fundamentos de derecho explican qué normas se aplican a esos hechos y por qué conducen a lo que se pide."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Redacción Forense",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El encabezado de un escrito que indica su contenido se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Otrosí"
+        },
+        {
+         "key": "b",
+         "text": "Suma"
+        },
+        {
+         "key": "c",
+         "text": "Por tanto"
+        },
+        {
+         "key": "d",
+         "text": "Vistos"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La suma (artículo 30).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una petición accesoria agregada después de la principal es un:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Otrosí"
+        },
+        {
+         "key": "b",
+         "text": "Considerando"
+        },
+        {
+         "key": "c",
+         "text": "Fallo"
+        },
+        {
+         "key": "d",
+         "text": "Rol"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Otrosí.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Los requisitos de la demanda civil están en el artículo:",
+       "options": [
+        {
+         "key": "a",
+         "text": "30 del Código de Procedimiento Civil"
+        },
+        {
+         "key": "b",
+         "text": "170 del Código de Procedimiento Civil"
+        },
+        {
+         "key": "c",
+         "text": "254 del Código de Procedimiento Civil"
+        },
+        {
+         "key": "d",
+         "text": "1545 del Código Civil"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Artículo 254 del Código de Procedimiento Civil.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La parte de la sentencia que contiene los fundamentos se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Expositiva"
+        },
+        {
+         "key": "b",
+         "text": "Considerativa"
+        },
+        {
+         "key": "c",
+         "text": "Resolutiva"
+        },
+        {
+         "key": "d",
+         "text": "Otrosí"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La considerativa.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La tramitación electrónica de las causas se estableció por la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 20.886"
+        },
+        {
+         "key": "b",
+         "text": "Ley 19.968"
+        },
+        {
+         "key": "c",
+         "text": "Ley 18.120"
+        },
+        {
+         "key": "d",
+         "text": "Ley 21.394"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ley 20.886.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Reescribe esta frase en lenguaje claro: «Que vengo en interponer, dentro de plazo y en tiempo y forma, demanda en contra de don Juan Pérez».",
+       "options": null,
+       "answer": null,
+       "explanation": "Una versión posible: «Demando a Juan Pérez». El plazo se acredita con las fechas, no con la fórmula «dentro de plazo y en tiempo y forma»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Responsabilidad Extracontractual",
+   "cards": [
+    {
+     "front": "¿Qué establece el artículo 2314 del Código Civil?",
+     "back": "\"El que ha cometido un delito o cuasidelito que ha inferido daño a otro, es obligado a la indemnización; sin perjuicio de la pena que le impongan las leyes por el delito o cuasidelito.\""
+    },
+    {
+     "front": "¿Qué dice el artículo 2329 inciso 1?",
+     "back": "Que por regla general todo daño que pueda imputarse a malicia o negligencia de otra persona debe ser reparado por esta."
+    },
+    {
+     "front": "¿Cuáles son los requisitos de la responsabilidad extracontractual?",
+     "back": "Un hecho voluntario, dolo o culpa, daño, relación de causalidad y capacidad del autor."
+    },
+    {
+     "front": "¿Quiénes son incapaces de delito o cuasidelito (artículo 2319)?",
+     "back": "Los menores de siete años y los dementes. Del mayor de siete y menor de dieciséis decide el juez si actuó con discernimiento."
+    },
+    {
+     "front": "¿Qué es la responsabilidad por el hecho ajeno (artículo 2320)?",
+     "back": "Toda persona es responsable no solo de sus propias acciones, sino del hecho de quienes estuvieren a su cuidado, como los padres por sus hijos menores que habitan con ellos."
+    },
+    {
+     "front": "¿Qué pasa cuando varios cometen el mismo delito o cuasidelito (artículo 2317)?",
+     "back": "Responden solidariamente de todo perjuicio procedente del mismo delito o cuasidelito."
+    },
+    {
+     "front": "¿Qué es la exposición imprudente de la víctima al daño (artículo 2330)?",
+     "back": "Si la víctima se expuso imprudentemente al daño, la apreciación del daño está sujeta a reducción."
+    },
+    {
+     "front": "¿Qué es el daño moral?",
+     "back": "El daño a intereses extrapatrimoniales, como el dolor, la aflicción o la afectación de la honra. La jurisprudencia chilena lo indemniza en sede extracontractual."
+    },
+    {
+     "front": "¿Qué es el lucro cesante?",
+     "back": "La ganancia que la víctima deja de percibir a causa del daño."
+    },
+    {
+     "front": "¿En qué plazo prescribe la acción extracontractual (artículo 2332)?",
+     "back": "En 4 años contados desde la perpetración del acto."
+    },
+    {
+     "front": "¿Qué diferencia a la responsabilidad subjetiva de la objetiva?",
+     "back": "La subjetiva exige dolo o culpa. La objetiva prescinde de ella y basta el daño y la causalidad; en Chile existe en leyes especiales, como en materia nuclear o de aeronavegación."
+    },
+    {
+     "front": "¿Qué es la presunción de culpa por el hecho propio del artículo 2329 inciso 2?",
+     "back": "Ciertos hechos peligrosos (como disparar imprudentemente un arma o no tomar las precauciones al reparar un camino) hacen presumir la culpa de quien los ejecuta."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Responsabilidad Extracontractual",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un niño de 5 años rompe un vidrio ajeno. Según el artículo 2319:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El niño responde personalmente"
+        },
+        {
+         "key": "b",
+         "text": "Es incapaz de delito o cuasidelito"
+        },
+        {
+         "key": "c",
+         "text": "Responde si tuvo discernimiento"
+        },
+        {
+         "key": "d",
+         "text": "Responde solidariamente con el dueño del vidrio"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Los menores de siete años son incapaces; puede responder quien lo tenía a su cuidado.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Dos personas golpean juntas a otra. Frente a la víctima responden:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Por partes iguales"
+        },
+        {
+         "key": "b",
+         "text": "Solidariamente"
+        },
+        {
+         "key": "c",
+         "text": "Solo el que golpeó más"
+        },
+        {
+         "key": "d",
+         "text": "Ninguno"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 2317.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un peatón cruza corriendo con luz roja y es atropellado por un conductor que iba rápido. La indemnización:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Se rechaza"
+        },
+        {
+         "key": "b",
+         "text": "Puede reducirse por exposición imprudente de la víctima"
+        },
+        {
+         "key": "c",
+         "text": "Se duplica"
+        },
+        {
+         "key": "d",
+         "text": "Corresponde pagarla al peatón"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 2330.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La acción de responsabilidad extracontractual prescribe en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 año"
+        },
+        {
+         "key": "b",
+         "text": "4 años desde la perpetración del acto"
+        },
+        {
+         "key": "c",
+         "text": "5 años"
+        },
+        {
+         "key": "d",
+         "text": "10 años"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 2332.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La responsabilidad que no exige dolo ni culpa se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Subjetiva"
+        },
+        {
+         "key": "b",
+         "text": "Objetiva"
+        },
+        {
+         "key": "c",
+         "text": "Contractual"
+        },
+        {
+         "key": "d",
+         "text": "Penal"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La objetiva.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica los requisitos de la responsabilidad extracontractual con un ejemplo de accidente de tránsito.",
+       "options": null,
+       "answer": null,
+       "explanation": "Un hecho voluntario (conducir); culpa (exceso de velocidad, infringiendo la ley de tránsito); un daño (lesiones, gastos médicos, sueldo perdido y daño moral); causalidad (las lesiones se deben al choque); y capacidad del conductor. Si concurren todos, debe indemnizar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Salud Pública",
+   "cards": [
+    {
+     "front": "¿Cuáles son las funciones esenciales de la salud pública?",
+     "back": "Entre otras: vigilancia del estado de salud, promoción, prevención, regulación y fiscalización, garantizar el acceso a servicios, desarrollo del personal y respuesta a emergencias."
+    },
+    {
+     "front": "¿Cómo se organiza el sistema de salud chileno?",
+     "back": "Es mixto: un seguro público (FONASA) y seguros privados (ISAPRE), con prestadores públicos (Servicios de Salud y atención primaria municipal) y privados."
+    },
+    {
+     "front": "¿Cómo se clasifican los beneficiarios de FONASA?",
+     "back": "En tramos A, B, C y D según su ingreso. El tramo A incluye a las personas sin ingresos o indigentes."
+    },
+    {
+     "front": "¿Qué es el GES (ex AUGE)?",
+     "back": "Las Garantías Explícitas en Salud de la Ley 19.966: un listado de problemas de salud con garantías exigibles de acceso, oportunidad, protección financiera y calidad."
+    },
+    {
+     "front": "¿Cuáles son las cuatro garantías del GES?",
+     "back": "Acceso, oportunidad (plazos máximos de atención), protección financiera (copago limitado) y calidad (prestador acreditado)."
+    },
+    {
+     "front": "¿Qué es la Ley Ricarte Soto?",
+     "back": "La Ley 20.850 (2015): crea un sistema de protección financiera para diagnósticos y tratamientos de alto costo, para todos los beneficiarios de FONASA e ISAPRE."
+    },
+    {
+     "front": "¿Qué es la Superintendencia de Salud?",
+     "back": "El organismo que fiscaliza a FONASA y a las ISAPRE, supervisa el cumplimiento del GES y acredita a los prestadores."
+    },
+    {
+     "front": "¿Qué es una enfermedad de notificación obligatoria (ENO)?",
+     "back": "Una enfermedad que el médico debe informar a la autoridad sanitaria, según el reglamento del Decreto 7 del MINSAL. Algunas, como el sarampión, se notifican de inmediato."
+    },
+    {
+     "front": "¿Qué es la vigilancia epidemiológica?",
+     "back": "La recolección, análisis e interpretación sistemática y continua de datos de salud para orientar acciones de control."
+    },
+    {
+     "front": "¿Qué es el Programa Nacional de Inmunizaciones (PNI)?",
+     "back": "El programa del MINSAL que define las vacunas obligatorias y gratuitas del calendario, para toda la población según edad y riesgo."
+    },
+    {
+     "front": "¿Qué es la Carta de Ottawa (1986)?",
+     "back": "El documento fundacional de la promoción de la salud. Define cinco áreas: políticas públicas saludables, entornos favorables, acción comunitaria, habilidades personales y reorientar los servicios."
+    },
+    {
+     "front": "¿Qué son los años de vida ajustados por discapacidad (AVISA o DALY)?",
+     "back": "Una medida de carga de enfermedad que suma los años perdidos por muerte prematura y los años vividos con discapacidad."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Salud Pública",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La ley que crea el régimen de Garantías Explícitas en Salud es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 20.584"
+        },
+        {
+         "key": "b",
+         "text": "Ley 19.966"
+        },
+        {
+         "key": "c",
+         "text": "Ley 20.850"
+        },
+        {
+         "key": "d",
+         "text": "Ley 18.933"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Ley 19.966 (2004) crea el régimen GES.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la 20.584 es de derechos del paciente; la 20.850, la Ley Ricarte Soto."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "¿Cuál NO es una garantía del GES?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Acceso"
+        },
+        {
+         "key": "b",
+         "text": "Oportunidad"
+        },
+        {
+         "key": "c",
+         "text": "Protección financiera"
+        },
+        {
+         "key": "d",
+         "text": "Elección libre de cualquier prestador sin costo"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Las garantías son acceso, oportunidad, protección financiera y calidad; el paciente GES se atiende en la red de prestadores que define su seguro.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa d)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La ley que protege financieramente los tratamientos de alto costo es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley Ricarte Soto"
+        },
+        {
+         "key": "b",
+         "text": "Ley Zamudio"
+        },
+        {
+         "key": "c",
+         "text": "Ley Emilia"
+        },
+        {
+         "key": "d",
+         "text": "Ley Cholito"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La Ley 20.850 se llama Ricarte Soto.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la Ley Zamudio es contra la discriminación; la Ley Emilia, sobre conducción en estado de ebriedad; la Ley Cholito, sobre tenencia de mascotas."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El organismo que fiscaliza a FONASA y a las ISAPRE es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El ISP"
+        },
+        {
+         "key": "b",
+         "text": "La Superintendencia de Salud"
+        },
+        {
+         "key": "c",
+         "text": "La Contraloría"
+        },
+        {
+         "key": "d",
+         "text": "CENABAST"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La Superintendencia de Salud fiscaliza a los seguros y al GES.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el ISP regula medicamentos y laboratorios."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "La medida que suma años perdidos por muerte prematura y años vividos con discapacidad es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La esperanza de vida"
+        },
+        {
+         "key": "b",
+         "text": "La tasa de mortalidad"
+        },
+        {
+         "key": "c",
+         "text": "Los AVISA"
+        },
+        {
+         "key": "d",
+         "text": "La letalidad"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Los AVISA (DALY) miden carga de enfermedad.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica qué significa la garantía de oportunidad del GES y da un ejemplo de su utilidad para un paciente.",
+       "options": null,
+       "answer": null,
+       "explanation": "La garantía de oportunidad fija plazos máximos para el diagnóstico, el tratamiento y el seguimiento. Si se vencen, el paciente puede reclamar a su seguro y a la Superintendencia, que debe designarle otro prestador. Por ejemplo, un paciente con sospecha de cáncer tiene un plazo máximo para confirmar el diagnóstico."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Seminario de Doctrina y Jurisprudencia",
+   "cards": [
+    {
+     "front": "¿Qué es la jurisprudencia?",
+     "back": "El conjunto de decisiones de los tribunales sobre una materia, y en especial el criterio que se repite en ellas."
+    },
+    {
+     "front": "¿Es obligatoria la jurisprudencia en Chile?",
+     "back": "No como regla general. El artículo 3 del Código Civil dice que las sentencias judiciales solo obligan respecto de las causas en que se pronuncian."
+    },
+    {
+     "front": "¿Qué es la doctrina?",
+     "back": "La opinión de los autores y estudiosos del derecho, publicada en libros y artículos. Orienta la interpretación, pero no obliga."
+    },
+    {
+     "front": "¿Qué es la ratio decidendi?",
+     "back": "El razonamiento indispensable para la decisión del caso. Es lo que se toma como precedente."
+    },
+    {
+     "front": "¿Qué es un obiter dictum?",
+     "back": "Un comentario de la sentencia que no es necesario para decidir el caso."
+    },
+    {
+     "front": "¿Cómo se analiza un fallo?",
+     "back": "Identificando los hechos, la pregunta jurídica, la decisión, la ratio decidendi y los votos disidentes, si los hay."
+    },
+    {
+     "front": "¿Qué recurso busca unificar la jurisprudencia laboral?",
+     "back": "El recurso de unificación de jurisprudencia ante la Corte Suprema (artículo 483 del Código del Trabajo)."
+    },
+    {
+     "front": "¿Qué es un voto disidente?",
+     "back": "La opinión de un juez que no concuerda con la mayoría y explica por qué. Sirve para ver los argumentos de la otra posición."
+    },
+    {
+     "front": "¿Dónde se buscan sentencias de tribunales chilenos?",
+     "back": "En el buscador de jurisprudencia del Poder Judicial y en el sitio del Tribunal Constitucional."
+    },
+    {
+     "front": "¿Qué hace una revista con revisión por pares?",
+     "back": "Antes de publicar un artículo, lo envía a especialistas que evalúan su calidad sin conocer al autor."
+    },
+    {
+     "front": "¿Qué es una línea jurisprudencial?",
+     "back": "Una serie de sentencias que resuelven del mismo modo un tipo de problema, lo que permite predecir cómo fallará un tribunal."
+    },
+    {
+     "front": "¿Qué es el plagio?",
+     "back": "Presentar como propias las ideas o palabras de otro sin citarlo. En un trabajo académico se sanciona aunque sea parcial."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Seminario de Doctrina y Jurisprudencia",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Según el artículo 3 del Código Civil, las sentencias obligan:",
+       "options": [
+        {
+         "key": "a",
+         "text": "A todos los tribunales"
+        },
+        {
+         "key": "b",
+         "text": "Solo en las causas en que se pronuncian"
+        },
+        {
+         "key": "c",
+         "text": "Al legislador"
+        },
+        {
+         "key": "d",
+         "text": "Por diez años"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Solo en las causas en que se pronuncian.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El razonamiento indispensable para decidir un caso es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ratio decidendi"
+        },
+        {
+         "key": "b",
+         "text": "Obiter dictum"
+        },
+        {
+         "key": "c",
+         "text": "Parte expositiva"
+        },
+        {
+         "key": "d",
+         "text": "Suma"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Ratio decidendi.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "La opinión de los autores del derecho es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley"
+        },
+        {
+         "key": "b",
+         "text": "Costumbre"
+        },
+        {
+         "key": "c",
+         "text": "Doctrina"
+        },
+        {
+         "key": "d",
+         "text": "Jurisprudencia"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Doctrina.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El recurso de unificación de jurisprudencia laboral lo conoce:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El juzgado del trabajo"
+        },
+        {
+         "key": "b",
+         "text": "La Corte de Apelaciones"
+        },
+        {
+         "key": "c",
+         "text": "La Corte Suprema"
+        },
+        {
+         "key": "d",
+         "text": "La Dirección del Trabajo"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La Corte Suprema.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Copiar un párrafo de un artículo sin citarlo es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Paráfrasis"
+        },
+        {
+         "key": "b",
+         "text": "Plagio"
+        },
+        {
+         "key": "c",
+         "text": "Revisión por pares"
+        },
+        {
+         "key": "d",
+         "text": "Doctrina"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Plagio.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Nombra los elementos que identificarías al leer una sentencia para un seminario.",
+       "options": null,
+       "answer": null,
+       "explanation": "Tribunal, rol y fecha; hechos relevantes; pregunta jurídica; normas aplicadas; decisión; ratio decidendi; obiter dicta; votos disidentes; y cómo se relaciona con otras sentencias sobre el tema."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Seminario de Integración",
+   "cards": [
+    {
+     "front": "¿Cómo se analiza un caso jurídico de forma ordenada?",
+     "back": "Hechos relevantes, problema jurídico, normas aplicables, interpretación y argumentos de cada parte, solución y fundamento."
+    },
+    {
+     "front": "¿Qué es un problema jurídico?",
+     "back": "La pregunta de derecho que el caso obliga a resolver, formulada de forma precisa: por ejemplo, \"¿hay nulidad relativa por dolo en esta compraventa?\"."
+    },
+    {
+     "front": "¿Qué es el método IRAC?",
+     "back": "Una forma de estructurar un análisis: Issue (problema), Rule (norma), Application (aplicación a los hechos) y Conclusion."
+    },
+    {
+     "front": "¿Qué diferencia a una cuestión de hecho de una de derecho?",
+     "back": "La de hecho pregunta qué ocurrió y se resuelve con prueba. La de derecho pregunta qué consecuencia jurídica tiene y se resuelve interpretando normas."
+    },
+    {
+     "front": "¿Qué es la carga de la prueba (artículo 1698)?",
+     "back": "Incumbe probar las obligaciones o su extinción al que alega aquellas o esta."
+    },
+    {
+     "front": "¿Qué preguntas sirven para elegir la acción adecuada?",
+     "back": "¿Qué derecho se afecta? ¿Qué se quiere obtener (nulidad, cumplimiento, indemnización)? ¿Quién es el legitimado activo y pasivo? ¿Ante qué tribunal y en qué plazo?"
+    },
+    {
+     "front": "Una persona firmó un contrato bajo amenaza de muerte. ¿Qué acción tiene y en qué plazo?",
+     "back": "Nulidad relativa por fuerza. Prescribe en 4 años contados desde el día en que la fuerza cesó (artículo 1691)."
+    },
+    {
+     "front": "Un municipio clausuró arbitrariamente un local comercial. ¿Qué acciones considerar?",
+     "back": "Recursos administrativos (reposición o jerárquico), recurso de protección dentro de 30 días o amparo económico, según el caso."
+    },
+    {
+     "front": "Un vecino construye y daña la casa de otro por negligencia. ¿Qué régimen de responsabilidad aplica?",
+     "back": "La responsabilidad extracontractual de los artículos 2314 y siguientes: hecho culpable, daño y causalidad. Prescribe en 4 años desde la perpetración del acto (artículo 2332)."
+    },
+    {
+     "front": "¿Qué es la doctrina de los actos propios?",
+     "back": "Nadie puede ir válidamente contra sus propios actos anteriores cuando generaron confianza legítima en otro. Deriva de la buena fe."
+    },
+    {
+     "front": "¿Por qué importa citar jurisprudencia en un escrito?",
+     "back": "Porque muestra cómo los tribunales han resuelto casos similares. En Chile no es obligatoria (artículo 3 inciso 2 del Código Civil), pero tiene valor persuasivo."
+    },
+    {
+     "front": "¿Qué debe tener una buena conclusión jurídica?",
+     "back": "Responder el problema planteado, indicar la norma que lo resuelve, la acción o defensa concreta y sus riesgos o puntos débiles."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Seminario de Integración",
+     "minutes": 25,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En el método IRAC, la \"R\" corresponde a:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El resultado"
+        },
+        {
+         "key": "b",
+         "text": "La norma aplicable"
+        },
+        {
+         "key": "c",
+         "text": "El recurso"
+        },
+        {
+         "key": "d",
+         "text": "La réplica"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Rule: la norma aplicable.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Según el artículo 1698, quien alega la existencia de una obligación:",
+       "options": [
+        {
+         "key": "a",
+         "text": "No debe probar nada"
+        },
+        {
+         "key": "b",
+         "text": "Debe probarla"
+        },
+        {
+         "key": "c",
+         "text": "Traspasa la carga al demandado"
+        },
+        {
+         "key": "d",
+         "text": "Debe probarla solo si es comerciante"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Incumbe probar las obligaciones a quien las alega.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una persona firmó un contrato amenazada. La acción de nulidad relativa prescribe en 4 años contados desde:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La firma del contrato"
+        },
+        {
+         "key": "b",
+         "text": "El día en que cesó la fuerza"
+        },
+        {
+         "key": "c",
+         "text": "La demanda"
+        },
+        {
+         "key": "d",
+         "text": "La mayoría de edad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Desde el día en que cesó la fuerza (artículo 1691).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "La acción por daños extracontractuales prescribe en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "1 año"
+        },
+        {
+         "key": "b",
+         "text": "4 años desde la perpetración del acto"
+        },
+        {
+         "key": "c",
+         "text": "5 años desde la demanda"
+        },
+        {
+         "key": "d",
+         "text": "10 años"
+        }
+       ],
+       "answer": "b",
+       "explanation": "4 años desde la perpetración del acto (artículo 2332).",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "En Chile, las sentencias judiciales:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Obligan a todos los jueces futuros"
+        },
+        {
+         "key": "b",
+         "text": "Solo obligan en las causas en que se pronuncian"
+        },
+        {
+         "key": "c",
+         "text": "Derogan leyes"
+        },
+        {
+         "key": "d",
+         "text": "Valen como ley"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Artículo 3 inciso 2 del Código Civil.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Un municipio clausura un almacén sin sumario ni fundamento. Identifica el problema jurídico y dos acciones posibles, con su plazo.",
+       "options": null,
+       "answer": null,
+       "explanation": "Problema: ¿es ilegal o arbitraria la clausura y afecta el derecho a desarrollar una actividad económica lícita? Acciones: recurso de reposición ante el municipio, dentro de 5 días; recurso de protección ante la Corte de Apelaciones, dentro de 30 días; o amparo económico, que tiene un plazo de 6 meses según la Ley 18.971."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Seminario de Investigación",
+   "cards": [
+    {
+     "front": "¿Qué es una pregunta de investigación?",
+     "back": "Una pregunta precisa que el trabajo busca responder. Debe ser acotada, relevante y posible de contestar con las fuentes disponibles."
+    },
+    {
+     "front": "¿Qué es una hipótesis?",
+     "back": "La respuesta provisional a la pregunta de investigación, que el trabajo intenta demostrar o refutar."
+    },
+    {
+     "front": "¿Qué es el estado del arte?",
+     "back": "La revisión de lo que ya se ha escrito sobre el tema, para mostrar qué se sabe y qué falta por investigar."
+    },
+    {
+     "front": "¿Qué es la investigación dogmática?",
+     "back": "La que analiza e interpreta normas, doctrina y jurisprudencia para sistematizar un área del derecho o proponer una solución."
+    },
+    {
+     "front": "¿Qué es la investigación empírica en derecho?",
+     "back": "La que estudia cómo funciona el derecho en la práctica con datos, por ejemplo encuestas, entrevistas o análisis estadístico de sentencias."
+    },
+    {
+     "front": "¿Qué es el marco teórico?",
+     "back": "Los conceptos y teorías desde los cuales se analiza el problema."
+    },
+    {
+     "front": "¿Qué partes tiene un proyecto de investigación?",
+     "back": "Título, problema, pregunta, hipótesis, objetivos general y específicos, metodología, marco teórico, índice tentativo, cronograma y bibliografía."
+    },
+    {
+     "front": "¿Cómo se redacta un objetivo?",
+     "back": "Con un verbo en infinitivo que se pueda verificar, como analizar, comparar, determinar o proponer."
+    },
+    {
+     "front": "¿Qué diferencia una fuente primaria de una secundaria en derecho?",
+     "back": "Las primarias son normas, sentencias y documentos originales. Las secundarias son las obras que las comentan."
+    },
+    {
+     "front": "¿Qué es una cita textual y cuándo usarla?",
+     "back": "Reproducir entre comillas las palabras de otro, con la referencia. Se usa cuando la formulación exacta importa."
+    },
+    {
+     "front": "¿Qué es una paráfrasis?",
+     "back": "Expresar con palabras propias la idea de otro autor. También debe citarse."
+    },
+    {
+     "front": "¿Qué hace una buena conclusión?",
+     "back": "Responde la pregunta de investigación, dice si se confirmó la hipótesis y señala los límites del trabajo y lo que queda por estudiar."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Seminario de Investigación",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "La respuesta provisional a la pregunta de investigación es la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hipótesis"
+        },
+        {
+         "key": "b",
+         "text": "Conclusión"
+        },
+        {
+         "key": "c",
+         "text": "Bibliografía"
+        },
+        {
+         "key": "d",
+         "text": "Cita"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La hipótesis.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La revisión de lo que ya se ha escrito sobre un tema es el:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cronograma"
+        },
+        {
+         "key": "b",
+         "text": "Estado del arte"
+        },
+        {
+         "key": "c",
+         "text": "Índice"
+        },
+        {
+         "key": "d",
+         "text": "Objetivo"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Estado del arte.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un trabajo que analiza estadísticamente 500 sentencias usa un método:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Dogmático"
+        },
+        {
+         "key": "b",
+         "text": "Empírico"
+        },
+        {
+         "key": "c",
+         "text": "Histórico puro"
+        },
+        {
+         "key": "d",
+         "text": "Literario"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Empírico.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "¿Cuál es una fuente primaria?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Un manual de derecho civil"
+        },
+        {
+         "key": "b",
+         "text": "Un artículo de revista"
+        },
+        {
+         "key": "c",
+         "text": "Una sentencia de la Corte Suprema"
+        },
+        {
+         "key": "d",
+         "text": "Una tesis"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Una sentencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "¿Cuál objetivo está bien redactado?",
+       "options": [
+        {
+         "key": "a",
+         "text": "Hablar sobre el divorcio"
+        },
+        {
+         "key": "b",
+         "text": "Analizar los criterios de la Corte Suprema sobre compensación económica entre 2015 y 2025"
+        },
+        {
+         "key": "c",
+         "text": "Todo sobre familia"
+        },
+        {
+         "key": "d",
+         "text": "Ver qué pasa"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Tiene verbo verificable, objeto y período.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Formula una pregunta de investigación acotada sobre un tema de derecho que te interese.",
+       "options": null,
+       "answer": null,
+       "explanation": "Respuesta abierta. Ejemplo: «¿Qué criterios usan los tribunales de familia de Concepción para fijar el monto de la compensación económica entre 2020 y 2025?». Debe ser precisa, acotada en tiempo o lugar y posible de responder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Semiología",
+   "cards": [
+    {
+     "front": "¿Qué diferencia a un síntoma de un signo?",
+     "back": "El síntoma lo refiere el paciente (dolor, náuseas). El signo lo constata el examinador (soplo, ictericia)."
+    },
+    {
+     "front": "¿Qué es un síndrome?",
+     "back": "Un conjunto de síntomas y signos que aparecen juntos y orientan a un mecanismo común, con distintas causas posibles. Ejemplo: síndrome anémico."
+    },
+    {
+     "front": "¿En qué orden se examina el abdomen y por qué?",
+     "back": "Inspección, auscultación, percusión y palpación. Se ausculta antes de palpar para no alterar los ruidos intestinales."
+    },
+    {
+     "front": "¿Qué es el signo de Murphy?",
+     "back": "El paciente detiene la inspiración por dolor al palpar profundo bajo el reborde costal derecho. Sugiere colecistitis aguda."
+    },
+    {
+     "front": "¿Qué es el signo de Blumberg?",
+     "back": "Dolor al descomprimir bruscamente el abdomen después de palparlo. Indica irritación peritoneal."
+    },
+    {
+     "front": "¿Dónde está el punto de McBurney?",
+     "back": "En la unión del tercio externo con los dos tercios internos de la línea entre la espina ilíaca anterosuperior derecha y el ombligo. El dolor ahí sugiere apendicitis."
+    },
+    {
+     "front": "¿Dónde se auscultan los focos cardíacos?",
+     "back": "Aórtico: 2.º espacio intercostal derecho junto al esternón. Pulmonar: 2.º izquierdo. Tricuspídeo: 4.º o 5.º izquierdo junto al esternón. Mitral: 5.º espacio en la línea medioclavicular izquierda (ápex)."
+    },
+    {
+     "front": "¿Qué es el frémito vocal y qué indica si aumenta?",
+     "back": "La vibración de la voz que se palpa en el tórax. Aumenta en la condensación pulmonar (neumonía) y disminuye en el derrame pleural y el neumotórax."
+    },
+    {
+     "front": "¿Qué hallazgos al examen sugieren un derrame pleural?",
+     "back": "Matidez a la percusión, frémito y murmullo vesicular disminuidos o abolidos en la base afectada."
+    },
+    {
+     "front": "¿Qué son las crepitaciones?",
+     "back": "Ruidos finos, discontinuos, que se oyen al final de la inspiración, como frotar pelo junto al oído. Aparecen en la neumonía, la insuficiencia cardíaca y la fibrosis."
+    },
+    {
+     "front": "¿Qué evalúa la escala de coma de Glasgow?",
+     "back": "La apertura ocular (1 a 4), la respuesta verbal (1 a 5) y la respuesta motora (1 a 6). Va de 3 a 15; 8 o menos indica coma."
+    },
+    {
+     "front": "¿Qué es la ictericia y desde qué nivel de bilirrubina se ve?",
+     "back": "La coloración amarilla de piel y mucosas por bilirrubina elevada. Se nota primero en las escleras, desde cerca de 2 a 3 mg/dl."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Semiología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "En el examen abdominal, la auscultación se hace:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Al final"
+        },
+        {
+         "key": "b",
+         "text": "Antes de palpar"
+        },
+        {
+         "key": "c",
+         "text": "Solo si hay dolor"
+        },
+        {
+         "key": "d",
+         "text": "Después de percutir y palpar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se ausculta antes de palpar para no alterar los ruidos intestinales.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un paciente detiene la inspiración al palpar bajo el reborde costal derecho. Es el signo de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Blumberg"
+        },
+        {
+         "key": "b",
+         "text": "Murphy"
+        },
+        {
+         "key": "c",
+         "text": "Rovsing"
+        },
+        {
+         "key": "d",
+         "text": "Psoas"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El signo de Murphy sugiere colecistitis aguda.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "Blumberg es el dolor a la descompresión."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El foco mitral se ausculta en:",
+       "options": [
+        {
+         "key": "a",
+         "text": "2.º espacio intercostal derecho"
+        },
+        {
+         "key": "b",
+         "text": "2.º espacio intercostal izquierdo"
+        },
+        {
+         "key": "c",
+         "text": "5.º espacio intercostal, línea medioclavicular izquierda"
+        },
+        {
+         "key": "d",
+         "text": "Borde esternal derecho bajo"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El foco mitral está en el ápex: 5.º espacio, línea medioclavicular izquierda.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el 2.º derecho es aórtico; el 2.º izquierdo, pulmonar."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Matidez, frémito abolido y murmullo vesicular abolido en una base pulmonar sugieren:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Neumonía"
+        },
+        {
+         "key": "b",
+         "text": "Neumotórax"
+        },
+        {
+         "key": "c",
+         "text": "Derrame pleural"
+        },
+        {
+         "key": "d",
+         "text": "Asma"
+        }
+       ],
+       "answer": "c",
+       "explanation": "El líquido separa el pulmón de la pared y no transmite la vibración ni el murmullo.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "en la neumonía el frémito aumenta; en el neumotórax hay hipersonoridad."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un paciente abre los ojos al dolor (2), emite palabras inapropiadas (3) y localiza el dolor (5). Su Glasgow es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "8"
+        },
+        {
+         "key": "b",
+         "text": "10"
+        },
+        {
+         "key": "c",
+         "text": "12"
+        },
+        {
+         "key": "d",
+         "text": "15"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Se suman las tres respuestas.",
+       "steps": [
+        {
+         "label": "Cálculo",
+         "text": "2 + 3 + 5 = 10."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "¿Cómo distinguirías al examen físico una neumonía de un derrame pleural en la misma base pulmonar?",
+       "options": null,
+       "answer": null,
+       "explanation": "Las dos dan matidez. En la neumonía el frémito vocal está aumentado y se oyen crepitaciones y a veces soplo tubario, porque el pulmón condensado transmite mejor. En el derrame el frémito y el murmullo vesicular están disminuidos o abolidos, porque el líquido aísla."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Teoría de los Derechos y Acciones Constitucionales",
+   "cards": [
+    {
+     "front": "¿Qué son los derechos fundamentales?",
+     "back": "Los derechos que la Constitución reconoce a las personas por su dignidad, que limitan al poder estatal y, en ciertos casos, a los particulares."
+    },
+    {
+     "front": "¿Qué artículo de la Constitución chilena enumera los derechos?",
+     "back": "El artículo 19, en sus distintos numerales."
+    },
+    {
+     "front": "¿Qué es el recurso (acción) de protección?",
+     "back": "Una acción del artículo 20 para quien, por actos u omisiones arbitrarios o ilegales, sufre privación, perturbación o amenaza en el ejercicio de ciertos derechos del artículo 19."
+    },
+    {
+     "front": "¿Ante qué tribunal se interpone el recurso de protección y en qué plazo?",
+     "back": "Ante la Corte de Apelaciones respectiva, dentro de 30 días corridos desde el acto o desde que se tuvo noticia de él, según el auto acordado de la Corte Suprema."
+    },
+    {
+     "front": "¿Qué tribunal conoce la apelación de un recurso de protección?",
+     "back": "La Corte Suprema."
+    },
+    {
+     "front": "¿Qué protege el recurso de amparo (hábeas corpus)?",
+     "back": "La libertad personal y la seguridad individual frente a arrestos, detenciones o prisiones ilegales, u otras privaciones o amenazas a esa libertad (artículo 21)."
+    },
+    {
+     "front": "¿Qué es el amparo económico?",
+     "back": "Una acción de la Ley 18.971 que protege el derecho a desarrollar cualquier actividad económica lícita (artículo 19 N.° 21). Es una acción popular."
+    },
+    {
+     "front": "¿Qué es el requerimiento de inaplicabilidad por inconstitucionalidad?",
+     "back": "Una acción ante el Tribunal Constitucional para que un precepto legal no se aplique en una gestión pendiente porque su aplicación resultaría contraria a la Constitución (artículo 93 N.° 6)."
+    },
+    {
+     "front": "¿Qué es la acción de inconstitucionalidad?",
+     "back": "La que permite al Tribunal Constitucional declarar inconstitucional, con efectos generales, un precepto ya declarado inaplicable (artículo 93 N.° 7)."
+    },
+    {
+     "front": "¿Qué es el principio de proporcionalidad?",
+     "back": "Un test para evaluar si una restricción de derechos es legítima: idoneidad, necesidad y proporcionalidad en sentido estricto."
+    },
+    {
+     "front": "¿Qué es la eficacia horizontal de los derechos fundamentales?",
+     "back": "Que los derechos también se pueden oponer frente a particulares, no solo frente al Estado. El recurso de protección chileno procede contra particulares."
+    },
+    {
+     "front": "¿Qué es el contenido esencial de un derecho?",
+     "back": "El núcleo que el legislador no puede afectar al regular o limitar un derecho (artículo 19 N.° 26)."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Teoría de los Derechos y Acciones Constitucionales",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El recurso de protección está en el artículo:",
+       "options": [
+        {
+         "key": "a",
+         "text": "19"
+        },
+        {
+         "key": "b",
+         "text": "20"
+        },
+        {
+         "key": "c",
+         "text": "21"
+        },
+        {
+         "key": "d",
+         "text": "93"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El artículo 20 regula la acción de protección.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "el 19 enumera los derechos; el 21 es el amparo."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "El recurso de protección se presenta ante:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El juzgado de garantía"
+        },
+        {
+         "key": "b",
+         "text": "La Corte de Apelaciones"
+        },
+        {
+         "key": "c",
+         "text": "El Tribunal Constitucional"
+        },
+        {
+         "key": "d",
+         "text": "La Contraloría"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ante la Corte de Apelaciones respectiva.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Una persona detenida sin orden ni flagrancia puede usar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El amparo económico"
+        },
+        {
+         "key": "b",
+         "text": "El recurso de amparo"
+        },
+        {
+         "key": "c",
+         "text": "La inaplicabilidad"
+        },
+        {
+         "key": "d",
+         "text": "La acción de nulidad de derecho público"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El amparo protege la libertad personal.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "El requerimiento de inaplicabilidad lo resuelve:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La Corte Suprema"
+        },
+        {
+         "key": "b",
+         "text": "El Tribunal Constitucional"
+        },
+        {
+         "key": "c",
+         "text": "La Corte de Apelaciones"
+        },
+        {
+         "key": "d",
+         "text": "El Senado"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El Tribunal Constitucional, según el artículo 93.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El test de proporcionalidad examina:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Idoneidad, necesidad y proporcionalidad en sentido estricto"
+        },
+        {
+         "key": "b",
+         "text": "Legalidad, oportunidad y mérito"
+        },
+        {
+         "key": "c",
+         "text": "Competencia, plazo y forma"
+        },
+        {
+         "key": "d",
+         "text": "Culpa, daño y causalidad"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Son los tres pasos del test.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Una clínica privada se niega arbitrariamente a entregar a un paciente su ficha clínica. ¿Procede un recurso de protección contra un particular? Fundamenta.",
+       "options": null,
+       "answer": null,
+       "explanation": "Sí puede proceder. El artículo 20 se refiere a actos u omisiones arbitrarios o ilegales sin limitarlos a autoridades, y la jurisprudencia lo admite contra particulares. La dificultad es que el derecho a la ficha clínica está en la Ley 20.584, no en el artículo 19, así que hay que vincularlo a un derecho protegido; los tribunales suelen usar el derecho de propiedad sobre bienes incorporales (artículo 19 N.° 24). Debe presentarse dentro de 30 días. También existe el reclamo ante el prestador y la Superintendencia de Salud."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Traumatología y Ortopedia",
+   "cards": [
+    {
+     "front": "¿Qué es una fractura expuesta y cómo se maneja?",
+     "back": "Una fractura comunicada con el exterior por una herida. Requiere antibióticos precoces, profilaxis antitetánica, aseo quirúrgico y estabilización."
+    },
+    {
+     "front": "¿Qué es el síndrome compartimental?",
+     "back": "El aumento de presión dentro de un compartimento muscular cerrado que compromete la circulación. Su signo más precoz es el dolor desproporcionado, que aumenta con el estiramiento pasivo. Requiere fasciotomía."
+    },
+    {
+     "front": "¿Qué evalúa la secuencia ABCDE del trauma?",
+     "back": "Vía aérea con control de columna cervical, respiración, circulación con control de hemorragias, déficit neurológico y exposición con control de la temperatura."
+    },
+    {
+     "front": "¿Qué fractura es típica en una mujer mayor que cae sobre la mano extendida?",
+     "back": "La fractura del radio distal (de Colles), con desplazamiento dorsal del fragmento."
+    },
+    {
+     "front": "¿Qué fractura de cadera tiene riesgo de necrosis de la cabeza femoral?",
+     "back": "La fractura del cuello femoral, sobre todo si está desplazada, porque interrumpe la irrigación de la cabeza."
+    },
+    {
+     "front": "¿Qué hace sospechar una fractura de escafoides?",
+     "back": "Dolor en la tabaquera anatómica después de una caída sobre la mano. Aunque la radiografía inicial sea normal, se inmoviliza porque tiene riesgo de necrosis y no unión."
+    },
+    {
+     "front": "¿Qué evalúan los test de Lachman y del cajón anterior?",
+     "back": "La integridad del ligamento cruzado anterior de la rodilla."
+    },
+    {
+     "front": "¿Qué maniobra evalúa una lesión del menisco?",
+     "back": "La de McMurray, entre otras: un chasquido o dolor al rotar la rodilla en flexión sugiere lesión meniscal."
+    },
+    {
+     "front": "¿Cuáles son los signos de alarma en un lumbago?",
+     "back": "Edad mayor de 50 o menor de 20, trauma importante, fiebre, baja de peso, antecedente de cáncer, déficit neurológico, retención urinaria o anestesia en silla de montar."
+    },
+    {
+     "front": "¿Qué es el síndrome de cauda equina?",
+     "back": "La compresión de las raíces lumbosacras bajas: anestesia en silla de montar, retención urinaria y debilidad de piernas. Es una urgencia quirúrgica."
+    },
+    {
+     "front": "¿Qué es la displasia del desarrollo de cadera y cómo se pesquisa en Chile?",
+     "back": "Un desarrollo anormal de la articulación de la cadera del recién nacido. Se pesquisa con examen físico (Ortolani y Barlow) y radiografía de pelvis a los 3 meses, con garantía GES."
+    },
+    {
+     "front": "¿Qué nervio se comprime en el síndrome del túnel carpiano?",
+     "back": "El nervio mediano, en la muñeca. Da parestesias en los dedos pulgar, índice y medio, peores de noche."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Traumatología y Ortopedia",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El signo más precoz del síndrome compartimental es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ausencia de pulsos"
+        },
+        {
+         "key": "b",
+         "text": "Dolor desproporcionado que aumenta con el estiramiento pasivo"
+        },
+        {
+         "key": "c",
+         "text": "Parálisis"
+        },
+        {
+         "key": "d",
+         "text": "Palidez"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El dolor desproporcionado aparece antes; la ausencia de pulsos es tardía.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Una caída sobre la mano con dolor en la tabaquera anatómica y radiografía normal se maneja:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Sin tratamiento"
+        },
+        {
+         "key": "b",
+         "text": "Inmovilizando y repitiendo el estudio"
+        },
+        {
+         "key": "c",
+         "text": "Con cirugía inmediata"
+        },
+        {
+         "key": "d",
+         "text": "Con AINE y alta sin control"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La fractura de escafoides puede no verse al inicio y tiene riesgo de necrosis.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "El test de Lachman evalúa:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Menisco medial"
+        },
+        {
+         "key": "b",
+         "text": "Ligamento cruzado anterior"
+        },
+        {
+         "key": "c",
+         "text": "Ligamento colateral lateral"
+        },
+        {
+         "key": "d",
+         "text": "Tendón rotuliano"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El Lachman evalúa el ligamento cruzado anterior.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Un paciente con lumbago presenta retención urinaria y anestesia perineal. Hay que sospechar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Lumbago mecánico"
+        },
+        {
+         "key": "b",
+         "text": "Síndrome de cauda equina"
+        },
+        {
+         "key": "c",
+         "text": "Contractura muscular"
+        },
+        {
+         "key": "d",
+         "text": "Pielonefritis"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es una urgencia quirúrgica.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Parestesias nocturnas en pulgar, índice y medio sugieren compresión del nervio:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cubital"
+        },
+        {
+         "key": "b",
+         "text": "Radial"
+        },
+        {
+         "key": "c",
+         "text": "Mediano"
+        },
+        {
+         "key": "d",
+         "text": "Axilar"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Es el síndrome del túnel carpiano.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica el manejo inicial de una fractura expuesta de tibia.",
+       "options": null,
+       "answer": null,
+       "explanation": "Evaluar con ABCDE, controlar el sangrado, cubrir la herida con un apósito estéril, inmovilizar, iniciar antibióticos endovenosos precoces y profilaxis antitetánica, y llevar a pabellón para aseo quirúrgico, desbridamiento y estabilización de la fractura."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Urología",
+   "cards": [
+    {
+     "front": "¿Qué síntomas produce la hiperplasia prostática benigna?",
+     "back": "Síntomas obstructivos (chorro débil, esfuerzo, goteo, vaciado incompleto) e irritativos (urgencia, frecuencia, nicturia)."
+    },
+    {
+     "front": "¿Qué fármacos se usan en la hiperplasia prostática benigna?",
+     "back": "Alfabloqueadores (tamsulosina), que relajan el músculo liso prostático, e inhibidores de la 5-alfa reductasa (finasterida), que reducen el tamaño de la próstata."
+    },
+    {
+     "front": "¿Para qué sirve el antígeno prostático específico (APE)?",
+     "back": "Para orientar el estudio del cáncer de próstata. No es específico de cáncer: también sube en la hiperplasia, la prostatitis y tras manipular la próstata."
+    },
+    {
+     "front": "¿Cómo se manifiesta un cólico renal?",
+     "back": "Dolor lumbar intenso, de inicio brusco, que irradia hacia la ingle o los genitales, con agitación, náuseas y a veces hematuria."
+    },
+    {
+     "front": "¿Qué cálculos renales son los más frecuentes?",
+     "back": "Los de oxalato de calcio."
+    },
+    {
+     "front": "¿Cuándo un cálculo renal requiere manejo urgente?",
+     "back": "Si hay obstrucción con infección (fiebre), riñón único obstruido, insuficiencia renal aguda o dolor que no cede. La obstrucción infectada se drena de urgencia."
+    },
+    {
+     "front": "¿Qué es la torsión testicular y por qué es una urgencia?",
+     "back": "La torsión del cordón espermático, que corta la irrigación del testículo. Da dolor testicular súbito y requiere cirugía dentro de las primeras 6 horas para salvarlo."
+    },
+    {
+     "front": "¿Qué diferencia la torsión testicular de la epididimitis?",
+     "back": "En la torsión el dolor es súbito, el testículo está alto y el reflejo cremasteriano suele estar ausente. En la epididimitis el inicio es gradual, con fiebre o síntomas urinarios, y el dolor puede aliviar al elevar el testículo (signo de Prehn)."
+    },
+    {
+     "front": "¿Qué sugiere una hematuria macroscópica indolora en un fumador mayor?",
+     "back": "Un cáncer urotelial de vejiga, hasta demostrar lo contrario. Se estudia con imágenes y cistoscopía."
+    },
+    {
+     "front": "¿Qué es el varicocele?",
+     "back": "La dilatación de las venas del plexo pampiniforme, más frecuente a la izquierda. Puede afectar la fertilidad."
+    },
+    {
+     "front": "¿Qué es la criptorquidia y por qué se opera?",
+     "back": "El testículo que no descendió al escroto. Se opera (orquidopexia) antes de los 2 años para preservar la fertilidad y facilitar la vigilancia del riesgo de cáncer."
+    },
+    {
+     "front": "¿Qué tumor testicular es el más frecuente en hombres jóvenes?",
+     "back": "El seminoma, un tumor de células germinales. Se presenta como un aumento de volumen testicular indoloro."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Urología",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Un fármaco que relaja el músculo liso prostático y mejora el chorro es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Finasterida"
+        },
+        {
+         "key": "b",
+         "text": "Tamsulosina"
+        },
+        {
+         "key": "c",
+         "text": "Furosemida"
+        },
+        {
+         "key": "d",
+         "text": "Oxibutinina"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La tamsulosina es un alfabloqueador.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la finasterida reduce el tamaño de la próstata en meses."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Un adolescente con dolor testicular súbito, testículo alto y sin reflejo cremasteriano necesita:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Antibióticos y control"
+        },
+        {
+         "key": "b",
+         "text": "Exploración quirúrgica urgente"
+        },
+        {
+         "key": "c",
+         "text": "Ecografía en una semana"
+        },
+        {
+         "key": "d",
+         "text": "Analgesia y alta"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es una torsión testicular hasta demostrar lo contrario.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Los cálculos renales más frecuentes son de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ácido úrico"
+        },
+        {
+         "key": "b",
+         "text": "Cistina"
+        },
+        {
+         "key": "c",
+         "text": "Oxalato de calcio"
+        },
+        {
+         "key": "d",
+         "text": "Estruvita"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Los de oxalato de calcio son los más frecuentes.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Hematuria macroscópica indolora en un fumador de 65 años debe hacer sospechar:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Infección urinaria"
+        },
+        {
+         "key": "b",
+         "text": "Cáncer de vejiga"
+        },
+        {
+         "key": "c",
+         "text": "Cólico renal"
+        },
+        {
+         "key": "d",
+         "text": "Hiperplasia prostática"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Hay que descartar un cáncer urotelial.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Un cálculo ureteral obstructivo con fiebre requiere:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Solo analgesia"
+        },
+        {
+         "key": "b",
+         "text": "Drenaje urgente de la vía urinaria y antibióticos"
+        },
+        {
+         "key": "c",
+         "text": "Esperar la expulsión espontánea"
+        },
+        {
+         "key": "d",
+         "text": "Litotripsia electiva en un mes"
+        }
+       ],
+       "answer": "b",
+       "explanation": "La obstrucción infectada puede llevar a sepsis.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica por qué un APE elevado no basta para diagnosticar cáncer de próstata.",
+       "options": null,
+       "answer": null,
+       "explanation": "Porque el APE es específico de la próstata pero no del cáncer: también sube en la hiperplasia, la prostatitis, después de un tacto rectal o de una biopsia. El diagnóstico de cáncer requiere una biopsia, habitualmente orientada por resonancia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Ética Médica",
+   "cards": [
+    {
+     "front": "¿Qué estableció el Código de Núremberg (1947)?",
+     "back": "Los primeros principios de la investigación en humanos tras los juicios a médicos nazis. El primero: el consentimiento voluntario del sujeto es absolutamente esencial."
+    },
+    {
+     "front": "¿Qué es la Declaración de Helsinki?",
+     "back": "Los principios éticos de la Asociación Médica Mundial para la investigación médica en seres humanos, actualizados periódicamente desde 1964."
+    },
+    {
+     "front": "¿Cuáles son los tres principios del Informe Belmont (1979)?",
+     "back": "Respeto por las personas, beneficencia y justicia."
+    },
+    {
+     "front": "¿Qué ley regula la investigación científica en seres humanos en Chile?",
+     "back": "La Ley 20.120 (2006), sobre investigación científica en el ser humano, su genoma, y que prohíbe la clonación humana."
+    },
+    {
+     "front": "¿Qué es un comité ético-científico?",
+     "back": "Un órgano que evalúa y aprueba los proyectos de investigación en humanos para proteger los derechos, la seguridad y el bienestar de los participantes."
+    },
+    {
+     "front": "¿Qué es el principio del doble efecto?",
+     "back": "Permite una acción con un efecto bueno buscado y uno malo previsto pero no buscado, si el malo no es el medio para el bueno y hay proporción. Ejemplo: sedación paliativa que puede acortar la vida."
+    },
+    {
+     "front": "¿Qué es la limitación del esfuerzo terapéutico?",
+     "back": "No iniciar o retirar tratamientos que solo prolongan la agonía sin beneficio razonable para el paciente. Se considera buena práctica, no eutanasia."
+    },
+    {
+     "front": "¿Qué es la objeción de conciencia?",
+     "back": "La negativa de un profesional a realizar un acto por razones morales. En la Ley 21.030 debe manifestarse por escrito y previamente, y no exime de atender una urgencia."
+    },
+    {
+     "front": "¿Qué establece la Ley 21.030 (2017)?",
+     "back": "Despenaliza la interrupción voluntaria del embarazo en tres causales: riesgo vital de la mujer, inviabilidad fetal de carácter letal y embarazo por violación, con plazos para esta última."
+    },
+    {
+     "front": "¿Qué es la capacidad para tomar decisiones?",
+     "back": "La aptitud de un paciente para entender la información, apreciar su situación, razonar sobre las opciones y comunicar una decisión. Se evalúa para cada decisión concreta."
+    },
+    {
+     "front": "¿Qué es el paternalismo médico?",
+     "back": "Que el médico decida por el paciente lo que considera su bien, sin respetar su autonomía."
+    },
+    {
+     "front": "¿Qué es la confidencialidad y cuándo puede romperse?",
+     "back": "El deber de reservar la información del paciente. Se puede romper por mandato legal (enfermedades de notificación obligatoria, denuncia de delitos) o para evitar un daño grave a terceros."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ética Médica",
+     "minutes": 20,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "Los tres principios del Informe Belmont son:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Autonomía, beneficencia y no maleficencia"
+        },
+        {
+         "key": "b",
+         "text": "Respeto por las personas, beneficencia y justicia"
+        },
+        {
+         "key": "c",
+         "text": "Justicia, solidaridad y verdad"
+        },
+        {
+         "key": "d",
+         "text": "Confidencialidad, veracidad y fidelidad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Respeto por las personas, beneficencia y justicia.",
+       "steps": [
+        {
+         "label": "Descarta",
+         "text": "la alternativa a) mezcla principios de Beauchamp y Childress."
+        },
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Retirar la ventilación mecánica a un paciente sin posibilidad de recuperación, de acuerdo con la familia, es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Eutanasia activa"
+        },
+        {
+         "key": "b",
+         "text": "Limitación del esfuerzo terapéutico"
+        },
+        {
+         "key": "c",
+         "text": "Suicidio asistido"
+        },
+        {
+         "key": "d",
+         "text": "Abandono de paciente"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Retirar un tratamiento fútil es limitación del esfuerzo terapéutico, no eutanasia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Administrar morfina para aliviar el dolor de un paciente terminal, aunque pueda adelantar la muerte, se justifica por:",
+       "options": [
+        {
+         "key": "a",
+         "text": "El paternalismo"
+        },
+        {
+         "key": "b",
+         "text": "El principio del doble efecto"
+        },
+        {
+         "key": "c",
+         "text": "La objeción de conciencia"
+        },
+        {
+         "key": "d",
+         "text": "El principio de precaución"
+        }
+       ],
+       "answer": "b",
+       "explanation": "El efecto buscado es aliviar el dolor; adelantar la muerte es previsto pero no buscado.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "En Chile, la investigación en seres humanos está regulada por la:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Ley 20.120"
+        },
+        {
+         "key": "b",
+         "text": "Ley 20.584"
+        },
+        {
+         "key": "c",
+         "text": "Ley 19.966"
+        },
+        {
+         "key": "d",
+         "text": "Ley 21.030"
+        }
+       ],
+       "answer": "a",
+       "explanation": "La Ley 20.120 regula la investigación científica en el ser humano.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Según la Ley 21.030, la objeción de conciencia:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Permite negarse a atender una urgencia"
+        },
+        {
+         "key": "b",
+         "text": "Debe manifestarse por escrito y previamente"
+        },
+        {
+         "key": "c",
+         "text": "Se puede invocar sin aviso"
+        },
+        {
+         "key": "d",
+         "text": "Solo la pueden ejercer los pacientes"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Debe manifestarse por escrito y antes; no exime de atender una urgencia.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Explica cómo evaluarías si un paciente tiene capacidad para rechazar una cirugía.",
+       "options": null,
+       "answer": null,
+       "explanation": "Se evalúa para esa decisión concreta si el paciente entiende la información (qué cirugía, riesgos, alternativas), aprecia que se aplica a él, razona de forma coherente con sus valores y comunica una decisión estable. Si cumple los cuatro criterios, puede rechazar la cirugía aunque el médico no esté de acuerdo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subjectName": "Ética Profesional",
+   "cards": [
+    {
+     "front": "¿Quién otorga el título de abogado en Chile?",
+     "back": "La Corte Suprema, en audiencia pública, previo juramento (artículos 521 y 522 del Código Orgánico de Tribunales)."
+    },
+    {
+     "front": "¿Es obligatorio colegiarse para ejercer como abogado?",
+     "back": "No. Desde 1981 la afiliación al Colegio de Abogados es voluntaria."
+    },
+    {
+     "front": "¿Qué texto regula la ética del abogado colegiado?",
+     "back": "El Código de Ética Profesional del Colegio de Abogados de Chile, vigente desde 2011."
+    },
+    {
+     "front": "¿Qué es el secreto profesional?",
+     "back": "El deber y el derecho del abogado de guardar reserva sobre lo que conoce por su encargo. Se mantiene después de terminado el encargo."
+    },
+    {
+     "front": "¿Qué sanciona el artículo 231 del Código Penal?",
+     "back": "Al abogado o procurador que, con abuso malicioso de su oficio, perjudica a su cliente o descubre sus secretos."
+    },
+    {
+     "front": "¿Qué es el deber de lealtad?",
+     "back": "Actuar en el interés del cliente, sin anteponer intereses propios o de terceros, y evitar los conflictos de interés."
+    },
+    {
+     "front": "¿Qué deber de información tiene el abogado?",
+     "back": "Mantener al cliente informado del estado del asunto, de sus riesgos y alternativas, y de los costos."
+    },
+    {
+     "front": "¿Puede el abogado asegurar el resultado de un juicio?",
+     "back": "No. Debe dar una opinión honesta y prudente, sin prometer resultados."
+    },
+    {
+     "front": "¿Qué deber tiene el abogado frente al tribunal?",
+     "back": "No inducir a error al juez con afirmaciones falsas ni prueba que sabe falsa, y actuar con respeto y buena fe procesal."
+    },
+    {
+     "front": "¿Qué es la cuota litis?",
+     "back": "Un pacto en que los honorarios se calculan como un porcentaje de lo que se obtenga en el juicio."
+    },
+    {
+     "front": "¿Qué debe hacer el abogado si renuncia a un patrocinio?",
+     "back": "Avisar al cliente y seguir actuando hasta que transcurra el plazo legal, para no dejarlo en indefensión."
+    },
+    {
+     "front": "¿Quién sanciona las faltas éticas de un abogado no colegiado?",
+     "back": "Los tribunales de justicia, por la vía de los recursos y la jurisdicción disciplinaria, ya que el Colegio solo juzga a sus afiliados."
+    }
+   ],
+   "exams": [
+    {
+     "number": 1,
+     "title": "Ética Profesional",
+     "minutes": 15,
+     "passMark": {
+      "need": 4,
+      "total": 6
+     },
+     "questions": [
+      {
+       "n": 1,
+       "text": "El título de abogado lo otorga:",
+       "options": [
+        {
+         "key": "a",
+         "text": "La universidad"
+        },
+        {
+         "key": "b",
+         "text": "El Colegio de Abogados"
+        },
+        {
+         "key": "c",
+         "text": "La Corte Suprema"
+        },
+        {
+         "key": "d",
+         "text": "El Ministerio de Justicia"
+        }
+       ],
+       "answer": "c",
+       "explanation": "La Corte Suprema.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa c)."
+        }
+       ]
+      },
+      {
+       "n": 2,
+       "text": "La colegiatura de los abogados en Chile es:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Obligatoria"
+        },
+        {
+         "key": "b",
+         "text": "Voluntaria"
+        },
+        {
+         "key": "c",
+         "text": "Obligatoria solo en Santiago"
+        },
+        {
+         "key": "d",
+         "text": "Requisito para jurar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Es voluntaria desde 1981.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Un abogado revela a la contraparte lo que su cliente le confió. Infringe el deber de:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Secreto profesional"
+        },
+        {
+         "key": "b",
+         "text": "Diligencia"
+        },
+        {
+         "key": "c",
+         "text": "Cortesía"
+        },
+        {
+         "key": "d",
+         "text": "Publicidad"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Secreto profesional.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Prometer al cliente que el juicio se ganará:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Es correcto si el caso es bueno"
+        },
+        {
+         "key": "b",
+         "text": "Es contrario a la ética"
+        },
+        {
+         "key": "c",
+         "text": "Es obligatorio"
+        },
+        {
+         "key": "d",
+         "text": "Solo se permite por escrito"
+        }
+       ],
+       "answer": "b",
+       "explanation": "No se pueden asegurar resultados.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa b)."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "text": "El pacto de honorarios como porcentaje de lo obtenido se llama:",
+       "options": [
+        {
+         "key": "a",
+         "text": "Cuota litis"
+        },
+        {
+         "key": "b",
+         "text": "Arancel"
+        },
+        {
+         "key": "c",
+         "text": "Iguala"
+        },
+        {
+         "key": "d",
+         "text": "Fianza"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Cuota litis.",
+       "steps": [
+        {
+         "label": "Resultado",
+         "text": "alternativa a)."
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Describe un conflicto de interés y qué debe hacer el abogado ante él.",
+       "options": null,
+       "answer": null,
+       "explanation": "Ejemplo: asesorar a dos socios que están en disputa por la misma empresa. El abogado debe informar a los clientes, abstenerse de representar intereses contrapuestos y, si no puede asegurar su lealtad a cada uno, rechazar o dejar el encargo."
       }
      ]
     }
