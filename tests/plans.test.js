@@ -62,3 +62,22 @@ test('the UNAB computer engineering plan has 10 semesters and 48 courses', () =>
   assert.equal(plan.semesters.flat().length, 48);
   assert.ok(plan.semesters[3].includes('Electricidad y Magnetismo'));
 });
+
+test('the UCSC electronics plan has 11 semesters and no repeated course name', () => {
+  const plan = Plans.find(p => p.id === 'civil-electronica-ucsc');
+  assert.equal(plan.kind, 'tecnologia');
+  assert.equal(plan.semesters.length, 11);
+  const names = plan.semesters.flat();
+  assert.equal(names.length, 51);
+  assert.equal(new Set(names).size, names.length);
+});
+
+test('a pack tied to a career kind only fits subjects of that kind', () => {
+  let s = Store.addPlan(Store.emptyState(), { name: 'Derecho', kind: 'derecho', semesters: [['Ética Profesional']] });
+  s = Store.addPlan(s, { name: 'Electrónica', kind: 'tecnologia', semesters: [['Ética Profesional']] });
+  const [law, tech] = s.subjects;
+  const pack = { subjectName: 'Ética Profesional', kind: 'derecho', cards: [], exams: [] };
+  assert.equal(Store.packFits(s, law.id, pack), true);
+  assert.equal(Store.packFits(s, tech.id, pack), false);
+  assert.equal(Store.packFits(s, tech.id, { ...pack, kind: undefined }), true);
+});

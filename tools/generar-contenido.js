@@ -1,7 +1,8 @@
 // Bundles ../contenido/ into js/contenido.js, which the app adds to the matching subjects on start.
 //  - contenido/<course>/: tarjetas.md + exam .md files for a Canvas course (COURSES maps folder → Canvas id).
 //  - contenido/medicina/<NN-name>.md: cards for the Medicine example subject built from ../examenes/<NN-name>.md.
-//  - contenido/asignaturas/<Subject name>/: tarjetas.md + exam .md files for every subject with that exact name (study plans).
+//  - contenido/asignaturas/<Subject name>/: tarjetas.md + exam .md files for every subject with that exact name (study plans);
+//    an optional tipo.txt limits it to careers of that kind.
 // Run: node tools/generar-contenido.js
 const fs = require('node:fs');
 const path = require('node:path');
@@ -41,7 +42,12 @@ function medicinePack(file) {
 
 const medicineDir = path.join(contentDir, 'medicina');
 const subjectsDir = path.join(contentDir, 'asignaturas');
-const subjectPack = name => ({ subjectName: name, label: name, ...folderPack(path.join('asignaturas', name)) });
+// An optional tipo.txt (e.g. "derecho") keeps a pack to careers of that kind, for names two careers share with different content.
+function subjectPack(name) {
+  const kindFile = path.join(subjectsDir, name, 'tipo.txt');
+  const kind = fs.existsSync(kindFile) ? fs.readFileSync(kindFile, 'utf8').trim() : '';
+  return { subjectName: name, label: name, ...(kind ? { kind } : {}), ...folderPack(path.join('asignaturas', name)) };
+}
 const packs = [
   ...Object.entries(COURSES).map(([dir, id]) => coursePack(dir, id)),
   ...(fs.existsSync(medicineDir) ? fs.readdirSync(medicineDir).filter(f => f.endsWith('.md')).sort().map(medicinePack) : []),

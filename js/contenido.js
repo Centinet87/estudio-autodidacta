@@ -26725,6 +26725,7 @@ window.CONTENIDO = {
   },
   {
    "subjectName": "Ética Profesional",
+   "kind": "derecho",
    "cards": [
     {
      "front": "¿Quién otorga el título de abogado en Chile?",

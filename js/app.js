@@ -177,7 +177,7 @@
     let added = 0;
     for (const pack of (window.CONTENIDO && window.CONTENIDO.packs) || []) {
       // A study plan subject may sit in two careers (e.g. Habilidades Comunicativas): each gets the material.
-      for (const subject of next.subjects.filter(s => (pack.canvasId ? s.canvasId === pack.canvasId : s.name === pack.subjectName))) {
+      for (const subject of next.subjects.filter(s => (pack.canvasId ? s.canvasId === pack.canvasId : s.name === pack.subjectName) && Store.packFits(next, s.id, pack))) {
         const [withPack, n] = Store.addPack(next, subject.id, pack);
         next = withPack;
         added += n;

@@ -31,6 +31,11 @@
     return (sem && state.careers.find(c => c.id === sem.careerId)) || null;
   }
 
+  /** A pack with a kind (e.g. law ethics) only goes to subjects of careers of that kind; one without a kind fits any. */
+  function packFits(state, subjectId, pack) {
+    return !pack.kind || careerKind(careerOf(state, subjectId), state) === pack.kind;
+  }
+
   /** The state seen from one career: only its subjects and their cards, exams, notes. A null career sees everything. */
   function scope(state, careerId) {
     if (!careerId) return state;
@@ -487,7 +492,7 @@
 
   const api = {
     STORAGE_KEY, PALETTE, emptyState, defaultSettings, uid, validate, load, save, replaceIn, removeFrom, planCareer, undoReview, togglePause,
-    addSubject, removeSubject, addCareer, addSemester, removeCareer, removeSemester, moveSubject, placeSubjects, addSeed, addPlan, careerKind, careerOf, scope, CAREER_KINDS, addCards, addExam, addGeneratedExam, addPack, questionCard, fillExamCards, markMissed, recordAttempt, setLife, clearLife, logActivity, streak, lastDays, weekMinutes, activityGrid,
+    addSubject, removeSubject, addCareer, addSemester, removeCareer, removeSemester, moveSubject, placeSubjects, addSeed, addPlan, careerKind, careerOf, packFits, scope, CAREER_KINDS, addCards, addExam, addGeneratedExam, addPack, questionCard, fillExamCards, markMissed, recordAttempt, setLife, clearLife, logActivity, streak, lastDays, weekMinutes, activityGrid,
   };
   root.Store = api;
   if (typeof module !== 'undefined') module.exports = api;
