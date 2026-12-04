@@ -148,7 +148,9 @@ Tiempo sugerido: 20 minutos. Aprobado: 3 de 4.
     const missing = (window.PLANES || []).filter(p => !Store.planCareer(state, p));
     if (!missing.length) return null;
     const add = plan => {
-      App.commit(Store.addPlan(App.state, plan));
+      App.commit(Store.addPlan(App.state, plan), { render: false });
+      App.loadContent(); // the plan's subjects that have study material get it right away
+      App.render();
       toast(`Agregué «${plan.name}»: ${plural(plan.semesters.length, 'semestre', 'semestres')} y ${plural(plan.semesters.flat().length, 'materia', 'materias')}.`);
     };
     return h('div', { class: 'row wrap plan-bar' }, h('span', { class: 'muted small' }, 'Mallas listas:'),
@@ -202,7 +204,7 @@ Tiempo sugerido: 20 minutos. Aprobado: 3 de 4.
       const { cards, skipped } = Parser.parseCardLines(text);
       if (!cards.length) { toast('Escribe al menos una línea con «pregunta | respuesta».', 'error'); return; }
       App.commit(Store.addCards(App.state, subject.id, cards));
-      toast(`Agregué ${plural(cards.length, 'tarjeta', 'tarjetas')}${skipped ? `; salté ${skipped} líneas sin «|»` : ''}.`);
+      toast(`Agregué ${plural(cards.length, 'tarjeta', 'tarjetas')}${skipped ? `; salté ${plural(skipped, 'línea', 'líneas')} sin «|»` : ''}.`);
     };
     return h('form', { class: 'panel stack', onsubmit: add },
       h('h3', null, 'Agregar tarjetas'),
@@ -212,18 +214,19 @@ Tiempo sugerido: 20 minutos. Aprobado: 3 de 4.
       h('div', { class: 'row end' }, h('button', { class: 'btn primary', type: 'submit' }, 'Agregar')));
   }
 
-  function editCard(card, row) {
+  function editCard(card, row, redraw) {
     let front = card.front;
     let back = card.back;
     const saveCard = e => {
       e.preventDefault();
       if (!front.trim() || (!back.trim() && !Srs.hasCloze(front))) return;
-      App.commit(Store.replaceIn(App.state, 'cards', { ...card, front: front.trim(), back: back.trim() }));
+      App.commit(Store.replaceIn(App.state, 'cards', { ...card, front: front.trim(), back: back.trim() }), { render: false });
+      redraw();
     };
     row.replaceChildren(h('form', { class: 'stack', onsubmit: saveCard },
       h('textarea', { class: 'input', rows: 2, value: front, 'aria-label': 'Pregunta', oninput: e => { front = e.target.value; } }),
       h('textarea', { class: 'input', rows: 2, value: back, 'aria-label': 'Respuesta', oninput: e => { back = e.target.value; } }),
-      h('div', { class: 'row end' }, h('button', { class: 'btn ghost', type: 'button', onclick: () => App.render() }, 'Cancelar'), h('button', { class: 'btn primary', type: 'submit' }, 'Guardar'))));
+      h('div', { class: 'row end' }, h('button', { class: 'btn ghost', type: 'button', onclick: redraw }, 'Cancelar'), h('button', { class: 'btn primary', type: 'submit' }, 'Guardar'))));
   }
 
   const CARD_PAGE = 20;
@@ -232,23 +235,27 @@ Tiempo sugerido: 20 minutos. Aprobado: 3 de 4.
     const today = App.today();
     const term = Pool.normalize(filter);
     const cards = App.state.cards.filter(c => c.subjectId === subject.id && (!term || Pool.normalize(`${c.front} ${c.back}`).includes(term)));
+    // Only the list is redrawn, so the search, the page shown and the scroll stay where they were.
+    const redraw = () => wrap.replaceWith(cardList(subject, filter, limit));
+    const save = next => { App.commit(next, { render: false }); redraw(); };
     const remove = async card => {
-      if (await confirmBox(`¿Borrar la tarjeta «${card.front.slice(0, 80)}»?`, 'Borrar', true)) App.commit(Store.removeFrom(App.state, 'cards', card.id));
+      if (await confirmBox(`¿Borrar la tarjeta «${card.front.slice(0, 80)}»?`, 'Borrar', true)) save(Store.removeFrom(App.state, 'cards', card.id));
     };
-    if (!cards.length) return h('p', { class: 'muted' }, term ? 'Ninguna tarjeta coincide.' : 'Esta materia aún no tiene tarjetas.');
+    if (!cards.length) return h('p', { class: 'muted card-list-wrap' }, term ? 'Ninguna tarjeta coincide.' : 'Esta materia aún no tiene tarjetas.');
     const more = cards.length - limit;
-    const showMore = e => e.target.closest('.card-list-wrap').replaceWith(cardList(subject, filter, limit + CARD_PAGE * 5));
-    return h('div', { class: 'stack card-list-wrap' }, h('ul', { class: 'card-list' }, cards.slice(0, limit).map(card => {
+    const showMore = () => wrap.replaceWith(cardList(subject, filter, limit + CARD_PAGE * 5));
+    const wrap = h('div', { class: 'stack card-list-wrap' }, h('ul', { class: 'card-list' }, cards.slice(0, limit).map(card => {
       const status = card.paused ? ['paused', 'Pausada'] : Srs.isLearned(card) ? ['learned', 'Aprendida'] : Srs.isNew(card) ? ['new', 'Nueva'] : card.due <= today ? ['due', 'Para hoy'] : ['later', `Vuelve el ${Ui.shortDate(card.due)}`];
       const row = h('li', { class: 'card-row' },
         h('div', { class: 'card-text' }, h('strong', null, card.front), h('span', null, card.back)),
         h('span', { class: `tag tag-${status[0]}` }, status[1]),
         h('div', { class: 'row' },
-          h('button', { class: 'btn small ghost', onclick: () => editCard(card, row) }, 'Editar'),
-          h('button', { class: 'btn small ghost', 'aria-pressed': String(!!card.paused), onclick: () => App.commit(Store.togglePause(App.state, card.id)) }, card.paused ? 'Reanudar' : 'Pausar'),
+          h('button', { class: 'btn small ghost', onclick: () => editCard(card, row, redraw) }, 'Editar'),
+          h('button', { class: 'btn small ghost', 'aria-pressed': String(!!card.paused), onclick: () => save(Store.togglePause(App.state, card.id)) }, card.paused ? 'Reanudar' : 'Pausar'),
           h('button', { class: 'btn small ghost danger-text', onclick: () => remove(card) }, 'Borrar')));
       return row;
     })), more > 0 ? h('button', { class: 'btn ghost wide', type: 'button', onclick: showMore }, `Mostrar ${Math.min(more, CARD_PAGE * 5)} más (quedan ${more})`) : null);
+    return wrap;
   }
 
   function examImport(subject) {

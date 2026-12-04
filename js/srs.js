@@ -87,6 +87,12 @@
     return [...rest.slice(0, at), id, ...rest.slice(at)];
   }
 
+  /** Swiping through the deck without grading: step 1 sends the first card to the back, -1 brings the last one to the front. */
+  function rotate(deck, step) {
+    if (deck.length < 2) return [...deck];
+    return step > 0 ? [...deck.slice(1), deck[0]] : [deck[deck.length - 1], ...deck.slice(0, -1)];
+  }
+
   /** Keeps the deck's order for cards still due, drops the rest and appends due cards it did not have. */
   function syncDeck(deck, dueIds) {
     const due = new Set(dueIds);
@@ -94,7 +100,7 @@
     return [...kept, ...dueIds.filter(id => !kept.includes(id))];
   }
 
-  const api = { REQUEUE_TAIL, requeue, syncDeck, GRADE, MIN_EASE, LEARNED_DAYS, today, addDays, daysBetween, newCardState, isNew, review, isLearned, dueQueue, retakeDates, face, hasCloze };
+  const api = { REQUEUE_TAIL, requeue, rotate, syncDeck, GRADE, MIN_EASE, LEARNED_DAYS, today, addDays, daysBetween, newCardState, isNew, review, isLearned, dueQueue, retakeDates, face, hasCloze };
   root.Srs = api;
   if (typeof module !== 'undefined') module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -6,6 +6,8 @@
   const KEY_RE = /^\*\*([a-e])\*\*\.?\s*(.*)$/;
   const STEP_RE = /^\s+-\s+([^:]{1,40}):\s+(.+)$/;
   const BOLD_RE = /\*\*(.+?)\*\*/g;
+  // The app shows plain text, so markdown bold would show its asterisks.
+  const plain = s => s.replace(BOLD_RE, '$1');
 
   /**
    * @param {string} markdown
@@ -29,8 +31,7 @@
     for (const q of questions) {
       const { text: a = '', steps = [] } = answers.get(q.n) || {};
       const m = a.match(KEY_RE);
-      // The app shows plain text, so markdown bold in the pauta would show its asterisks.
-      if (q.options && m) { q.answer = m[1]; q.explanation = m[2].trim().replace(BOLD_RE, '$1'); } else { q.explanation = a.replace(BOLD_RE, '$1'); }
+      if (q.options && m) { q.answer = m[1]; q.explanation = plain(m[2].trim()); } else { q.explanation = plain(a); }
       if (steps.length) q.steps = steps;
     }
     return {
@@ -47,11 +48,11 @@
     let current = null;
     for (const line of lines) {
       const q = line.match(QUESTION_RE);
-      if (q) { current = { n: Number(q[1]), text: q[2].trim(), options: null, answer: null, explanation: '' }; questions.push(current); continue; }
+      if (q) { current = { n: Number(q[1]), text: plain(q[2].trim()), options: null, answer: null, explanation: '' }; questions.push(current); continue; }
       if (current && OPTIONS_RE.test(line)) {
         const parts = line.trim().split(OPTION_SPLIT_RE).filter(Boolean);
         const options = [];
-        for (let i = 0; i + 1 < parts.length; i += 2) options.push({ key: parts[i], text: parts[i + 1].trim() });
+        for (let i = 0; i + 1 < parts.length; i += 2) options.push({ key: parts[i], text: plain(parts[i + 1].trim()) });
         current.options = options;
       }
     }
@@ -66,7 +67,7 @@
       const m = line.match(QUESTION_RE);
       const step = line.match(STEP_RE);
       if (m) { last = { text: m[2].trim(), steps: [] }; answers.set(Number(m[1]), last); }
-      else if (last && step) last.steps.push({ label: step[1].trim(), text: step[2].trim() });
+      else if (last && step) last.steps.push({ label: step[1].trim(), text: plain(step[2].trim()) });
       else if (last && line.trim() && !line.startsWith('#')) last.text = `${last.text} ${line.trim()}`;
     }
     return answers;

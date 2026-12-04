@@ -94,3 +94,11 @@ test('markdown bold in the pauta shows as plain text, without asterisks', () => 
   assert.equal(choice.explanation, 'Es x.');
   assert.equal(open.explanation, 'Quedan 25 mg.');
 });
+
+test('markdown bold in questions, options and steps shows as plain text', () => {
+  const md = '# Examen 1: X\n\n1. ¿Qué es **x**?\n   a) **x**  b) y\n\n## Pauta\n\n1. **a**. Sí.\n   - Mira: la **a** es.\n';
+  const [q] = Parser.parseExam(md).questions;
+  assert.equal(q.text, '¿Qué es x?');
+  assert.equal(q.options[0].text, 'x');
+  assert.equal(q.steps[0].text, 'la a es.');
+});

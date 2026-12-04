@@ -1,6 +1,6 @@
 // "Ajustes": durations, daily limits, sound, backup export/import, example data and full reset.
 (function () {
-  const { h, toast, confirmBox } = Ui;
+  const { h, toast, confirmBox, plural } = Ui;
 
   function numberField(label, value, min, max, onchange, help) {
     const id = `f-${Math.random().toString(36).slice(2, 8)}`;
@@ -9,7 +9,7 @@
       h('label', { for: id }, label),
       h('input', { id, class: 'input narrow', type: 'number', min, max, value, onchange: e => {
         const v = Number(e.target.value);
-        if (e.target.value === '' || !Number.isFinite(v) || v < min || v > max) { toast(`${label}: usa un número entre ${min} y ${max}.`, 'error'); e.target.value = saved; return; }
+        if (e.target.value === '' || !Number.isInteger(v) || v < min || v > max) { toast(`${label}: usa un número entero entre ${min} y ${max}.`, 'error'); e.target.value = saved; return; }
         saved = v;
         onchange(v);
       } }),
@@ -54,7 +54,7 @@
       if (!file) return;
       try {
         const clean = Store.validate(JSON.parse(await Ui.readFile(file)));
-        const ok = await confirmBox(`La copia trae ${clean.subjects.length} materias y ${clean.cards.length} tarjetas. Reemplazará TODO lo que tienes ahora. ¿Seguir?`, 'Reemplazar', true);
+        const ok = await confirmBox(`La copia trae ${plural(clean.subjects.length, 'materia', 'materias')} y ${plural(clean.cards.length, 'tarjeta', 'tarjetas')}. Reemplazará TODO lo que tienes ahora. ¿Seguir?`, 'Reemplazar', true);
         if (ok) { App.commit(clean); toast('Copia cargada.'); }
       } catch (err) {
         toast(err instanceof SyntaxError ? 'Ese archivo no es JSON válido.' : err.message, 'error');
@@ -102,7 +102,7 @@
     const when = c ? new Date(c.syncedAt).toLocaleString('es-CL', { dateStyle: 'medium', timeStyle: 'short' }) : null;
     return h('section', { class: 'panel stack' }, h('h2', null, 'Canvas'),
       h('p', null, c
-        ? `Última sincronización: ${when}. ${Ui.plural(c.courses.length, 'curso', 'cursos')} y ${Ui.plural(c.tasks.filter(t => !t.done).length, 'tarea pendiente', 'tareas pendientes')}.`
+        ? `Última sincronización: ${when.replace(/\.$/, '')}. ${Ui.plural(c.courses.length, 'curso', 'cursos')} y ${Ui.plural(c.tasks.filter(t => !t.done).length, 'tarea pendiente', 'tareas pendientes')}.`
         : 'Todavía no sincronizas con Canvas.'),
       h('p', { class: 'muted small' }, 'Para traer tus cursos y tareas, abre una terminal en la carpeta app-estudio, corre este comando y recarga la app. Usa el token guardado en .mcp-universidades.env; la app nunca lo ve.'),
       h('code', { class: 'input mono' }, 'node tools/sync-canvas.js'));

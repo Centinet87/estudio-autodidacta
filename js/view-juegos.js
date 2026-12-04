@@ -228,7 +228,7 @@
       const word = h('p', { class: 'hang-word mono', 'aria-live': 'polite' });
       const livesEl = h('p', { class: 'muted small' });
       const keys = h('div', { class: 'keyboard' });
-      const paint = () => { word.textContent = Pool.maskAnswer(item.answer, guessed); livesEl.textContent = `${'●'.repeat(lives)}${'○'.repeat(LIVES - lives)} · ${solved} resueltas`; };
+      const paint = () => { word.textContent = Pool.maskAnswer(item.answer, guessed); livesEl.textContent = `${'●'.repeat(lives)}${'○'.repeat(LIVES - lives)} · ${plural(solved, 'resuelta', 'resueltas')}`; };
       const guess = letter => {
         if (guessed.has(letter) || lives === 0) return;
         guessed.add(letter);

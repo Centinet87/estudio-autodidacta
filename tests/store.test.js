@@ -14,6 +14,11 @@ test('validate rejects something that is not a backup', () => {
   assert.throws(() => Store.validate({ subjects: 'x' }), /copia/);
 });
 
+test('validate rejects any other JSON, which would otherwise replace everything with an empty state', () => {
+  assert.throws(() => Store.validate({ foo: 1 }), /copia/);
+  assert.equal(Store.validate(Store.emptyState()).subjects.length, 0);
+});
+
 test('validate fills missing settings and drops cards of unknown subjects', () => {
   const { state, subject } = withSubject();
   const raw = { ...state, settings: { newPerDay: 99999 }, cards: [

@@ -24,14 +24,69 @@
   const intervalLabel =days => (days <= 0 ? 'hoy' : days === 1 ? '1 día' : days < 30 ? `${days} días` : `${Math.round(days / 30)} mes${days >= 60 ? 'es' : ''}`);
 
   /** Puts back the state from before the last grade and shows that card again: a mis-tap is not final. */
+  function undoLast(box, subjectId, session) {
+    const { card, day, wasNew } = session.last;
+    App.commit(Store.undoReview(App.state, card, day, wasNew), { render: false });
+    show(box, subjectId, { reviewed: session.reviewed - 1, last: null, deck: [card.id, ...session.deck.filter(id => id !== card.id)] }, 'from-left');
+  }
+
   function undoButton(box, subjectId, session) {
     if (!session.last) return null;
-    const undo = () => {
-      const { card, day, wasNew } = session.last;
-      App.commit(Store.undoReview(App.state, card, day, wasNew), { render: false });
-      show(box, subjectId, { reviewed: session.reviewed - 1, last: null, deck: [card.id, ...session.deck.filter(id => id !== card.id)] });
-    };
-    return h('button', { class: 'link small undo', type: 'button', onclick: undo }, '↶ Deshacer la última');
+    return h('button', { class: 'link small undo', type: 'button', onclick: () => undoLast(box, subjectId, session) }, '↶ Deshacer la última');
+  }
+
+  const SWIPE_MIN_PX = 60;
+  const DRAG_START_PX = 8;
+  // Matches the .fly-right / .fly-left transition in styles.css.
+  const FLY_MS = 220;
+  const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /** The card leaves toward the side it was sent, then the next one comes in. */
+  function flyOut(card, step, then) {
+    card.classList.add('leaving', step > 0 ? 'fly-right' : 'fly-left');
+    setTimeout(then, reducedMotion() ? 0 : FLY_MS);
+  }
+
+  /** Forward (1) passes to the next card without grading; back (-1) undoes the last grade, or brings back the card just passed. */
+  function move(box, subjectId, session, step, card) {
+    if (card.classList.contains('leaving')) return;
+    const undo = step < 0 && session.last && !session.skipped;
+    if (!undo && session.deck.length < 2) { Ui.toast('Es la única tarjeta pendiente.'); return; }
+    App.onKey = null;
+    flyOut(card, step, () => (undo ? undoLast(box, subjectId, session)
+      : show(box, subjectId, { ...session, deck: Srs.rotate(session.deck, step), skipped: true }, step > 0 ? 'from-right' : 'from-left')));
+  }
+
+  /**
+   * Sideways swipes on touch screens: the card follows the finger; past SWIPE_MIN_PX right goes on, left goes back,
+   * otherwise it springs back. A swipe fires no click, so it never shows the answer.
+   */
+  function onSwipe(el, go) {
+    let start = null;
+    let dragging = false;
+    const settle = () => { start = null; el.classList.remove('dragging'); el.style.setProperty('--dx', 0); };
+    el.addEventListener('touchstart', e => { start = { x: e.touches[0].clientX, y: e.touches[0].clientY }; dragging = false; }, { passive: true });
+    el.addEventListener('touchmove', e => {
+      if (!start) return;
+      const dx = e.touches[0].clientX - start.x;
+      if (!dragging) {
+        if (Math.abs(dx) < DRAG_START_PX) return;
+        // A mostly vertical start is a scroll, not a swipe.
+        if (Math.abs(dx) <= Math.abs(e.touches[0].clientY - start.y)) { start = null; return; }
+        dragging = true;
+        el.classList.add('dragging');
+      }
+      el.style.setProperty('--dx', dx);
+    }, { passive: true });
+    el.addEventListener('touchend', e => {
+      if (!start) return;
+      const dx = e.changedTouches[0].clientX - start.x;
+      const dy = e.changedTouches[0].clientY - start.y;
+      const isSwipe = dragging && Math.abs(dx) >= SWIPE_MIN_PX && Math.abs(dx) > 2 * Math.abs(dy);
+      settle();
+      if (isSwipe) go(dx > 0 ? 1 : -1);
+    });
+    el.addEventListener('touchcancel', settle);
   }
 
   function done(box, subjectId, session) {
@@ -53,7 +108,15 @@
     show(box, subjectId, session);
   }
 
-  function show(box, subjectId, previous) {
+  /** The question side; tapping it (outside the answer box) shows the answer. enter: the side the card slides in from. */
+  function cardFace(card, subject, attempt, enter, reveal) {
+    return h('article', { class: `flash reel ${enter}`, style: { '--c': subject ? subject.color : 'var(--ink)' }, onclick: e => { if (!e.target.closest('textarea, button, a')) reveal(); } },
+      h('div', { class: 'row between' }, Ui.subjectChip(subject), Srs.isNew(card) ? h('span', { class: 'tag tag-new' }, 'Nueva') : h('span', { class: 'muted small' }, `fallada ${plural(card.lapses, 'vez', 'veces')}`)),
+      h('p', { class: 'front' }, Srs.face(card).front), attempt,
+      h('p', { class: 'reel-hint muted small center', 'aria-hidden': 'true' }, 'Toca para ver la respuesta · desliza a la derecha para pasar, a la izquierda para volver'));
+  }
+
+  function show(box, subjectId, previous, enter = '') {
     const session = { ...previous, deck: syncedDeck(subjectId, previous.deck) };
     const card = App.state.cards.find(c => c.id === session.deck[0]);
     if (!card) { App.onKey = null; done(box, subjectId, session); return; }
@@ -87,15 +150,17 @@
     App.onKey = e => {
       if (!revealed && e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); reveal(); return; }
       if (revealed && /^[1-4]$/.test(e.key)) grade(Number(e.key) - 1);
+      const typing = e.target.closest && e.target.closest('input, textarea, select');
+      if (!typing && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) move(box, subjectId, session, e.key === 'ArrowRight' ? 1 : -1, flash);
     };
+
+    const flash = cardFace(card, subject, attempt, enter, reveal);
+    onSwipe(flash, step => move(box, subjectId, session, step, flash));
 
     box.replaceChildren(
       h('div', { class: 'row between wrap' }, h('p', { class: 'muted small' }, `${plural(session.deck.length, 'tarjeta pendiente', 'tarjetas pendientes')} · ${plural(session.reviewed, 'repasada', 'repasadas')} en esta sesión`),
         undoButton(box, subjectId, session)),
-      h('article', { class: 'flash reel', style: { '--c': subject ? subject.color : 'var(--ink)' }, onclick: e => { if (!e.target.closest('textarea, button, a')) reveal(); } },
-        h('div', { class: 'row between' }, Ui.subjectChip(subject), Srs.isNew(card) ? h('span', { class: 'tag tag-new' }, 'Nueva') : h('span', { class: 'muted small' }, `fallada ${plural(card.lapses, 'vez', 'veces')}`)),
-        h('p', { class: 'front' }, Srs.face(card).front), attempt,
-        h('p', { class: 'reel-hint muted small center', 'aria-hidden': 'true' }, 'Toca la tarjeta para ver la respuesta')),
+      flash,
       answerBox,
       actions,
       h('button', { class: 'link small pause-link', type: 'button', onclick: () => pause(box, subjectId, card, session) }, 'Pausar esta tarjeta'),

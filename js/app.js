@@ -176,11 +176,12 @@
     let next = App.state;
     let added = 0;
     for (const pack of (window.CONTENIDO && window.CONTENIDO.packs) || []) {
-      const subject = next.subjects.find(s => (pack.canvasId ? s.canvasId === pack.canvasId : s.name === pack.subjectName));
-      if (!subject) continue;
-      const [withPack, n] = Store.addPack(next, subject.id, pack);
-      next = withPack;
-      added += n;
+      // A study plan subject may sit in two careers (e.g. Habilidades Comunicativas): each gets the material.
+      for (const subject of next.subjects.filter(s => (pack.canvasId ? s.canvasId === pack.canvasId : s.name === pack.subjectName) && Store.packFits(next, s.id, pack))) {
+        const [withPack, n] = Store.addPack(next, subject.id, pack);
+        next = withPack;
+        added += n;
+      }
     }
     // The example exams are refreshed the same way, so fixes to their text (e.g. formulas in LaTeX) reach saved copies.
     for (const item of (window.SEMILLA && window.SEMILLA.subjects) || []) {
@@ -310,6 +311,7 @@
     if (added) toast(`Creé ${Ui.plural(added, 'tarjeta', 'tarjetas')} con las preguntas de tus exámenes.`);
     syncCanvas();
     loadContent();
+    App.loadContent = loadContent;
     // PDFs of deleted subjects would only take space.
     Pdfs.removeOrphans(App.state.subjects.map(s => s.id)).catch(err => toast(`No pude ordenar tus PDF guardados: ${err.message}`, 'error'));
     buildNav();

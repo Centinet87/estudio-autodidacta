@@ -31,10 +31,16 @@ test('addPlan keeps a same-named subject from another career apart', () => {
   assert.equal(s.subjects.filter(x => x.name === 'Inglés I').length, 2);
 });
 
-test('the UNAB law plan has 10 semesters and 54 courses', () => {
-  const plan = Plans.find(p => p.id === 'derecho-unab');
+test('the general law plan has 10 semesters, 61 distinct courses and replaces the UNAB one', () => {
+  const plan = Plans.find(p => p.id === 'derecho-chile');
+  assert.equal(plan.name, 'Derecho');
+  assert.equal(plan.kind, 'derecho');
   assert.equal(plan.semesters.length, 10);
-  assert.equal(plan.semesters.flat().length, 54);
+  const names = plan.semesters.flat();
+  assert.equal(names.length, 61);
+  assert.equal(new Set(names).size, names.length);
+  assert.ok(['Derecho Internacional Privado', 'Derecho Concursal', 'Derecho Ambiental'].every(n => names.includes(n)));
+  assert.equal(Plans.find(p => p.id === 'derecho-unab'), undefined);
 });
 
 test('a renamed plan career still counts as that plan and is not duplicated', () => {
@@ -46,4 +52,38 @@ test('a renamed plan career still counts as that plan and is not duplicated', ()
   const again = Store.addPlan(reloaded, plan);
   assert.equal(again.careers.length, 1);
   assert.equal(again.subjects.length, 3);
+});
+
+test('the UNAB medicine plan has 12 semesters and 54 courses', () => {
+  const plan = Plans.find(p => p.id === 'medicina-unab');
+  assert.equal(plan.kind, 'medicina');
+  assert.equal(plan.semesters.length, 12);
+  assert.equal(plan.semesters.flat().length, 54);
+});
+
+test('the UNAB computer engineering plan has 10 semesters and 48 courses', () => {
+  const plan = Plans.find(p => p.id === 'civil-informatica-unab');
+  assert.equal(plan.kind, 'tecnologia');
+  assert.equal(plan.semesters.length, 10);
+  assert.equal(plan.semesters.flat().length, 48);
+  assert.ok(plan.semesters[3].includes('Electricidad y Magnetismo'));
+});
+
+test('the UCSC electronics plan has 11 semesters and no repeated course name', () => {
+  const plan = Plans.find(p => p.id === 'civil-electronica-ucsc');
+  assert.equal(plan.kind, 'tecnologia');
+  assert.equal(plan.semesters.length, 11);
+  const names = plan.semesters.flat();
+  assert.equal(names.length, 51);
+  assert.equal(new Set(names).size, names.length);
+});
+
+test('a pack tied to a career kind only fits subjects of that kind', () => {
+  let s = Store.addPlan(Store.emptyState(), { name: 'Derecho', kind: 'derecho', semesters: [['Ética Profesional']] });
+  s = Store.addPlan(s, { name: 'Electrónica', kind: 'tecnologia', semesters: [['Ética Profesional']] });
+  const [law, tech] = s.subjects;
+  const pack = { subjectName: 'Ética Profesional', kind: 'derecho', cards: [], exams: [] };
+  assert.equal(Store.packFits(s, law.id, pack), true);
+  assert.equal(Store.packFits(s, tech.id, pack), false);
+  assert.equal(Store.packFits(s, tech.id, { ...pack, kind: undefined }), true);
 });
